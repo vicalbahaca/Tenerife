@@ -1,4 +1,3 @@
-
 "use strict";
 const $=s=>document.querySelector(s);
 const safe=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
@@ -28,7 +27,7 @@ const routeStops=()=>allStops().filter(s=>s.status==="plan"||suggestionSet().has
 const header=(title,sub="")=>'<header><h1>'+title+'</h1>'+(sub?'<p class="sub">'+sub+'</p>':"")+'</header>';
 function display(next){view=next;renderTabs();map?.remove();map=null;mapSequence++;window.scrollTo(0,0);({plan:renderPlan,map:renderMap,weather:renderWeather,wallet:renderWallet,expense:renderExpenses}[view])();}
 function renderTabs(){$("#tabs").innerHTML=tabItems.map(([id,label,glyph])=>'<button data-tab="'+id+'" '+(view===id?'aria-current="page"':'')+'>'+icon(glyph)+label+'</button>').join("");}
-function sheet(title,body,cls=""){opener=dialog.open?opener:document.activeElement;dialog.className=cls||"glass";$("#dialogBody").innerHTML='<div class="xhead"><h2>'+safe(title)+'</h2><button class="circle" data-close aria-label="Cerrar">'+icon("x")+'</button></div>'+body;if(!dialog.open)dialog.showModal();}
+function sheet(title,body,cls=""){opener=dialog.open?opener:document.activeElement;dialog.className="sheet-modal "+(cls||"glass");$("#dialogBody").innerHTML='<div class="xhead"><h2>'+safe(title)+'</h2><button class="circle" data-close aria-label="Cerrar">'+icon("x")+'</button></div>'+body;if(!dialog.open)dialog.showModal();}
 dialog.addEventListener("close",()=>{if(walletOpen){walletOpen=null;$("#walletStack")?.classList.remove("expanded");}opener?.focus();});
 function detailsContent(s,{bare=false,inMap=false}={}){
  const d=s.details||{},type=types[s.type], practical={hours:"Horario",price:"Entrada",avgPricePerPerson:"Precio por persona",parking:"Aparcamiento",accessibility:"Accesibilidad",footwear:"Calzado",recommendedDuration:"Duración",difficulty:"Dificultad",walkKm:"Distancia",bestTime:"Mejor hora",priceNote:"Precio"};
@@ -42,9 +41,9 @@ function renderPlan(animate=false){
  const next=t.date<current().date?current().stops[0]:today?current().stops.find(s=>s.time>=t.time):null;
  const rows=allStops().filter(s=>showSuggestions||s.status==="plan").map(s=>{
  const type=types[s.type],suggestion=s.status==="sugerencia";
- return '<details name="agenda" class="entry '+(suggestion?"optional":"")+'" style="--type:'+type[2]+'"><summary><time>'+s.time+'</time><span><strong>'+safe(s.name)+'</strong><small>'+type[0]+'</small>'+(suggestion?'<span class="chip suggest">Sugerencia</span>':"")+'</span><span class="chev">'+icon("chev")+'</span></summary><div class="inside">'+detailsContent(s)+'</div></details>';
+ return '<details name="agenda" class="card entry '+(suggestion?"optional":"")+'" style="--type:'+type[2]+'"><summary><time>'+s.time+'</time><span><strong>'+safe(s.name)+'</strong><small>'+type[0]+'</small>'+(suggestion?'<span class="chip suggest">Sugerencia</span>':"")+'</span><span class="chev">'+icon("chev")+'</span></summary><div class="inside">'+detailsContent(s)+'</div></details>';
  }).join("");
- $("#app").innerHTML='<section class="page '+(next?"hasNext":"")+'">'+header("Itinerario","Tenerife con Dani")+'<div class="days" aria-label="Días del viaje">'+data.days.map((d,i)=>'<button data-day="'+i+'" aria-pressed="'+(i===day)+'" aria-label="'+dateName(d.date,{weekday:"long",day:"numeric",month:"long"})+'">'+["D","L","M","X","J"][i]+' '+Number(d.date.slice(-2))+'</button>').join("")+'</div><label class="toggleRow">Mostrar sugerencias <input id="suggestions" type="checkbox" '+(showSuggestions?"checked":"")+'></label>'+(current().warnings||[]).map(v=>'<p class="warn">'+safe(v)+'</p>').join("")+'<div class="group '+(animate?"slide":"")+'">'+rows+'</div></section>'+(next?'<button class="next glass" data-next="'+next.id+'"><strong>Siguiente · '+safe(next.name)+' · '+next.time+'</strong><small>'+safe(next.details?.summary)+'</small></button>':"");
+ $("#app").innerHTML='<section class="page '+(next?"hasNext":"")+'">'+header("Itinerario","Tenerife con Dani")+'<div class="days" aria-label="Días del viaje">'+data.days.map((d,i)=>'<button data-day="'+i+'" aria-pressed="'+(i===day)+'" aria-label="'+dateName(d.date,{weekday:"long",day:"numeric",month:"long"})+'">'+["D","L","M","X","J"][i]+' '+Number(d.date.slice(-2))+'</button>').join("")+'</div><label class="toggleRow">Mostrar sugerencias <input id="suggestions" type="checkbox" '+(showSuggestions?"checked":"")+'></label>'+(current().warnings||[]).map(v=>'<p class="warn">'+safe(v)+'</p>').join("")+'<div class="list group '+(animate?"slide":"")+'">'+rows+'</div></section>'+(next?'<button class="next glass" data-next="'+next.id+'"><strong>Siguiente · '+safe(next.name)+' · '+next.time+'</strong><small>'+safe(next.details?.summary)+'</small></button>':"");
  $("#suggestions").onchange=e=>{showSuggestions=e.target.checked;renderPlan();$("#suggestions").focus();};
  $("#app").querySelectorAll(".entry").forEach(el=>el.addEventListener("toggle",()=>{if(el.open)$("#app").querySelectorAll(".entry[open]").forEach(other=>{if(other!==el)other.open=false;});}));
 }
@@ -222,4 +221,94 @@ async function init(){
  try{const response=await fetch("./data.json");if(!response.ok)throw Error();data=await response.json();day=Math.max(0,data.days.findIndex(d=>d.date===now().date));zone=day<2?0:4;ledger=loadLedger();display("plan");if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});}
  catch{$("#app").innerHTML='<p class="loading">No se han podido cargar los datos de Tenerife. <a href="./tenerife.html">Reintentar</a></p>';}
 }
+let frameworkApp, detailSheet;
+function prepareFrameworkSheet() {
+ if (!window.Framework7) return;
+ if (!frameworkApp) frameworkApp = new Framework7({el:"#shell",theme:"ios",darkMode:false,init:true});
+ if (!detailSheet) {
+  detailSheet = frameworkApp.sheet.create({
+   el:dialog, backdrop:true, closeByBackdropClick:true, swipeToClose:true,
+   on:{closed(){dialog.dataset.open="false";dialog.dispatchEvent(new Event("close"));}}
+  });
+ }
+}
+Object.defineProperty(dialog,"open",{get(){return dialog.dataset.open==="true";}});
+dialog.showModal=function(){
+ prepareFrameworkSheet();
+ dialog.dataset.open="true";
+ if(detailSheet) detailSheet.open();
+ else dialog.classList.add("fallback-open");
+};
+dialog.close=function(){
+ dialog.dataset.open="false";
+ if(detailSheet) detailSheet.close();
+ else {dialog.classList.remove("fallback-open");dialog.dispatchEvent(new Event("close"));}
+};
+
+const baseRenderPlan=renderPlan;
+renderPlan=function(animate=false){
+ baseRenderPlan(animate);
+ $("#app").querySelectorAll(".days button").forEach((button,i)=>{
+  button.innerHTML="<span>"+dateName(data.days[i].date,{weekday:"short"}).replace(".","").toUpperCase()+"</span>"+Number(data.days[i].date.slice(-2));
+ });
+ $("#app").querySelectorAll(".entry summary").forEach(summary=>{
+  const details=summary.parentElement;
+  summary.onclick=event=>{
+   event.preventDefault();
+   const index=Array.from($("#app").querySelectorAll(".entry")).indexOf(details);
+   const item=allStops().filter(s=>showSuggestions||s.status==="plan")[index];
+   sheet(item.name,detailsContent(item));
+  };
+ });
+ const next=$("#app .next");
+ if(next){
+  const item=allStops().find(s=>s.id===next.dataset.next);
+  next.innerHTML="<small>SIGUIENTE · "+item.time+"</small><strong>"+safe(item.name)+"</strong>";
+ }
+};
+function flightVisual(booking) {
+ const outbound=booking.id==="vuelo-ida";
+ return '<div class="flightAirports"><b>'+(outbound?"MAD":"TFN")+'</b><span class="flightLine">'+icon("plane")+'</span><b>'+(outbound?"TFN":"MAD")+'</b></div><div class="flightTimes"><span>'+safe(booking.depart)+'</span><span>'+safe(booking.arrive)+'</span></div><div class="flightTags"><span>'+safe(booking.date)+'</span><span>'+safe(booking.bags)+'</span></div>';
+}
+const baseRenderWallet=renderWallet;
+renderWallet=function(){
+ baseRenderWallet();
+ const first=$("#walletStack .walletCard");
+ const flight=data.bookings[0];
+ first.innerHTML='<span class="line"><strong>'+safe(flight.airline)+'</strong><span class="chip">'+safe(flight.title.split(" ")[0])+'</span></span>'+flightVisual(flight);
+};
+const baseBooking=booking;
+booking=function(index){
+ baseBooking(index);
+ const item=data.bookings[index];
+ if(item.type==="vuelo"){
+  $(".bookingHero").innerHTML='<div class="line"><strong>'+safe(item.airline)+'</strong><span class="chip">'+safe(item.title.split(" ")[0])+'</span></div>'+flightVisual(item);
+ }
+};
+const baseRenderExpenses=renderExpenses;
+renderExpenses=function(){
+ baseRenderExpenses();
+ $("#gastos");
+ const page=$("#app .page");
+ page.querySelector("header p")?.remove();
+ page.querySelector("header").insertAdjacentHTML("beforeend",'<p class="sub">A medias entre Vic y Dani</p>');
+ const {total,vicPaid}=totals();
+ const summary=$(".expenseSummary");
+ summary.querySelectorAll(".sub").forEach((p,i)=>{if(i>1)p.hidden=true;});
+ const strong=summary.querySelector("strong");
+ const text=strong.textContent;
+ summary.querySelector("p").textContent=text.includes("Dani te debe")?"DANI TE DEBE":text.includes("Le debes")?"LE DEBES":"SALDO";
+ strong.textContent=text.replace("Dani te debe ","").replace("Le debes ","");
+ const paid=summary.querySelectorAll("p");
+ if(paid[2])paid[2].hidden=true;
+ summary.insertAdjacentHTML("beforeend",'<div class="paidGrid"><div><small>Vic ha pagado</small><b>'+eur(vicPaid)+'</b></div><div><small>Dani ha pagado</small><b>'+eur(total-vicPaid)+'</b></div></div>');
+ const add=summary.querySelector("[data-expense-new]");
+ add.classList.add("expenseAdd");
+ add.textContent="+ Añadir gasto";
+ summary.after(add);
+ const group=page.querySelector(".group");
+ group.classList.add("expenseGroup");
+ page.querySelector(".sectionLabel").hidden=true;
+};
+
 init();

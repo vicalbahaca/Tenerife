@@ -26,7 +26,7 @@ jobs:
           node --check sw.js
           node -e "JSON.parse(require('node:fs').readFileSync('data.json', 'utf8'))"
           mkdir _site
-          cp index.html tenerife.html tenerife.css tenerife.js data.json sw.js manifest.json icon-192.png icon-512.png _site/
+          cp index.html tenerife.html tenerife.css reference.css tenerife.js data.json sw.js manifest.json icon-192.png icon-512.png _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
