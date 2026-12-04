@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eff1f7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="referrer" content="no-referrer">
+<title>Tenerife � Dani y V�ctor</title>
+<style>
+:root{color-scheme:light;--text:#171d2d;--sub:#4c566d;--ink:#3340a5;--accent:#4854ba;--tint:#e7eaff;--line:#e4e6f0;--surface:#fff;--glass:#f9faffd9;--bg:#eff1f7;--pale:#f4f5f9;--safe:env(safe-area-inset-bottom,0px);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;color:var(--text);min-height:100dvh;background:radial-gradient(ellipse at 86% 0,#e4e8fb 0,transparent 52%),radial-gradient(ellipse at 5% 19%,#faf9f7 0,transparent 51%),var(--bg)}body:has(dialog[open]){overflow:hidden}button,select{font:inherit;color:inherit}button{cursor:pointer}button,a,summary,select{-webkit-tap-highlight-color:transparent}a{color:var(--ink)}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}h1,h2,h3,p{margin:0}svg{height:20px;width:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;flex:none}small,.small{font-size:.82rem;color:var(--sub)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{max-width:1070px;margin:auto;padding:0 28px}.glass{background:var(--glass);border:1px solid #fff;backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%);box-shadow:0 8px 26px #1e286022,0 1px 3px #1e286013}.mast{display:flex;justify-content:space-between;align-items:center;min-height:65px;padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid #cfd4e59e}.brand{border:0;background:none;display:flex;align-items:center;gap:9px;padding:4px 0;font-weight:720;letter-spacing:-.03em}.brand-mark{background:linear-gradient(145deg,#7484e6,#4956ba);border-radius:11px;width:31px;height:31px;color:white;display:grid;place-items:center}.brand-mark svg{width:18px;height:18px}.mast .small{font-weight:620}.nav{position:fixed;z-index:10;bottom:calc(10px + var(--safe));left:50%;transform:translateX(-50%);width:min(426px,calc(100% - 24px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding:4px;border-radius:33px}.nav-button{display:grid;justify-items:center;align-content:center;gap:2px;border:0;border-radius:29px;min-height:52px;background:none;color:#343b51;font-size:.7rem;font-weight:680;white-space:nowrap}.nav-button svg{width:21px;height:21px}.nav-button[aria-current=page]{background:#dfE4ff;color:#293597;box-shadow:inset 0 1px 1px #fff9}.screen{padding:27px 0 30px}.view-heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.view-heading p{margin-top:5px}.kicker{color:var(--sub);font-weight:660;font-size:.81rem}.view-heading h1{font-size:clamp(2rem,4vw,2.7rem);font-weight:760;letter-spacing:-.052em;line-height:1.05}.subheading{font-size:1.45rem;font-weight:740;letter-spacing:-.032em;line-height:1.16}.footer{padding:0 0 calc(93px + var(--safe));font-size:.76rem;color:var(--sub)}
+.panel{background:var(--surface);border:1px solid #e6e8f2;border-radius:25px;padding:19px;min-width:0}.panel-title{font-size:1.02rem;letter-spacing:-.018em;font-weight:720}.group-title{font-size:.81rem;color:var(--sub);font-weight:690;margin:19px 0 7px 10px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,.44fr);gap:14px;align-items:start}.stack{display:grid;gap:10px}.tag{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:.7rem;padding:3px 8px;border-radius:999px;font-weight:690;background:#ebedf5;color:#404b66}.tag.fixed{background:#e2f1e9;color:#215843}.tag.optional,.tag.pending{background:#f9ecd4;color:#654615}.tag.next{background:#e4e7ff;color:#3440a4}.action{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:999px;min-height:36px;padding:7px 12px;font-size:.79rem;font-weight:690;line-height:1.2;background:#edf0fb;color:#333fa0;text-decoration:none}.action svg{height:15px;width:15px}.action.primary{background:#414fb5;color:white}.action.neutral{background:#f0f1f6;color:#364059}.action:disabled{opacity:.55;cursor:default}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.plain{background:none;border:0;padding:0;color:var(--ink);font-weight:660;min-height:36px}.circle{display:grid;place-items:center;background:#e9ecf6;border:0;border-radius:50%;width:41px;height:41px;color:#3d4764;flex:none}.circle svg{width:18px;height:18px}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;padding:7px;border-radius:22px;background:#ffffffa8;border:1px solid #fff;margin-bottom:16px}.day{border:0;background:transparent;border-radius:15px;display:grid;justify-items:center;align-content:center;gap:2px;min-height:62px;padding:5px 3px;white-space:nowrap}.day span{font-size:.7rem;color:var(--sub);font-weight:650}.day b{line-height:1.1;font-size:1.26rem}.day[aria-pressed=true]{color:white;background:#4654ba;box-shadow:0 3px 8px #2c37843d}.day[aria-pressed=true] span{color:#f3f5ff}.day[aria-current=date]:not([aria-pressed=true]) b{color:#3340a5;text-decoration:underline;text-underline-offset:4px}
+.day-summary{padding:17px 19px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:12px}.day-summary p{margin-top:6px}.wx-chip{color:#283ab0;text-align:left;background:#edf0ff;white-space:nowrap}.wx-chip svg{width:16px}.timeline{list-style:none;padding:0;margin:0}.timeline li{display:grid;grid-template-columns:49px 17px minmax(0,1fr);gap:6px;position:relative}.timeline time{font-size:.84rem;font-weight:720;font-variant-numeric:tabular-nums;padding-top:15px;color:#3d4560}.track{background:linear-gradient(#d8ddf1,#d8ddf1) center/2px 100% no-repeat;height:100%;display:flex;justify-content:center}.track::before{content:"";width:8px;height:8px;border-radius:50%;border:2px solid #fff;background:#818bc9;margin-top:19px;z-index:1}.event-card{padding:13px 15px;margin-bottom:8px}.event-card h3{font-size:1.01rem;line-height:1.2;letter-spacing:-.017em}.event-card p{margin-top:4px;font-size:.86rem;color:var(--sub)}.event-head{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}.timeline .past .track::before{background:#a9aebe}.timeline .upcoming .event-card{border-color:#b9c3ff;box-shadow:inset 0 0 0 1px #dfe4ff}.timeline .now-line{min-height:30px;align-items:center;column-gap:6px;color:#8f2450;font-variant-numeric:tabular-nums}.now-line:before{content:"";position:absolute;left:56px;right:0;height:2px;background:#c4547e;top:50%}.now-line time{padding:0;color:inherit}.now-line .now-text{position:relative;grid-column:3;justify-self:start;background:#f8e7f1;border-radius:20px;line-height:1.5;padding:0 6px;font-size:.7rem;font-weight:760}.note p{margin-top:6px}.note a{font-size:.8rem;margin-top:6px;display:inline-block}
+.chips{display:flex;align-items:center;gap:5px;padding:5px;background:#e3e7f4b0;border-radius:17px;overflow-x:auto;margin-bottom:12px}.chip{padding:6px 10px;flex:1 0 auto;min-height:35px;border:0;border-radius:13px;background:none;font-size:.8rem;font-weight:670;white-space:nowrap}.chip[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 5px #2737692b}
+.map-panel{padding:6px;position:relative}.map-surface{height:clamp(345px,56vh,590px);border-radius:20px;background:#d7e9ef;overflow:hidden;position:relative;isolation:isolate}.map-surface>div,.map-surface>svg{height:100%;width:100%;position:absolute;inset:0}.map-surface .is-online{z-index:2}.map-fallback{display:block;color:#567380}.map-label{font:10px system-ui,sans-serif;fill:#3e5863;stroke:none}.map-pin{display:grid;place-items:center;width:25px;height:25px;border:2px solid white;border-radius:50%;background:#4454ba;color:white;box-shadow:0 2px 5px #17203355;font-weight:750;font-size:.72rem}.map-fallback [role=button]{cursor:pointer}.map-fallback [role=button]:focus{outline:none}.map-fallback [role=button]:focus circle{stroke:#252b47;stroke-width:3}.map-attrib{display:inline-block;margin:5px 7px 3px;font-size:.70rem;color:var(--sub)}.legend{display:flex;flex-wrap:wrap;gap:6px 14px;padding:4px 0 8px;font-size:.76rem;color:var(--sub)}.legend i{width:14px;height:3px;border-radius:10px;display:inline-block;vertical-align:middle;margin-right:5px}.stops-list{display:grid;gap:2px;margin:6px 0 0;padding:0;list-style:none}.stop-row{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;background:none;border:0;border-radius:9px;padding:7px 5px;font-weight:630;min-height:40px}.stop-row:hover{background:#f1f2fc}.stop-row span{display:inline-flex;gap:8px;align-items:center}.stop-row i{width:24px;height:24px;border-radius:50%;background:#e9ebfe;color:var(--ink);font:700 .73rem/24px system-ui;text-align:center}.stop-row svg{width:14px;height:14px}
+.weather-controls{display:flex;justify-content:space-between;gap:9px;margin-bottom:11px;align-items:center}.select{background:#fff;border:1px solid var(--line);border-radius:13px;padding:7px 8px;min-height:40px;max-width:100%;min-width:0}.weather-hero{position:relative;isolation:isolate;overflow:hidden;display:grid;min-height:183px;align-content:center;background:linear-gradient(130deg,#d9e7ff,#e6effc 49%,#eef4ff);padding:21px;color:#1b3061}.weather-hero::after{content:"";position:absolute;width:290px;height:110px;border-radius:50%;right:-30px;bottom:-45px;background:#fff9;box-shadow:-35px -32px 55px #fff7;z-index:-1}.weather-main{display:flex;align-items:center;gap:12px;margin:5px 0}.weather-main svg{width:37px;height:37px}.weather-main strong{font-size:3.12rem;line-height:1;letter-spacing:-.085em}.forecast-row{display:flex;gap:4px;overflow-x:auto;margin:9px -5px 0;padding:0 5px 5px;scroll-snap-type:x proximity}.hour{min-width:66px;display:grid;justify-items:center;gap:4px;padding:7px 3px;background:#f1f4fb;border-radius:13px;scroll-snap-align:start;font-size:.76rem;color:#374969}.hour[aria-pressed=true]{background:#e2e8ff;box-shadow:inset 0 0 0 1px #b8c5f8}.hour strong{font-size:1rem;color:#18284a}.hour svg{width:19px;height:19px}.weather-stack{display:grid;gap:11px;margin-top:11px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.metric{padding:13px 14px}.metric h3{color:#415278;font-size:.77rem;display:flex;align-items:center;gap:5px}.metric h3 svg{height:16px;width:16px}.metric strong{display:block;margin:4px 0 1px;font-size:1.36rem;letter-spacing:-.04em}.metric p{font-size:.75rem;color:var(--sub)}.hour-details{width:100%;border-collapse:collapse;font-size:.78rem;text-align:right}.hour-details th,.hour-details td{padding:7px 5px;border-bottom:1px solid var(--line)}.hour-details th:first-child,.hour-details td:first-child{text-align:left}.weather-stack details summary{cursor:pointer;font-weight:700}.weather-credit{font-size:.75rem;color:var(--sub);margin-top:8px}
+.res-row{display:grid;grid-template-columns:39px minmax(0,1fr) auto 13px;gap:9px;align-items:center;text-align:left;width:100%;background:#fff;border:0;border-bottom:1px solid var(--line);padding:10px;min-height:61px}.res-row:last-child{border-bottom:0}.res-row strong{display:block;font-size:.92rem}.res-row small{display:block}.res-icon{display:grid;place-items:center;height:36px;width:36px;border-radius:11px;background:#ecedff;color:#3f4bad}.res-icon svg{width:19px;height:19px}.res-group{padding:0;overflow:hidden}.cost{display:flex;align-items:center;justify-content:space-between;gap:9px}.cost strong{font-size:1.5rem;color:#2d3dad;white-space:nowrap}.checks{margin-top:7px;display:grid;gap:7px}.checks label{display:flex;align-items:center;gap:8px;font-size:.85rem}.checks input{width:19px;height:19px;accent-color:var(--accent)}
+dialog{margin:0;color:var(--text);padding:0;border:0}dialog::backdrop{background:#19213959;backdrop-filter:blur(3px)}.sheet{position:fixed;inset:auto 0 0;width:min(620px,100%);margin:0 auto;border-radius:27px 27px 0 0;max-height:88dvh;max-width:none;overflow:auto;background:#fafbff;padding:18px 22px calc(21px + var(--safe));box-shadow:0 -10px 40px #17244435}.sheet-head{display:flex;justify-content:space-between;gap:14px;align-items:start}.sheet-body{margin:14px 0 0}.sheet-body p,.sheet-body li{font-size:.88rem;margin-bottom:7px}.sheet-body ul{list-style:disc;padding:0 0 0 19px}.sheet-body details{border-top:1px solid var(--line);margin-top:13px;padding-top:10px}.sheet-body summary{font-weight:680;cursor:pointer;margin-bottom:8px}.sheet-body .panel{padding:13px}
+.splash{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;background:#224753;color:#fff;overflow:hidden;isolation:isolate}.splash::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#071d2cf0,transparent 68%),linear-gradient(110deg,#1637465e,transparent 72%)}.splash-photo,.splash-art{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:55% 52%;z-index:-2}.splash-art{z-index:-3}.splash-content{position:absolute;left:max(5vw,25px);right:max(5vw,25px);bottom:max(13vh,85px);width:min(900px,calc(100% - 50px));margin:auto}.splash-content h1{font-size:clamp(4.2rem,13vw,9.3rem);letter-spacing:-.085em;line-height:.96;font-weight:790;margin:5px 0 10px}.splash-content p{font-size:clamp(1rem,3vw,1.3rem);color:#eaf2fe}.splash-content button{margin-top:22px;min-height:48px;padding-inline:16px;background:#f1f5ff;color:#243769}.splash-close{position:absolute;right:max(15px,env(safe-area-inset-right));top:max(15px,env(safe-area-inset-top));z-index:1;background:#f2f6ffdf}.photo-credit{position:absolute;bottom:max(14px,var(--safe));right:16px;color:#e3edf8;font-size:.68rem}
+@media(min-width:730px){.sheet{inset:0;margin:auto;max-height:82dvh;border-radius:27px}.fullwidth{grid-column:1/-1}}
+@media(max-width:729px){.wrap{padding:0 13px}.mast{min-height:53px}.screen{padding-top:17px}.layout{grid-template-columns:1fr;gap:10px}.view-heading{margin-bottom:13px}.day-summary{padding:12px}.timeline li{grid-template-columns:43px 13px minmax(0,1fr);gap:5px}.timeline .now-line::before{left:49px}.event-card{padding:11px}.day{min-height:55px}.panel.note{padding:13px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:385px){.day-summary{align-items:flex-start;flex-direction:column}.chip{padding-inline:7px}.res-row .tag{font-size:.62rem;padding-inline:5px}.weather-controls{gap:4px}.weather-controls .action{padding-inline:8px}.hour-details th,.hour-details td{padding-inline:3px}}
+@media(prefers-reduced-transparency:reduce){.glass{background:#fafbff;backdrop-filter:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast"><button class="brand" type="button" id="show-intro" aria-label="Abrir portada del viaje"><span class="brand-mark" id="brand-icon" aria-hidden="true"></span>Nuestro viaje</button><span class="small">Dani y V�ctor</span></header>
+<main class="screen" id="screen">
+<section id="plan" aria-labelledby="plan-title"><header class="view-heading"><div><p class="kicker">6 al 10 de diciembre de 2026</p><h1 id="plan-title" tabindex="-1">Itinerario</h1></div><p class="small">Hora canaria</p></header><div id="plan-days" class="days" aria-label="D�a del itinerario"></div><div id="plan-body"></div></section>
+<section id="mapa" aria-labelledby="map-title" hidden><header class="view-heading"><div><h1 id="map-title" tabindex="-1">Mapa</h1><p class="small">Rutas en coche y paradas del viaje</p></div></header><div id="map-days" class="chips" aria-label="Filtrar rutas por d�a"></div><div class="layout"><div class="panel map-panel"><div id="map" class="map-surface"></div><div id="map-caption" class="map-attrib" role="status"></div></div><aside class="panel"><div id="map-stops"></div></aside></div></section>
+<section id="tiempo" aria-labelledby="weather-title" hidden><header class="view-heading"><div><h1 id="weather-title" tabindex="-1">Tiempo</h1></div></header><div id="weather-days" class="days" aria-label="D�a de la previsi�n"></div><div class="weather-controls"><label class="sr" for="wx-zone">Zona de Tenerife</label><select class="select" id="wx-zone"></select><button id="refresh" class="action neutral" type="button">Actualizar</button></div><p id="weather-status" class="small" role="status"></p><div id="weather-body"></div></section>
+<section id="reservas" aria-labelledby="reserve-title" hidden><header class="view-heading"><div><h1 id="reserve-title" tabindex="-1">Reservas</h1><p class="small">Localizadores, documentos y contactos.</p></div></header><div id="reserve-body"></div></section>
+</main>
+<footer class="footer">Horas de Canarias, salvo las indicadas para Madrid y Barcelona.</footer>
+</div>
+<nav id="navigation" class="nav glass" aria-label="Secciones"></nav>
+<dialog id="detail" class="sheet" aria-labelledby="sheet-title"><div class="sheet-head"><div><p id="sheet-kicker" class="kicker"></p><h2 class="subheading" id="sheet-title"></h2></div><button id="close-detail" type="button" class="circle" aria-label="Cerrar detalles"></button></div><div id="sheet-content" class="sheet-body"></div></dialog>
+<dialog id="intro" class="splash" aria-labelledby="intro-title">
+<svg class="splash-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#467c9a"/><stop offset="1" stop-color="#eac3a1"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#70a4a8"/><stop offset="1" stop-color="#13394e"/></linearGradient></defs>
+<path fill="url(#sky)" stroke="none" d="M0 0h1200v800H0z"/><circle cx="934" cy="254" r="65" fill="#ffdda5" stroke="none"/><path fill="url(#sea)" stroke="none" d="M0 412h1200v388H0z"/><path fill="#4a6467" stroke="none" d="M0 161l115 40 77 40 38 61 88 16 34 63 84 1 77 55 107 3 74 53-189 27L0 512z"/><path fill="#344b55" stroke="none" d="M0 190l96 38 69 84 39-2 19 70 95 39 61 78 71 20-450 72z"/><path fill="#284350" stroke="none" d="M0 247l60 41 65 54 28 103 55 45 69 62 159 14-181 73L0 743z"/>
+<path fill="none" stroke="#dcf0eb" opacity=".47" d="M600 527h190m110 8h121m-289 59h236m-88 65h280m-618 49h219m-399 42h258"/>
+</svg>
+<img id="cover" class="splash-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Los_Gigantes%2C_Tenerife.jpg/1280px-Los_Gigantes%2C_Tenerife.jpg" alt="" referrerpolicy="no-referrer">
+<button class="circle splash-close glass" type="button" id="close-intro" aria-label="Cerrar portada"></button>
+<div class="splash-content"><p>Planificaci�n de viaje</p><h1 id="intro-title">Tenerife</h1><p>Del 6 al 10 de diciembre de 2026</p><button class="action" type="button" id="start" autofocus>Ver itinerario</button></div>
+<a class="photo-credit" id="photo-credit" href="https://commons.wikimedia.org/wiki/File:Los_Gigantes,_Tenerife.jpg" target="_blank" rel="noopener noreferrer">Foto � 9002Jack, CC0</a></dialog>
+<script>
+"use strict";
+const source = {
+ laguna:"https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-ya-vive-la-Navidad-en-todos-sus-pueblos-y-barrios-tras-completar-los-encendidos-comarcales/",
+ sentidos:"https://www.holaislascanarias.com/senderismo/tenerife/sendero-de-los-sentidos/",
+ parking:"https://www.tenerifeexperiences.com/es/nature/hiking-trails/sendero-los-sentidos-anaga",
+ carreteras:"https://cic.tenerife.es/e-Traffic3/Control?act=detMapInci",
+ senderos:"https://www.tenerifeon.es/",
+ caleton:"https://turismo.garachico.es/index.php?Itemid=33&id_categoria=31&lang=es&option=com_recursos&task=mostrarlistarecursos",
+ caletonReviews:"https://www.tripadvisor.es/Attraction_Review-g319795-d8310996-Reviews-Piscinas_Naturales_El_Caleton-Garachico_Tenerife_Canary_Islands.html",
+ silogia:"https://www.tripadvisor.es/Restaurant_Review-g319795-d15660339-Reviews-Restaurante_Silogia-Garachico_Tenerife_Canary_Islands.html",
+ zicatela:"https://www.tripadvisor.es/Restaurant_Review-g187481-d23777397-Reviews-Zicatela_Tenerife_Restaurant_Cocktail_Bar-Puerto_de_la_Cruz_Tenerife_Canary_Isla.html",
+ cordero:"https://restauranteelcordero.com/Areas/",
+ corderoReviews:"https://guachinches.info/tenerife/el-monte-o-guargacho/restaurante-el-cordero/",
+ roques:"https://www.extr.gobiernodecanarias.org/parquesnacionales/teide/visita/rutas_miradores_y_areas_recreativas/rutas/03_sendero_Roques_Garcia/",
+ muelle:"https://www.tripadvisor.co/Restaurant_Review-g1773834-d15003786-Reviews-Restaurante_Muelle_Viejo-Alcala_Guia_de_Isora_Tenerife_Canary_Islands.html",
+ jaquita:"https://visitguiadeisora.es/que-hacer/costas-playas/la-jaquita/",
+ aena:"https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna/servicios-del-aeropuerto/categorias/zona-de-salidas.html",
+ aemetMontana:"https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_montana/ampliacion",
+ festivos:"https://www.gobiernodecanarias.org/boc/2025/088/1659.html"
+};
+const spots={
+ tfn:["Tenerife Norte",28.4827,-16.3415,"Aeropuerto Tenerife Norte Ciudad de La Laguna"],
+ laguna:["La Laguna",28.4901,-16.3194,"Plaza de la Concepci�n, San Crist�bal de La Laguna"],
+ norte:["Nice&Cozy",28.455,-16.452,"Avenida Berl�n 9, La Matanza de Acentejo"],
+ cruz:["Cruz del Carmen",28.5316,-16.2800,"Centro de Visitantes Cruz del Carmen, Tenerife"],
+ pico:["Pico del Ingl�s",28.5411,-16.2657,"Mirador Pico del Ingl�s, Tenerife"],
+ tag:["Taganana",28.5617,-16.2186,"Taganana, Tenerife"],
+ roque:["Roque de las Bodegas",28.5716,-16.2102,"Playa Roque de las Bodegas, Tenerife"],
+ almaciga:["Alm�ciga",28.5732,-16.2035,"Playa de Alm�ciga, Tenerife"],
+ zicatela:["Zicatela",28.4133,-16.5469,"Zicatela, Paseo de los Dragos 7, Puerto de la Cruz"],
+ laja:["Charco de La Laja",28.3936,-16.6474,"Charco de La Laja, San Juan de la Rambla"],
+ gar:["Garachico",28.3734,-16.7653,"Plaza de la Libertad, Garachico"],
+ caleton:["El Calet�n",28.3750,-16.7668,"Piscinas Naturales El Calet�n, Garachico"],
+ cherfe:["Mirador de Cherfe",28.2948,-16.8343,"Mirador de Cherfe, Tenerife"],
+ masca:["Masca",28.3052,-16.8402,"Caser�o de Masca, Tenerife"],
+ sur:["Local Diamond",28.187,-16.812,"Local Diamond, Calle El Brezo, Agua Dulce, Gu�a de Isora"],
+ roques:["Roques de Garc�a",28.2236,-16.6302,"Mirador de La Ruleta, Roques de Garc�a, Tenerife"],
+ gigantes:["Mirador de Archipenque",28.2400,-16.8370,"Mirador de Archipenque, Los Gigantes"],
+ sanjuan:["Playa San Juan",28.1800,-16.8140,"Playa San Juan, Gu�a de Isora"],
+ cordero:["El Cordero",28.0339,-16.6500,"Restaurante El Cordero, TF-652 8, Guargacho"],
+ alcala:["Alcal�",28.2009,-16.8297,"Muelle de Alcal�, Gu�a de Isora"],
+ jaquita:["La Jaquita",28.2070,-16.8329,"Playa de La Jaquita, Alcal�"]
+};
+const trip=[
+ {n:6,weekday:"Domingo",short:"Dom",area:"La Laguna",title:"Llegada y luces de Navidad",base:"Nice&Cozy",summary:"Un paseo corto para aterrizar en la isla y una cena tranquila cerca del apartamento.",wx:"laguna",
+  events:[
+  ["11:15","Llega Dani a Tenerife Norte","Hora prevista desde Barcelona. Si llega antes, pod�is quedar en llegadas cuando aterrice V�ctor.","pending","tfn"],
+  ["13:25","Llega V�ctor a Tenerife Norte","IB1569 desde Madrid. Equipaje de cabina y bolso peque�o.","fixed","tfn"],
+  ["14:00","Recoger el coche","Shuttle Turisprime en la parada 15. Tened a mano tarjeta f�sica, carn� y DNI.","fixed","tfn"],
+  ["15:15","Comer algo y pasear por La Laguna","45-90 min a vuestro ritmo. De la Concepci�n al Adelantado por Obispo Rey Redondo. Si os apetece esperar a las luces, tomad un caf� y alargad el paseo.","plan","laguna"],
+  ["18:15","Entrar en Nice&Cozy","Hora orientativa. Check-in disponible desde las 15:00. Dejad la compra y la cena cerca de casa.","plan","norte"]],
+  alt:"Si se retrasa el coche o llueve a ratos, haced solo un caf� y un paseo corto. Si est�is cansados, id directos al apartamento.",
+  food:["Cena cerca de casa","Casa Tom�s queda como opci�n de comida en Tegueste si os cuadra la llegada. Est� sin reserva. Tel. 922 63 69 71.",null],
+  stops:["tfn","laguna","norte"],route:["tfn","laguna","norte"],links:[["Navidad en La Laguna",source.laguna]]},
+ {n:7,weekday:"Lunes",short:"Lun",area:"Anaga",title:"Laurisilva y cena en Zicatela",base:"Nice&Cozy",summary:"Bosque por la ma�ana, una sola parada de costa si apetece y descanso antes de la cena.",wx:"anaga",
+  events:[
+  ["09:00","Salir hacia Cruz del Carmen","Calculad unos 40-55 min en coche. Llegar temprano ayuda a encontrar sitio.","plan","cruz"],
+  ["09:50","Sendero de los Sentidos","30-45 min en el trazado 2. Si el suelo est� h�medo o quer�is caminar poco, elegid la pasarela del trazado 1.","plan","cruz"],
+  ["11:00","Mirador Pico del Ingl�s","Parada de 10-15 min si hay visibilidad. Con niebla pod�is seguir hacia la costa.","optional","pico"],
+  ["12:30","Comida en Roque de las Bodegas","Comed con vistas y elegid un paseo corto por Taganana o Alm�ciga. Con mar agitado, quedaos en el paseo.","optional","roque"],
+  ["16:00","Descanso en el apartamento","Guardad la tarde para vosotros antes de salir hacia Puerto de la Cruz.","plan","norte"],
+  ["20:30","Cena en Zicatela","Mesa para dos a nombre de V�ctor. Paseo de los Dragos, 7. Presupuesto orientativo: 30-40 ? por persona.","fixed","zicatela"]],
+  alt:"Si Anaga amanece con niebla cerrada o lluvia persistente, haced un paseo corto en La Laguna o id directos a Puerto de la Cruz. La cena sigue a las 20:30.",
+  food:["Zicatela","Las rese�as destacan la terraza y la cocina fusi�n. Hay opiniones dispares sobre el ritmo del servicio: dejad la noche libre despu�s de cenar.",source.zicatela],
+  stops:["norte","cruz","pico","tag","roque","almaciga","zicatela"],route:["norte","cruz","roque","norte"],links:[["Sendero de los Sentidos",source.sentidos],["Acceso y aparcamiento",source.parking],["Estado de senderos",source.senderos]]},
+ {n:8,weekday:"Martes",short:"Mar",area:"Garachico",title:"Garachico y cambio de base",base:"Local Diamond",summary:"Casco hist�rico, comida sin prisa y tiempo para instalaros en el sur.",wx:"garachico",
+  events:[
+  ["10:00","Salir de Nice&Cozy","Check-out antes de las 11:00. El Charco de La Laja queda como parada breve de mirador si sal�s con margen.","fixed","norte"],
+  ["10:50","Garachico y El Calet�n","Pasead por la plaza de la Libertad y luego por el litoral. Reservad 90 min para disfrutarlo a pie. El Calet�n se puede ver desde arriba.","plan","gar"],
+  ["12:45","Comer en Garachico","Plan flexible para dos. Al ser festivo, confirmad apertura antes de contar con un restaurante concreto.","plan","gar"],
+  ["15:00","Masca y mirador de Cherfe","Haced el desv�o solo con buena visibilidad, carretera abierta y margen para aparcar. Desde Santiago del Teide, por la TF-436. Paseo por el caser�o.","optional","masca"],
+  ["17:00","Entrar en Local Diamond","Hora orientativa. Check-in de 15:00 a 23:00. Tarde libre y cena por la zona.","plan","sur"]],
+  alt:"Si Masca implica demasiadas curvas, lluvia o cola, seguid hacia el alojamiento tras comer. Dejad tambi�n La Laja para un d�a con mejor mar si hay oleaje.",
+  food:["Silog�a, si abre","Opci�n de cocina canaria contempor�nea en la plaza de San Francisco. Para cenar cerca del apartamento, Muelle Viejo en Alcal� sale bien en rese�as por el pescado y las vistas. Consultad el precio si ped�s pescado al peso.",source.silogia],
+  stops:["norte","laja","gar","caleton","cherfe","masca","sur"],route:["norte","gar","sur"],links:[["El Calet�n",source.caleton],["Opiniones de El Calet�n",source.caletonReviews],["Estado de la TF-436",source.carreteras],["Calendario de festivos",source.festivos],["Rese�as de Muelle Viejo",source.muelle]]},
+ {n:9,weekday:"Mi�rcoles",short:"Mi�",area:"Suroeste",title:"Costa, descanso y El Cordero",base:"Local Diamond",summary:"Una ma�ana c�moda junto al mar, la tarde para vosotros y la cena entre plataneras.",wx:"alcala",
+  events:[
+  ["10:30","Pasear por Playa San Juan","Caf� y paseo frente al mar, a 30-60 min de ritmo libre. Si quer�is ver los acantilados, cambiad este paseo por el mirador de Archipenque.","plan","sanjuan"],
+  ["10:30","Roques de Garc�a, alternativa de monta�a","Sustituye el plan costero si os apetece paisaje volc�nico y el acceso est� abierto. Mirador de La Ruleta y paseo corto, o circular de 3,6 km, unas 2 h y dificultad media. Abierto en condiciones normales, sujeto al estado del sendero.","optional","roques"],
+  ["14:00","Comida sencilla y descanso","Tarde libre en el apartamento. Si os apetece, preparad algo all� y disfrutad de la azotea.","plan","sur"],
+  ["20:00","Cena en El Cordero","Id directamente, sin reserva. La web indica mi�rcoles de 13:00 a 23:00. Calculad aprox. 35-50 min por trayecto. 20-30 ? por persona orientativos.","plan","cordero"]],
+  alt:"El plan de costa es el principal. Para elegir la monta�a, consultad el bolet�n, las carreteras y el sendero el mismo d�a. Con hielo, cierres o mala visibilidad, quedaos en el sur.",
+  food:["El Cordero","Las rese�as mencionan raciones generosas y carnes a la brasa. Pedir un entrante y una carne para compartir encaja bien si quer�is probar varios platos.",source.corderoReviews],
+  stops:["sur","sanjuan","gigantes","roques","cordero"],route:["sur","sanjuan","cordero"],links:[["Horario de El Cordero",source.cordero],["Ficha de Roques de Garc�a",source.roques],["Tiempo de monta�a",source.aemetMontana],["Estado de carreteras",source.carreteras]]},
+ {n:10,weekday:"Jueves",short:"Jue",area:"Alcal�",title:"�ltimo paseo y vuelta",base:"Tenerife Norte",summary:"Maletas antes del paseo y tiempo de sobra para el coche y el shuttle.",wx:"alcala",
+  events:[
+  ["09:00","Check-out de Local Diamond","La salida est� disponible de 07:00 a 11:00. Dejad las maletas guardadas antes de salir a pasear.","plan","sur"],
+  ["09:30","Alcal� y La Jaquita","30-45 min ida y vuelta por el paseo, con opci�n de caf�. Salid desde el muelle de Alcal� y girad cuando os apetezca.","plan","alcala"],
+  ["11:45","Salir hacia Tenerife Norte","Dejad margen para la carretera y el repostaje. Objetivo de entrega: 13:15-13:40, sujeto a que Turisprime confirme el adelanto.","plan","tfn"],
+  ["14:20","Estar en la terminal de TFN","Objetivo dos horas antes del primer vuelo. Avisad al recoger el coche que necesit�is adelantar la devoluci�n contratada de las 15:00.","plan","tfn"],
+  ["16:20","Vuela V�ctor a Madrid","IB1574. Llegada indicada: 20:05, hora peninsular.","fixed","tfn"],
+  ["16:40","Vuela Dani a Barcelona","Salida y llegada provisional a las 21:00, hora peninsular. Cotejad ambas horas con su billete.","pending","tfn"]],
+  alt:"Si amanece con lluvia, desayunad tranquilos y salid al aeropuerto con el mismo margen. Si cambia el tr�fico o la devoluci�n, priorizad el vuelo.",
+  food:["Caf� antes de volver","Para comer, pod�is llevar algo del apartamento o prever una parada breve cerca de TFN.",null],
+  stops:["sur","alcala","jaquita","tfn"],route:["sur","alcala","tfn"],links:[["Paseo de La Jaquita",source.jaquita],["Antelaci�n del aeropuerto",source.aena]]}
+];
+const meteo={
+ laguna:["La Laguna",28.4875,-16.3147,"https://www.aemet.es/es/eltiempo/prediccion/municipios/san-cristobal-de-la-laguna-id38023",{6:[13,20,75,"Chubascos posibles por la tarde"],7:[14,19,10,"Poco nuboso con intervalos"]}],
+ anaga:["Cruz del Carmen � Anaga",28.5316,-16.2800,"https://www.aemet.es/es/eltiempo/prediccion/municipios/san-cristobal-de-la-laguna-id38023",{}],
+ garachico:["Garachico",28.3734,-16.7653,"https://www.aemet.es/es/eltiempo/prediccion/municipios/garachico-id38015",{8:[15,22,65,"Nubes y posible lluvia d�bil"]}],
+ alcala:["Alcal� � costa suroeste",28.201,-16.8297,"https://www.aemet.es/es/eltiempo/prediccion/playas/san-juan-3801905",{}],
+ guia:["Gu�a de Isora � casco",28.208,-16.777,"https://www.aemet.es/es/eltiempo/prediccion/municipios/guia-de-isora-id38019",{8:[13,20,65,"Nuboso con lluvia d�bil"],9:[11,20,45,"Intervalos nubosos"],10:[11,22,65,"Posible lluvia d�bil"]}],
+ roques:["Roques de Garc�a � monta�a",28.2236,-16.6302,source.aemetMontana,{}],
+ matanza:["La Matanza � casco",28.4516,-16.4444,"https://www.aemet.es/es/eltiempo/prediccion/municipios/matanza-de-acentejo-la-id38025",{6:[12,20,75,"Posible lluvia d�bil"],7:[12,19,10,"Intervalos nubosos"]}]
+};
+const reservations=[
+ ["Vuelos de V�ctor","Confirmados","fixed",[
+  "Dom 6 � Iberia IB1569 � Madrid 11:30 (peninsular)  Tenerife Norte 13:25.",
+  "Jue 10 � Iberia IB1574 � Tenerife Norte 16:20  Madrid 20:05 (peninsular). Madrid figura en el correo y en el adjunto.",
+  "Maleta de cabina y bolso peque�o. 108 ? pagados."],
+  ["eDreams: Consultar confirmaci�n privada","Localizador Iberia: Consultar confirmaci�n privada"],[]],
+ ["Vuelos de Dani","Horarios por verificar","pending",[
+  "Dom 6 � Barcelona 08:40 (peninsular)  Tenerife Norte 11:15.",
+  "Jue 10 � Tenerife Norte 16:40  Barcelona 21:00 (peninsular).",
+  "El adjunto indica billetes comprados. Los horarios de Vueling y el importe orientativo de 135,98 ? siguen pendientes de cotejar."],[],[]],
+ ["Coche � Turisprime","Confirmado","fixed",[
+  "Dom 6, 14:00 � Recogida en Tenerife Norte. Shuttle gratuito en parada 15.",
+  "Jue 10, 15:00 � Devoluci�n contratada. Pactad al recoger una entrega entre 13:15 y 13:40 para llegar a la terminal con margen.",
+  "VW Polo o similar, manual, lleno-lleno y km ilimitado. 90,71 ? pagados.",
+  "Fianza de 350 ? con tarjeta f�sica a nombre de V�ctor. Llevad carn� f�sico y DNI. Cobertura por reembolso seg�n el adjunto."],
+  ["DiscoverCars: Consultar confirmaci�n privada","Confirmaci�n Turisprime: Consultar confirmaci�n privada"],[["Llamar a Turisprime","tel:+34672224323"]]],
+ ["Nice&Cozy � La Matanza","Confirmado","fixed",[
+  "Av. Berl�n, 9. Dos noches, del 6 al 8 dic.",
+  "Entrada desde las 15:00. Salida antes de las 11:00. 161 ? pagados."],
+  ["C�digo Airbnb: Consultar confirmaci�n privada"],[["Airbnb","https://www.airbnb.es/rooms/49422869"],["Llamar a Nataliya","tel:+34671370443"],["C�mo llegar",mapsLink("norte")]]],
+ ["Local Diamond � Agua Dulce","Confirmado","fixed",[
+  "Calle El Brezo, Gu�a de Isora. Dos noches, del 8 al 10 dic.",
+  "Entrada de 15:00 a 23:00. Salida de 07:00 a 11:00. 191,54 ? pagados. Tarifa no reembolsable."],
+  ["Reserva Booking: Consultar confirmaci�n privada","PIN: Consultar confirmaci�n privada"],[["Booking","https://www.booking.com/hotel/es/local-diamant.html"],["Llamar al alojamiento","tel:+34634309730"],["C�mo llegar",mapsLink("sur")]]],
+ ["Zicatela � Puerto de la Cruz","Confirmada","fixed",[
+  "Lun 7, 20:30 � Mesa para dos a nombre de V�ctor.",
+  "Paseo de los Dragos, 7. Precio orientativo de 30-40 ? por persona. Pago all�."],[],[["C�mo llegar",mapsLink("zicatela")],["Leer rese�as",source.zicatela]]],
+ ["El Cordero � Guargacho","Sin reserva","optional",[
+  "Mi� 9, 20:00 � Hora propuesta para ir directamente.",
+  "TF-652, 8. Precio orientativo de 20-30 ? por persona."],[],[["Horario",source.cordero],["Llamar","tel:+34610186000"],["C�mo llegar",mapsLink("cordero")]]]
+];
+const checklist=["Cotejar los vuelos de Dani con sus billetes","Preparar DNI, carn� y tarjeta f�sica","Confirmar la entrega anticipada del coche","Guardar las instrucciones de entrada a los dos alojamientos"];
+
+const glyphs={
+ hills:'<path d="m2 19 7-11 5 7 3-4 5 8H2Z"/><circle cx="17.5" cy="5.5" r="2"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-14 5h2m3 0h2m-7 3h2"/>',
+ map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"/>',
+ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>',
+ cloud:'<path d="M6 17a4 4 0 0 1-.7-8A6 6 0 0 1 17 10a3.5 3.5 0 1 1 .5 7Z"/>',
+ rain:'<path d="M6 15a4 4 0 0 1-.7-8A6 6 0 0 1 17 8a3.5 3.5 0 1 1 .5 7ZM9 18l-1 3m6-3-1 3m6-3-1 3"/>',
+ moon:'<path d="M20 15.5A9 9 0 0 1 8.5 4 9 9 0 1 0 20 15.5Z"/>',
+ snow:'<path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 3 3-3M9 20l3-3 3 3"/>',
+ wind:'<path d="M3 8h13a2 2 0 1 0-2-2M3 12h16a2 2 0 1 1-2 2M5 16h6a2 2 0 1 1-2 2"/>',
+ drop:'<path d="M12 3C10 6 6 10 6 14a6 6 0 0 0 12 0c0-4-4-8-6-11Z"/>',
+ sunrise:'<path d="M3 17h18M4 20h16m-12-5a4 4 0 0 1 8 0M12 3v5m-2-3 2-2 2 2M4 11l2 2m14-2-2 2"/>',
+ sunset:'<path d="M3 17h18M4 20h16m-12-5a4 4 0 0 1 8 0M12 3v5m-2-2 2 2 2-2M4 11l2 2m14-2-2 2"/>',
+ ticket:'<path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6V7Zm12-2v2m0 4v2m0 4v2"/>',
+ pin:'<path d="M19 10c0 6-7 11-7 11s-7-5-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/>',
+ arrow:'<path d="M6 18 18 6M8 6h10v10"/>',
+ chevron:'<path d="m9 5 7 7-7 7"/>',
+ x:'<path d="m6 6 12 12M18 6 6 18"/>',
+ phone:'<path d="M6 3 3 6c1 7 8 14 15 15l3-3-4-4-3 2a14 14 0 0 1-6-6l2-3Z"/>',
+ plane:'<path d="M22 3c-1-1-3 0-4 1l-4 4-9-2-2 2 7 4-4 4-3-1-2 2 5 2 2 4 2-2-1-3 4-4 4 7 2-2-2-9 4-4c1-1 2-3 1-4Z" transform="scale(.9) translate(1 1)"/>',
+ bed:'<path d="M3 20v-9m18 9v-9M3 17h18M5 11V5h14v6M3 13v-2h18v2M8 11V8h8v3"/>',
+ car:'<path d="M4 16h16v-6l-2-5H6l-2 5v6Zm0-6h16M6 16v3m12-3v3M7 13h1m8 0h1"/>',
+ food:'<path d="M5 3v7m4-7v7m-2 1v10m-3-14v2a3 3 0 0 0 6 0V7m9-4c-4 2-5 5-5 9h5m0-9v18"/>'
+};
+const icon=name=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+glyphs[name]+'</svg>';
+const q=selector=>document.querySelector(selector);
+const sections=[["plan","Itinerario","calendar"],["mapa","Mapa","map"],["tiempo","Tiempo","sun"],["reservas","Reservas","ticket"]];
+const clockFmt=new Intl.DateTimeFormat("sv-SE",{timeZone:"Atlantic/Canary",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+const clock=()=>{const p=Object.fromEntries(clockFmt.formatToParts(new Date()).map(x=>[x.type,x.value]));return {date:[p.year,p.month,p.day].join("-"),time:p.hour+":"+p.minute};};
+const dateKey=n=>"2026-12-"+String(n).padStart(2,"0");
+const todayDay=()=>{const date=clock().date;return trip.find(t=>dateKey(t.n)===date)?.n;};
+const readSaved=key=>{try{return JSON.parse(localStorage.getItem("tfe2026:"+key));}catch{return null;}};
+const save=(key,value)=>{try{localStorage.setItem("tfe2026:"+key,JSON.stringify(value));}catch{}};
+const escapeText=value=>String(value).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+let day=todayDay()||6, wxDay=day, zone=trip.find(t=>t.n===wxDay).wx, wxHour=null, active="plan", mapDay=0;
+const fromDay=n=>trip.find(t=>t.n===n);
+const ext=(label,href,cls="action",glyph)=>'<a class="'+cls+'" href="'+escapeText(href)+'"'+(href.startsWith("tel:")?"":' target="_blank" rel="noopener noreferrer"')+'>'+(glyph?icon(glyph):'')+escapeText(label)+'</a>';
+function mapsLink(key){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(spots[key][3]);}
+function directions(keys,mode="driving"){
+ const params=new URLSearchParams({api:"1",origin:spots[keys[0]][3],destination:spots[keys.at(-1)][3],travelmode:mode});
+ if(keys.length>2)params.set("waypoints",keys.slice(1,-1).map(key=>spots[key][3]).join("|"));
+ return "https://www.google.com/maps/dir/?"+params.toString();
+}
+const tag=(label,cls="")=>'<span class="tag '+cls+'">'+label+'</span>';
+const typeLabel={fixed:"Confirmado",optional:"Opcional",pending:"Por verificar"};
+const gmail=id=>"https://mail.google.com/";
+const docs={
+  vic:[["Confirmaci�n del vuelo",gmail("1a1e1160b5bcd68c"),"ticket"],["Check-in y tarjeta","https://www.iberiaexpress.com/en/general-info/passenger-information/before-you-go/manage-bookings","plane"]],
+  dani:[["Gestionar vuelo en Vueling","https://www.vueling.com/es/servicios-vueling/gestion-de-reserva","plane"]],
+  car:[["Vale PDF en Gmail",gmail("1a1dcb94c5fd6e17"),"ticket"],["Turisprime","tel:+34672224323","phone"]],
+  north:[["Confirmaci�n Airbnb",gmail("1a1eada47e4eb8d8"),"ticket"],["Nataliya","tel:+34671370443","phone"]],
+  south:[["Confirmaci�n Booking",gmail("1a1df545f5242f9c"),"ticket"],["Alojamiento","tel:+34634309730","phone"]],
+  zicatela:[["Rese�as y carta",source.zicatela,"arrow"]],
+  cordero:[["Web y horario",source.cordero,"arrow"],["El Cordero","tel:+34610186000","phone"]]
+};
+const eventExtras={
+ "6-0":docs.dani,"6-1":docs.vic,"6-2":docs.car,"6-3":[["Luces de Navidad",source.laguna,"arrow"]],"6-4":docs.north,
+ "7-1":[["Ficha del sendero",source.sentidos,"arrow"]],"7-5":docs.zicatela,
+ "8-0":docs.north,"8-1":[["El Calet�n",source.caleton,"arrow"]],"8-3":[["Estado de la TF-436",source.carreteras,"arrow"]],"8-4":docs.south,
+ "9-1":[["Ficha de la ruta",source.roques,"arrow"]],"9-3":docs.cordero,
+ "10-0":docs.south,"10-1":[["Ruta a pie",directions(["alcala","jaquita"],"walking"),"map"]],"10-2":docs.car,"10-4":docs.vic,"10-5":docs.dani
+};
+function actionLinks(links){
+ return links.map(([label,href,glyph])=>ext(label,href,"action",glyph)).join("");
+}
+function eventActions(t,index){
+ const key=t.events[index][4];
+ return actionLinks([...(key?[["Google Maps",mapsLink(key),"pin"]]:[]),...(eventExtras[t.n+"-"+index]||[])]);
+}
+function openSheet(title,kicker,content){
+ q("#sheet-title").textContent=title;
+ q("#sheet-kicker").textContent=kicker;
+ q("#sheet-content").innerHTML=content;
+ if(!q("#detail").open)q("#detail").showModal();
+}
+function eventSheet(n,index){
+ const t=fromDay(n), [time,title,body,status]=t.events[index];
+ openSheet(title,t.weekday+" "+n+" de diciembre � "+time+' (Canarias)',
+   (typeLabel[status]?tag(typeLabel[status],status):"")+'<p>'+escapeText(body)+'</p><div class="actions">'+eventActions(t,index)+'</div>');
+}
+function showView(view,focus=true){
+ active=view;
+ sections.forEach(([key])=>{
+  q("#"+key).hidden=key!==view;
+  const btn=q('[data-view="'+key+'"]');
+  if(key===view)btn.setAttribute("aria-current","page");
+  else btn.removeAttribute("aria-current");
+ });
+ if(view==="plan")renderPlan();
+ if(view==="mapa")renderMap();
+ if(view==="tiempo"){renderWeather();requestWeather();}
+ if(view==="reservas")renderReserves();
+ if(focus){
+  q("#"+view+" h1")?.focus({preventScroll:true});
+  window.scrollTo(0,0);
+ }
+}
+function dayStrip(container,selected,mode){
+ const el=q(container);
+ const keepFocus=el.contains(document.activeElement);
+ el.innerHTML=trip.map(t=>'<button type="button" class="day" data-'+mode+'="'+t.n+'" aria-label="'+t.weekday+' '+t.n+' de diciembre" '+(todayDay()===t.n?'aria-current="date" ':'')+'aria-pressed="'+(t.n===selected)+'"><span>'+t.short+'</span><b>'+t.n+'</b></button>').join("");
+ if(keepFocus)el.querySelector('[data-'+mode+'="'+selected+'"]')?.focus({preventScroll:true});
+}
+function liveState(t){
+ const now=clock();
+ if(now.date!==dateKey(t.n))return {now:null,next:-1};
+ const next=t.events.findIndex(([time,,,status])=>time>=now.time&&status!=="optional");
+ return {now:now.time,next};
+}
+function liveLine(time){
+ return '<li class="now-line" aria-label="Ahora, '+time+'"><time>'+time+'</time><span class="now-text">Ahora</span></li>';
+}
+function renderPlan(){
+ const t=fromDay(day),{now,next}=liveState(t);
+ dayStrip("#plan-days",day,"plan-day");
+ let lineShown=false;
+ const list=t.events.map(([time,title,body,status],i)=>{
+  let insert="";
+  if(now&&!lineShown&&time>=now){insert=liveLine(now);lineShown=true;}
+  const isNext=i===next;
+  return insert+'<li class="'+(isNext?'upcoming':now&&time<now?'past':'')+'"><time datetime="'+dateKey(day)+'T'+time+'">'+time+'</time><div class="track" aria-hidden="true"></div><article class="panel event-card"><div class="event-head"><h3>'+title+'</h3><div>'+(isNext?tag("A continuaci�n","next")+" ":"")+(typeLabel[status]?tag(typeLabel[status],status):"")+'</div></div><p>'+escapeText(body)+'</p><div class="actions">'+eventActions(t,i)+'</div></article></li>';
+ }).join("");
+ const wx=dayWeather(day,t.wx);
+ const isAltFood=t.n===8;
+ const foodText=isAltFood?"Silog�a cierra el martes. Pod�is comer sin desviaros en el casco de Garachico. El Parralito, en Icod, es otra opci�n si decid�s parar antes de Garachico.":t.food[1];
+ const foodExtra=isAltFood?ext("Llamar a El Parralito","tel:+34922810245","action","phone"):t.food[2]?ext("Leer rese�as",t.food[2],"action","arrow"):"";
+ q("#plan-body").innerHTML='<div class="panel day-summary"><div><p class="kicker">'+t.weekday+' '+day+' dic � '+t.base+'</p><h2 class="subheading">'+t.title+'</h2><p class="small">'+t.summary+'</p></div><button class="action wx-chip" type="button" data-weather-jump="'+day+'">'+icon(wx.icon)+' '+(wx.max!=null?temperature(wx.min)+" / "+temperature(wx.max):"Ver tiempo")+'</button></div><div class="layout"><ol class="timeline" aria-label="Agenda del d�a">'+list+(now&&!lineShown?liveLine(now):"")+'</ol><aside class="stack"><article class="panel note"><h2 class="panel-title">Si cambia el plan</h2><p class="small">'+t.alt+'</p></article><article class="panel note"><h2 class="panel-title">'+(isAltFood?"Comer en Garachico":t.food[0])+'</h2><p class="small">'+foodText+'</p>'+foodExtra+'</article><details class="panel note"><summary class="panel-title">Fuentes de este d�a</summary><div class="actions">'+t.links.filter(([label])=>!isAltFood||label!=="Rese�as de Silog�a").map(([label,href])=>ext(label,href,"action neutral","arrow")).join("")+'</div></details></aside></div>';
+}
+const cover=q("#cover");
+function hideFailedCover(){cover.hidden=true;q("#photo-credit").hidden=true;}
+cover.addEventListener("error",hideFailedCover);
+if(cover.complete&&!cover.naturalWidth)hideFailedCover();
+q("#brand-icon").innerHTML=icon("hills");
+q("#close-intro").innerHTML=icon("x");
+q("#close-detail").innerHTML=icon("x");
+q("#navigation").innerHTML=sections.map(([key,label,glyph])=>'<button class="nav-button" type="button" data-view="'+key+'" aria-controls="'+key+'">'+icon(glyph)+label+'</button>').join("");
+
+const tones={6:"#514dbb",7:"#157fa7",8:"#9a4f15",9:"#aa3669",10:"#198563"};
+const routeKeys={
+ 6:["tfn","laguna","norte"],
+ 7:["norte","cruz","roque","norte","zicatela","norte"],
+ 8:["norte","gar","sur"],
+ 9:["sur","sanjuan","sur","cordero","sur"],
+ 10:["sur","alcala","tfn"]
+};
+const anchors={
+ costa:[28.388,-16.597],orotava:[28.394,-16.531],realejos:[28.388,-16.580],guincho:[28.370,-16.739],
+ tacoronte:[28.477,-16.413],anaga:[28.510,-16.296],tf12:[28.533,-16.245],taganana:[28.559,-16.217],
+ tanques:[28.355,-16.779],santiago:[28.294,-16.815],isora:[28.210,-16.771],
+ arma:[28.142,-16.753],adeje:[28.111,-16.728],chafiras:[28.051,-16.598],granadilla:[28.092,-16.554],
+ arico:[28.178,-16.462],fasnia:[28.228,-16.416],guimar:[28.302,-16.376],candelaria:[28.358,-16.366],santacruz:[28.440,-16.305]
+};
+const northRoad=["tacoronte","orotava","realejos","costa","guincho"];
+const southRoad=["isora","arma","adeje","chafiras"];
+const guides={
+ 6:["tfn","laguna","tfn","tacoronte","norte"],
+ 7:["norte","tacoronte","tfn","laguna","anaga","cruz","tf12","taganana","roque","taganana","tf12","cruz","anaga","laguna","tfn","tacoronte","norte","orotava","zicatela","orotava","norte"],
+ 8:["norte",...northRoad.slice(1),"gar","tanques","santiago","isora","sur"],
+ 9:["sur","sanjuan","sur",...southRoad,"cordero",...[...southRoad].reverse(),"sur"],
+ 10:["sur","alcala",...southRoad,"granadilla","arico","fasnia","guimar","candelaria","santacruz","tfn"]
+};
+const point=k=>anchors[k]||spots[k].slice(1,3);
+const eventRouteKeys={
+ 6:{laguna:[3],tfn:[0,1,2],norte:[4]},
+ 7:{norte:[4],cruz:[0,1],pico:[2],tag:[3],roque:[3],almaciga:[3],zicatela:[5]},
+ 8:{norte:[0],laja:[],gar:[1,2],caleton:[1],cherfe:[3],masca:[3],sur:[4]},
+ 9:{sur:[2],sanjuan:[0],gigantes:[0],roques:[1],cordero:[3]},
+ 10:{sur:[0],alcala:[1],jaquita:[1],tfn:[2,3,4,5]}
+};
+const mapGroups={
+ laja:"Parada opcional en el mirador del Charco de La Laja si sal�s con margen. No est� en el trayecto principal.",
+ tag:"Paseo opcional por Taganana, asociado a la parada de costa del lunes.",
+ almaciga:"Alternativa de costa al paseo por Taganana. Arena negra y vistas al Atl�ntico.",
+ gigantes:"Alternativa de la ma�ana del mi�rcoles. Mirador de Archipenque y vistas de los acantilados.",
+ cherfe:"Mirador en el desv�o opcional a Masca. Revisad la TF-436 el mismo d�a.",
+ caleton:"Piscinas naturales junto al casco de Garachico. Pod�is verlas desde arriba si hay oleaje.",
+ jaquita:"Tramo costero del paseo del jueves. Desde Alcal�, unos 30-45 min ida y vuelta."
+};
+const optionalStops=new Set(["pico","tag","almaciga","laja","cherfe","masca","gigantes","roques"]);
+const coastline=[[-16.919,28.343],[-16.904,28.357],[-16.844,28.373],[-16.759,28.376],[-16.710,28.388],[-16.648,28.399],[-16.564,28.414],[-16.549,28.427],[-16.478,28.438],[-16.451,28.462],[-16.412,28.493],[-16.375,28.521],[-16.334,28.542],[-16.266,28.567],[-16.224,28.578],[-16.175,28.585],[-16.138,28.573],[-16.121,28.549],[-16.137,28.522],[-16.179,28.501],[-16.215,28.480],[-16.252,28.459],[-16.258,28.418],[-16.306,28.397],[-16.351,28.327],[-16.365,28.287],[-16.396,28.207],[-16.447,28.131],[-16.507,28.070],[-16.542,28.037],[-16.584,28.017],[-16.665,27.999],[-16.734,28.055],[-16.754,28.094],[-16.771,28.134],[-16.817,28.175],[-16.834,28.203],[-16.841,28.241],[-16.858,28.271],[-16.913,28.317],[-16.926,28.341]];
+let leaflet=null, overlay=null, leafletReady=false, leafletFailed=false, leafletPromise=null, mapRequest=0;
+const routes=Object.fromEntries(trip.map(t=>[t.n,guides[t.n].map(point)]));
+const exact=new Set(), tried=new Set();
+function visibleDays(){return mapDay?[mapDay]:trip.map(t=>t.n);}
+function markerStops(){
+ const result=new Map();
+ visibleDays().forEach(n=>fromDay(n).stops.forEach(k=>{
+  if(!result.has(k))result.set(k,[]);
+  result.get(k).push(n);
+ }));
+ return [...result];
+}
+function mapBounds(markers){
+ if(!mapDay)return [28.0,-16.96,28.62,-16.10];
+ const points=[...markers.map(([key])=>point(key)),...routes[mapDay]];
+ return [Math.min(...points.map(p=>p[0]))-.032,Math.min(...points.map(p=>p[1]))-.033,Math.max(...points.map(p=>p[0]))+.032,Math.max(...points.map(p=>p[1]))+.033];
+}
+function mapMarker(key,numbers,fallbackIndex){
+ const available=numbers.includes(mapDay)?mapDay:numbers[0];
+ return {number:mapDay?fromDay(available).stops.indexOf(key)+1:fallbackIndex+1,color:tones[available],label:spots[key][0]};
+}
+function drawOffline(){
+ const entries=markerStops();
+ const [south,west,north,east]=mapBounds(entries);
+ const spanX=(east-west)*Math.cos(.5), spanY=north-south;
+ const width=630,height=Math.max(300,Math.min(530,630*spanY/spanX));
+ const scale=Math.min((width-28)/spanX,(height-28)/spanY);
+ const x=lon=>width/2+(lon-(east+west)/2)*scale*Math.cos(.5);
+ const y=lat=>height/2+(lat-(north+south)/2)*scale;
+ const coords=pts=>pts.map(([lat,lon])=>x(lon).toFixed(1)+","+y(lat).toFixed(1)).join(" ");
+ const path=visibleDays().map(n=>'<polyline points="'+coords(routes[n])+'" stroke="white" stroke-width="6" fill="none" opacity=".8" vector-effect="non-scaling-stroke"/><polyline points="'+coords(routes[n])+'" stroke="'+tones[n]+'" stroke-width="3.1" fill="none" opacity=".94" '+(exact.has(n)?'':'stroke-dasharray="6 4" ')+'vector-effect="non-scaling-stroke"/>').join("");
+ const dots=entries.map(([key,dates],i)=>{
+  const [lat,lon]=point(key), marker=mapMarker(key,dates,i);
+  return '<g transform="translate('+x(lon).toFixed(2)+' '+y(lat).toFixed(2)+')" data-pin="'+key+'" role="button" tabindex="0" aria-label="'+escapeText(marker.label)+'" aria-haspopup="dialog"><title>'+escapeText(marker.label)+'</title><circle r="13" fill="'+marker.color+'" stroke="#fff" stroke-width="2"/><text y=".5" text-anchor="middle" dominant-baseline="central" fill="#fff" stroke="none" font-family="system-ui" font-size="9" font-weight="750">'+marker.number+'</text></g>';
+ }).join("");
+ return '<svg class="map-fallback" viewBox="0 0 '+width+' '+height+'" aria-label="Mapa esquem�tico de Tenerife"><polygon points="'+coords(coastline.map(([lng,lat])=>[lat,lng]))+'" fill="#eaf0e4" stroke="#99b7aa" stroke-width="1"/><text class="map-label" x="14" y="23">OC�ANO ATL�NTICO</text>'+path+dots+'</svg>';
+}
+function loadLeaflet(){
+ if(leafletPromise)return leafletPromise;
+ const css=document.createElement("link");
+ css.rel="stylesheet";css.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+ css.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";css.crossOrigin="anonymous";
+ document.head.append(css);
+ leafletPromise=new Promise((resolve,reject)=>{
+  const js=document.createElement("script");
+  js.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+  js.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";js.crossOrigin="anonymous";
+  js.onload=()=>window.L?resolve(window.L):reject();
+  js.onerror=reject;
+  document.head.append(js);
+ });
+ return leafletPromise;
+}
+function drawOnline(refit){
+ if(!leafletReady)return;
+ const L=window.L;
+ overlay.clearLayers();
+ visibleDays().forEach(n=>{
+  const style={weight:4,color:tones[n],opacity:.91,interactive:false};
+  L.polyline(routes[n],{weight:7,color:"white",opacity:.78,interactive:false}).addTo(overlay);
+  L.polyline(routes[n],exact.has(n)?style:{...style,dashArray:"6 6"}).addTo(overlay);
+ });
+ const entries=markerStops();
+ entries.forEach(([key,dates],i)=>{
+  const marker=mapMarker(key,dates,i);
+  const markerIcon=L.divIcon({className:"",html:'<span class="map-pin" style="background:'+marker.color+'">'+marker.number+'</span>',iconAnchor:[12,12],iconSize:[25,25]});
+  L.marker(point(key),{icon:markerIcon,title:marker.label,alt:marker.label}).addTo(overlay).on("click",()=>showStop(key));
+ });
+ if(refit){
+  const [s,w,n,e]=mapBounds(entries);
+  leaflet.invalidateSize();
+  leaflet.fitBounds([[s,w],[n,e]],{animate:false});
+ }
+}
+function drawMapSurface(refit=true){
+ const shell=q("#map");
+ let fallback=shell.querySelector(".fallback-layer");
+ if(!fallback){fallback=document.createElement("div");fallback.className="fallback-layer";shell.append(fallback);}
+ fallback.innerHTML=drawOffline();
+ fallback.hidden=leafletReady;
+ drawOnline(refit);
+ const allRoad=visibleDays().every(n=>exact.has(n));
+ q("#map-caption").textContent=allRoad?"Trazados por carretera calculados con OSRM.":"L�nea discontinua: recorrido aproximado. Comprueba el trayecto antes de conducir.";
+}
+function activateMap(){
+ if(leaflet||leafletFailed)return;
+ loadLeaflet().then(L=>{
+  if(leaflet)return;
+  const layer=document.createElement("div");
+  q("#map").append(layer);
+  leaflet=L.map(layer,{scrollWheelZoom:false,attributionControl:true});
+  leaflet.attributionControl.setPrefix(false);
+  const tiles=L.tileLayer("https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",{maxZoom:19,attribution:'� <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> � � <a href="https://carto.com/attributions">CARTO</a>'});
+  tiles.once("tileload",()=>{
+   layer.classList.add("is-online");
+   leafletReady=true;
+   if(active==="mapa")drawMapSurface(false);
+  });
+  tiles.addTo(leaflet);
+  overlay=L.layerGroup().addTo(leaflet);
+  const [s,w,n,e]=mapBounds(markerStops());
+  if(active==="mapa")leaflet.fitBounds([[s,w],[n,e]],{animate:false});
+ }).catch(()=>{leafletFailed=true;});
+}
+async function requestRoad(n){
+ if(tried.has(n))return;
+ tried.add(n);
+ const cache=readSaved("road3-"+n);
+ if(Array.isArray(cache)&&cache.length>2){routes[n]=cache;exact.add(n);if(active==="mapa")drawMapSurface(false);return;}
+ const coords=routeKeys[n].map(point).map(([lat,lon])=>lon+","+lat).join(";");
+ try{
+  const result=await net("https://routing.openstreetmap.de/routed-car/route/v1/driving/"+coords+"?overview=full&geometries=geojson&steps=false",6500);
+  const geometry=result.routes?.[0]?.geometry?.coordinates;
+  if(!Array.isArray(geometry)||geometry.length<3)return;
+  routes[n]=geometry.map(([lon,lat])=>[lat,lon]);exact.add(n);save("road3-"+n,routes[n]);
+  if(active==="mapa")drawMapSurface(false);
+ }catch{}
+}
+async function queueRoads(days,id){
+ for(const n of days){
+  if(id!==mapRequest||active!=="mapa")return;
+  await requestRoad(n);
+ }
+}
+function renderMap(){
+ const filter=q("#map-days"), keepFocus=filter.contains(document.activeElement);
+ filter.innerHTML=[[0,"Todos"],...trip.map(t=>[t.n,t.short+" "+t.n])].map(([n,label])=>'<button type="button" class="chip" data-map-day="'+n+'" aria-pressed="'+(mapDay===n)+'">'+label+'</button>').join("");
+ if(keepFocus)filter.querySelector('[data-map-day="'+mapDay+'"]')?.focus({preventScroll:true});
+ const entries=markerStops(), days=visibleDays();
+ const legend='<div class="legend">'+days.map(n=>'<span><i style="background:'+tones[n]+'"></i>'+fromDay(n).short+' '+n+'</span>').join("")+'</div>';
+ const paths=mapDay?'<div class="actions">'+ext("Trayecto del d�a",directions(routeKeys[mapDay]),"action primary","arrow")+(mapDay===8?ext("Variante por Masca",directions(["gar","cherfe","masca","sur"]),"action","car"):"")+(mapDay===9?ext("Variante a Roques de Garc�a",directions(["sur","roques","sur"]),"action","car"):"")+'</div>':"";
+ q("#map-stops").innerHTML='<h2 class="panel-title">'+(mapDay?"Paradas del "+fromDay(mapDay).weekday.toLowerCase():"Paradas de Tenerife")+'</h2>'+legend+paths+'<ol class="stops-list">'+entries.map(([key,dates],i)=>{
+  const m=mapMarker(key,dates,i);
+  return '<li><button type="button" class="stop-row" data-pin="'+key+'"><span><i>'+m.number+'</i>'+m.label+(mapDay&&optionalStops.has(key)?tag("Opcional","optional"):"")+'</span>'+icon("chevron")+'</button></li>';
+ }).join("")+'</ol>';
+ drawMapSurface();
+ if(leaflet&&!leafletReady){
+  const [s,w,n,e]=mapBounds(entries);
+  leaflet.invalidateSize();
+  leaflet.fitBounds([[s,w],[n,e]],{animate:false});
+ }
+ activateMap();
+ queueRoads(days,++mapRequest);
+}
+function showStop(key){
+ const dates=visibleDays().filter(n=>fromDay(n).stops.includes(key));
+ const events=dates.flatMap(n=>(eventRouteKeys[n][key]||[]).map(index=>[n,index]));
+ if(events.length===1&&!mapGroups[key]){eventSheet(...events[0]);return;}
+ const related=events.map(([n,index])=>{
+  const t=fromDay(n),[time,title,body,status]=t.events[index];
+  return '<article class="panel"><div class="event-head"><h3 class="panel-title">'+escapeText(title)+'</h3>'+(typeLabel[status]?tag(typeLabel[status],status):"")+'</div><p class="kicker">'+t.short+' '+n+' dic � '+time+'</p><p>'+escapeText(body)+'</p><div class="actions">'+eventActions(t,index)+'</div></article>';
+ }).join("");
+ openSheet(spots[key][0],dates.map(n=>fromDay(n).short+" "+n).join(" � "),(mapGroups[key]?'<p>'+mapGroups[key]+'</p>':"")+'<div class="stack">'+related+'</div><div class="actions">'+ext("Google Maps",mapsLink(key),"action","pin")+'</div>');
+}
+
+let weatherCache=readSaved("hourly4"), requesting=false, weatherMessage="", weatherRequested=false;
+const zoneNames={laguna:"La Laguna",anaga:"Cruz del Carmen � Anaga",garachico:"Garachico",alcala:"Alcal� � Costa suroeste",guia:"Gu�a de Isora",roques:"Roques de Garc�a",matanza:"La Matanza"};
+const hourlyKeys=["temperature_2m","apparent_temperature","relative_humidity_2m","precipitation_probability","precipitation","weather_code","cloud_cover","wind_speed_10m","sunshine_duration","is_day"];
+const dailyKeys=["temperature_2m_min","temperature_2m_max","weather_code","sunrise","sunset","precipitation_probability_max","precipitation_sum","sunshine_duration","wind_speed_10m_max","uv_index_max"];
+async function net(url,timeout){
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),timeout);
+ try{
+  const result=await fetch(url,{signal:controller.signal,referrerPolicy:"no-referrer"});
+  if(!result.ok)throw Error("HTTP "+result.status);
+  return await result.json();
+ }finally{clearTimeout(timer);}
+}
+function weatherType(code,isDay=1){
+ if(!Number.isFinite(code))return ["","cloud"];
+ if(code===0)return [isDay?"Despejado":"Noche despejada",isDay?"sun":"moon"];
+ if(code<=2)return ["Intervalos nubosos",isDay?"cloud":"moon"];
+ if(code===3)return ["Cubierto","cloud"];
+ if(code<=48)return ["Niebla","cloud"];
+ if(code>=95)return ["Tormenta","rain"];
+ if((code>=71&&code<=77)||code===85||code===86)return ["Nieve posible","snow"];
+ return ["Lluvia o chubascos","rain"];
+}
+const quantity=(value,suffix)=>Number.isFinite(value)?new Intl.NumberFormat("es-ES",{maximumFractionDigits:1}).format(value)+suffix:"-";
+const temperature=value=>Number.isFinite(value)?Math.round(value)+"�":"-";
+const wxAt=(group,key,index)=>group?.[key]?.[index]??null;
+function dayWeather(n,key){
+ const data=weatherCache?.zones?.[key];
+ const date=dateKey(n), index=data?.daily?.time?.indexOf(date)??-1;
+ if(index>=0){
+  const d=data.daily;
+  const [condition,wxIcon]=weatherType(wxAt(d,"weather_code",index));
+  const hours=(data.hourly?.time||[]).flatMap((t,i)=>t.startsWith(date+"T")?[Object.fromEntries([["time",t.slice(-5)],...hourlyKeys.map(k=>[k,wxAt(data.hourly,k,i)])])]:[]);
+  if(Number.isFinite(wxAt(d,"temperature_2m_max",index)))return {min:wxAt(d,"temperature_2m_min",index),max:wxAt(d,"temperature_2m_max",index),condition,icon:wxIcon,day:d,index,hours,live:true,rain:wxAt(d,"precipitation_probability_max",index)};
+ }
+ const own=meteo[key][4][n];
+ const substitute=key==="anaga"?meteo.laguna[4][n]:key==="alcala"?meteo.guia[4][n]:null;
+ const dataFallback=own||substitute;
+ if(dataFallback)return {min:dataFallback[0],max:dataFallback[1],condition:dataFallback[3],rain:dataFallback[2],icon:dataFallback[2]>=55?"rain":"cloud",hours:[],fallback:own?null:key==="anaga"?"La Laguna":"Gu�a de Isora, casco"};
+ return {condition:"Previsi�n local pendiente",icon:"cloud",hours:[]};
+}
+function sunEstimate(n,key){
+ const coast=key==="alcala"||key==="guia"||key==="garachico";
+ const rise=(coast?45:43)+(n-6);
+ const set=key==="garachico"?10:coast?11:8;
+ return ["07:"+rise,"18:"+String(set).padStart(2,"0")];
+}
+function solarHour(value){return typeof value==="string"?value.slice(-5):null;}
+function metric(title,value,label,glyph){
+ return '<article class="panel metric"><h3>'+icon(glyph)+title+'</h3><strong>'+value+'</strong><p>'+label+'</p></article>';
+}
+function renderWeather(){
+ dayStrip("#weather-days",wxDay,"weather-day");
+ const select=q("#wx-zone");
+ select.innerHTML=Object.entries(zoneNames).map(([k,label])=>'<option value="'+k+'" '+(zone===k?"selected":"")+'>'+label+'</option>').join("");
+ const data=dayWeather(wxDay,zone);
+ const now=clock(), isToday=now.date===dateKey(wxDay);
+ q("#weather-status").textContent=weatherMessage;
+ q("#refresh").disabled=requesting;
+ const hours=data.hours;
+ const currentHour=now.time.slice(0,2)+":00";
+ const preferred=wxHour||(isToday?currentHour:"12:00");
+ const hour=hours.find(h=>h.time===preferred)||hours[0];
+ const [hourCondition,hourIcon]=hour?weatherType(hour.weather_code,hour.is_day):[data.condition,data.icon];
+ const temperatureMain=hour?temperature(hour.temperature_2m):temperature(data.max);
+ const [estimatedRise,estimatedSet]=sunEstimate(wxDay,zone);
+ const rise=solarHour(wxAt(data.day,"sunrise",data.index))||estimatedRise;
+ const set=solarHour(wxAt(data.day,"sunset",data.index))||estimatedSet;
+ const solarLabel=data.live&&wxAt(data.day,"sunrise",data.index)?"Hora canaria":"Hora canaria, aprox.";
+ const weatherLine=data.max!=null?temperature(data.min)+" m�n. � "+temperature(data.max)+" m�x.":"Consulta la fuente oficial";
+ const checked=data.live?new Date(weatherCache.checked).toLocaleString("es-ES",{timeZone:"Atlantic/Canary",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):null;
+ const attribution=data.live?"Open-Meteo � consultado el "+checked:data.max!=null?"AEMET � consulta del 4 dic"+(data.fallback?" � referencia de "+data.fallback:""):"AEMET disponible por enlace";
+ const hourCards=hours.map(h=>'<button type="button" class="hour" data-hour="'+h.time+'" aria-pressed="'+(hour?.time===h.time)+'" aria-label="'+h.time+', '+escapeText(weatherType(h.weather_code,h.is_day)[0])+', '+temperature(h.temperature_2m)+'"><span>'+(isToday&&h.time===currentHour?"Ahora":h.time)+'</span>'+icon(weatherType(h.weather_code,h.is_day)[1])+'<strong>'+temperature(h.temperature_2m)+'</strong><span>'+quantity(h.precipitation_probability," %")+'</span></button>').join("");
+ const table=hours.length?'<details class="panel" id="hour-details"><summary>Detalle de las 24 horas</summary><table class="hour-details"><thead><tr><th>Hora</th><th>Temp.</th><th>Humedad</th><th>Lluvia</th><th>Viento</th></tr></thead><tbody>'+hours.map(h=>'<tr><th scope="row">'+h.time+'</th><td>'+temperature(h.temperature_2m)+'</td><td>'+quantity(h.relative_humidity_2m," %")+'</td><td>'+quantity(h.precipitation_probability," %")+'</td><td>'+quantity(h.wind_speed_10m," km/h")+'</td></tr>').join("")+'</tbody></table></details>':"";
+ const totalSun=wxAt(data.day,"sunshine_duration",data.index);
+ const hourlyLabel=hour?"A las "+hour.time:"Sin dato horario";
+ const metrics=[
+  metric("Humedad",quantity(hour?.relative_humidity_2m," %"),hourlyLabel,"drop"),
+  metric("Precipitaci�n",quantity(hour?.precipitation_probability??data.rain," %"),hour?quantity(hour.precipitation," mm")+" previstos a las "+hour.time:"Probabilidad m�xima del d�a","rain"),
+  metric("Viento",quantity(hour?.wind_speed_10m," km/h"),hourlyLabel,"wind"),
+  metric("Amanecer",rise,solarLabel,"sunrise"),
+  metric("Atardecer",set,solarLabel,"sunset"),
+  metric("Horas de sol",quantity(totalSun!==null?totalSun/3600:null," h"),"Estimaci�n del d�a","sun"),
+  metric("Sensaci�n t�rmica",temperature(hour?.apparent_temperature),hourlyLabel,"sun"),
+  metric("Nubosidad",quantity(hour?.cloud_cover," %"),hourlyLabel,"cloud"),
+  metric("�ndice UV",quantity(wxAt(data.day,"uv_index_max",data.index),""),"M�ximo del d�a","sun")
+ ].join("");
+ const previous=q("#hour-scroll")?.scrollLeft??0;
+ q("#weather-body").innerHTML='<div class="panel weather-hero"><p class="kicker">'+fromDay(wxDay).weekday+' '+wxDay+' de diciembre'+(hour?' � '+hour.time:'')+'</p><h2 class="subheading">'+zoneNames[zone]+'</h2><div class="weather-main">'+icon(hourIcon)+'<strong>'+temperatureMain+'</strong></div><p>'+(hourCondition||data.condition)+'</p><p class="small">'+weatherLine+'</p></div><div class="weather-stack"><div class="panel"><h2 class="panel-title">Previsi�n por horas</h2>'+(hours.length?'<div class="forecast-row" id="hour-scroll" aria-label="Horas del d�a">'+hourCards+'</div>':'<p class="small">La previsi�n horaria se carga con conexi�n. Mientras tanto puedes consultar AEMET.</p>')+'</div><div class="metrics">'+metrics+'</div>'+table+'<p class="weather-credit">'+attribution+' � '+ext("AEMET",meteo[zone][3],"action","arrow")+'</p></div>';
+ if(q("#hour-scroll"))q("#hour-scroll").scrollLeft=previous;
+}
+async function requestWeather(force=false){
+ if(requesting||(!force&&weatherRequested))return;
+ weatherRequested=true;
+ if(!force&&weatherCache&&Date.now()-weatherCache.checked<10800000)return;
+ if(clock().date>"2026-12-10"){weatherMessage="El viaje ha terminado. Se muestran los datos guardados para esas fechas.";renderWeather();return;}
+ requesting=true;
+ weatherMessage="Actualizando previsi�n.";
+ renderWeather();
+ const keys=Object.keys(zoneNames);
+ const params=new URLSearchParams({latitude:keys.map(k=>meteo[k][1]).join(","),longitude:keys.map(k=>meteo[k][2]).join(","),hourly:hourlyKeys.join(","),daily:dailyKeys.join(","),timezone:"Atlantic/Canary",start_date:dateKey(6),end_date:dateKey(10)});
+ try{
+  const results=await net("https://api.open-meteo.com/v1/forecast?"+params,9000);
+  if(!Array.isArray(results)||results.length!==keys.length||!results.every(x=>x.daily?.time?.length&&x.hourly?.time?.length))throw Error("Previsi�n incompleta");
+  weatherCache={checked:Date.now(),zones:Object.fromEntries(keys.map((k,i)=>[k,{daily:results[i].daily,hourly:results[i].hourly}]))};
+  save("hourly4",weatherCache);
+  weatherMessage="";
+ }catch{weatherMessage="No se pudo actualizar. Mostramos los datos disponibles.";}
+ finally{
+  requesting=false;
+  if(active==="tiempo")renderWeather();
+  if(active==="plan")renderPlan();
+ }
+}
+
+const reserveMeta=[
+ ["Vuelos","plane","Dom 6 y jue 10 � Madrid  TFN",docs.vic],
+ ["Vuelos","plane","Dom 6 y jue 10 � Barcelona  TFN",docs.dani],
+ ["Transporte","car","6 al 10 dic � Tenerife Norte",docs.car],
+ ["Alojamientos","bed","6 al 8 dic � La Matanza",docs.north],
+ ["Alojamientos","bed","8 al 10 dic � Agua Dulce",docs.south],
+ ["Restaurantes","food","Lun 7 � 20:30 � Puerto de la Cruz",docs.zicatela],
+ ["Restaurantes","food","Mi� 9 � 20:00 � Guargacho",docs.cordero]
+];
+function reserveSheet(index){
+ const [title,label,type,items,privateInfo,links]=reservations[index], [group,,summary,extra]=reserveMeta[index];
+ openSheet(title,group+" � "+summary,tag(label,type)+'<ul>'+items.map(value=>'<li>'+escapeText(value)+'</li>').join("")+'</ul><div class="actions">'+actionLinks([...extra,...links.filter(([label])=>!["Leer rese�as","Horario","Llamar","Llamar a Nataliya","Llamar al alojamiento","Llamar a Turisprime"].includes(label))])+'</div>'+(privateInfo.length?'<details><summary>Ver datos de reserva</summary>'+privateInfo.map(value=>'<p>'+escapeText(value)+'</p>').join("")+'</details>':""));
+}
+function renderReserves(){
+ const marks=readSaved("checks")??{};
+ const blocks=new Map();
+ reservations.forEach(([title,label,type],i)=>{
+  const [group,glyph,summary]=reserveMeta[i];
+  const row='<button type="button" class="res-row" data-reserve="'+i+'" aria-haspopup="dialog"><span class="res-icon">'+icon(glyph)+'</span><span><strong>'+escapeText(title)+'</strong><small>'+summary+'</small></span>'+tag(label,type)+icon("chevron")+'</button>';
+  blocks.set(group,(blocks.get(group)||"")+row);
+ });
+ const groupHTML=[...blocks].map(([group,rows])=>'<section aria-label="'+group+'"><h2 class="group-title">'+group+'</h2><div class="panel res-group">'+rows+'</div></section>').join("");
+ q("#reserve-body").innerHTML='<div class="layout"><div>'+groupHTML+'</div><aside class="stack"><div class="panel cost"><div><h2 class="panel-title">Pagado</h2><p class="small">Sin el importe del vuelo de Dani</p></div><strong>551,25 ?</strong></div><details class="panel note"><summary class="panel-title">Presupuesto previsto</summary><p class="small">Gasolina 50-70 ?, comidas y cenas 240-360 ?, desayunos y compras 40-65 ?. La fianza es una retenci�n de 350 ?.</p></details><div class="panel"><h2 class="panel-title">Antes de salir</h2><div class="checks">'+checklist.map((label,i)=>'<label><input type="checkbox" data-check="'+i+'" '+(marks[i]?"checked":"")+'> '+label+'</label>').join("")+'</div></div></aside></div>';
+}
+const intro=q("#intro");
+function dismissIntro(){
+ if(intro.open)intro.close();
+}
+function selectWeatherDay(n){
+ wxDay=n;zone=fromDay(n).wx;wxHour=null;
+}
+q("#show-intro").addEventListener("click",()=>intro.showModal());
+q("#close-intro").addEventListener("click",dismissIntro);
+q("#start").addEventListener("click",()=>{dismissIntro();showView("plan");});
+intro.addEventListener("close",()=>save("intro4",true));
+q("#close-detail").addEventListener("click",()=>q("#detail").close());
+q("#refresh").addEventListener("click",()=>requestWeather(true));
+q("#wx-zone").addEventListener("change",event=>{zone=event.target.value;wxHour=null;renderWeather();});
+q("#reserve-body").addEventListener("change",event=>{
+ if(!event.target.matches("[data-check]"))return;
+ const value=readSaved("checks")??{};
+ value[event.target.dataset.check]=event.target.checked;save("checks",value);
+});
+document.addEventListener("click",event=>{
+ const target=event.target.closest("[data-view],[data-plan-day],[data-map-day],[data-weather-day],[data-weather-jump],[data-hour],[data-pin],[data-reserve]");
+ if(!target)return;
+ const d=target.dataset;
+ if(d.view){showView(d.view);return;}
+ if(d.planDay){day=Number(d.planDay);renderPlan();return;}
+ if(d.mapDay){mapDay=Number(d.mapDay);renderMap();return;}
+ if(d.weatherDay){selectWeatherDay(Number(d.weatherDay));renderWeather();return;}
+ if(d.weatherJump){selectWeatherDay(Number(d.weatherJump));showView("tiempo");return;}
+ if(d.hour){wxHour=d.hour;renderWeather();q('[data-hour="'+wxHour+'"]').focus({preventScroll:true});return;}
+ if(d.pin){showStop(d.pin);return;}
+ if(d.reserve)reserveSheet(Number(d.reserve));
+});
+document.addEventListener("keydown",event=>{
+ const k=event.target.getAttribute("data-pin");
+ if(k&&event.target instanceof SVGElement&&(event.key==="Enter"||event.key===" ")){event.preventDefault();showStop(k);}
+});
+let previousMinute=clock(), lastTripDay=todayDay();
+function tick(){
+ const nextMinute=clock();
+ if(nextMinute.date===previousMinute.date&&nextMinute.time===previousMinute.time)return;
+ const nextDay=todayDay();
+ if(nextDay&&day===lastTripDay)day=nextDay;
+ if(nextDay&&wxDay===lastTripDay&&nextDay!==lastTripDay)selectWeatherDay(nextDay);
+ const updateAgenda=day===nextDay||day===lastTripDay;
+ previousMinute=nextMinute;lastTripDay=nextDay;
+ if(active==="plan"&&updateAgenda&&!q("#plan-body").contains(document.activeElement))renderPlan();
+ if(active==="tiempo"&&wxDay===nextDay&&!wxHour&&!q("#weather-body").contains(document.activeElement))renderWeather();
+}
+showView("plan",false);
+if(!readSaved("intro4"))intro.showModal();
+setInterval(tick,15000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)tick();});
+</script>
+
+<style>
+.nav{width:min(520px,calc(100% - 18px));grid-template-columns:repeat(5,1fr)}body.map-mode .mast,body.map-mode .footer{display:none}body.map-mode .screen{padding:0}body.map-mode #mapa{position:fixed;inset:0}#mapa>.view-heading,#map-days{display:none}#mapa>.layout{display:block;height:100%}#mapa .map-panel{border:0;padding:0;border-radius:0;height:100%}#map{height:100%;border-radius:0}#map-caption{position:absolute;top:76px;left:15px;z-index:5;max-width:65%;font-size:11px;background:#fff9;border-radius:9px}#mapa aside{display:none}.route-pill{position:absolute;top:calc(16px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:5;border-radius:99px;padding:10px 16px;white-space:nowrap;font-weight:700;font-size:14px}.map-tools{position:absolute;right:13px;top:95px;z-index:5;display:grid;gap:8px}.stop-sheet{position:fixed;z-index:7;bottom:calc(79px + var(--safe));left:0;right:0;border-radius:26px 26px 0 0;padding:8px 20px 17px;max-height:64dvh;overflow:auto;transition:max-height .3s ease}.stop-sheet[data-height=min]{max-height:94px}.stop-sheet[data-height=full]{max-height:calc(100dvh - 155px)}.stop-sheet .handle{display:block;width:44px;height:5px;border:0;border-radius:8px;background:#9aa0b4;margin:0 auto 12px;padding:0}.stop-sheet .event-head{flex-wrap:nowrap}.stop-sheet p{margin:8px 0}.stop-arrows{display:flex;gap:5px}.traits{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}.weather-mode{background:#366794;color:white;transition:background 1s ease}.weather-mode .mast,.weather-mode .footer{color:#fff}.weather-mode .brand,.weather-mode .small{color:inherit}.weather-mode.night{background:radial-gradient(circle at 20% 14%,#fff 0 1px,transparent 2px),radial-gradient(circle at 70% 34%,#ffffffa0 0 1px,transparent 2px),linear-gradient(#071c3e,#365378)}.weather-mode.sunny{background:radial-gradient(circle at 80% 10%,#ffe8a6 0 24px,#ffe8a633 55px,transparent 180px),linear-gradient(#357dc0,#83b8da)}.weather-mode.rainy{background:repeating-linear-gradient(110deg,transparent 0 80px,#ffffff0b 81px 83px,transparent 84px 160px),linear-gradient(#455262,#8195a3)}.weather-mode.cloudy{background:radial-gradient(ellipse at 30% 20%,#c9d6de66,transparent 50%),linear-gradient(#4e687e,#9bafbf)}.wx-summary{text-align:center;padding:18px 0 24px}.wx-summary .degree{font-size:96px;font-weight:200;line-height:1.04;letter-spacing:-7px}.weather-mode .panel{background:#ffffff1a;border:1px solid #ffffff20;backdrop-filter:blur(7px);color:white}.weather-mode .panel .small,.weather-mode .panel-title,.weather-mode .metric h3,.weather-mode .metric p,.weather-mode .metric strong{color:white}.weather-mode .hour{background:transparent;color:#fff}.weather-mode .hour strong{color:white}.weather-mode .select{background:#ffffff25;color:#fff;border-color:#fff5}.weather-mode option{color:#172e28}.range{width:75px;height:5px;background:#ffffff25;border-radius:99px;position:relative;margin:8px auto}.range i{position:absolute;height:5px;border-radius:99px;background:linear-gradient(90deg,#6bd3ed,#f2d65f,#f3a45d)}.ten-day{min-width:100px;text-align:center;padding:10px;background:#ffffff0b;border-radius:12px}.ten-day svg{display:block;margin:8px auto}.wallet-stack{max-width:700px;margin:12px auto 110px;display:grid}.wallet-card{position:relative;border:0;text-align:left;width:100%;padding:17px 20px;border-radius:21px;min-height:145px;margin-top:-72px;color:white;box-shadow:0 -4px 14px #18204435;transition:transform .4s cubic-bezier(.2,1.3,.3,1)}.wallet-card:first-child{margin-top:0;min-height:220px}.wallet-card strong{display:block;font-size:19px}.wallet-card small{color:#ffffffdf}.wallet-card p{margin-top:15px}.wallet-full{position:fixed;inset:0;z-index:20;background:#eff1f7;overflow:auto;padding:calc(18px + env(safe-area-inset-top)) 18px calc(30px + var(--safe));animation:lift .4s cubic-bezier(.2,1.2,.3,1)}.wallet-full .wallet-paper{max-width:660px;margin:18px auto;background:#fff;border-radius:25px;padding:22px;box-shadow:0 10px 50px #19294920}.wallet-full ul{padding-left:18px}.wallet-full li{margin:9px 0}.wallet-top{display:flex;justify-content:space-between;align-items:center}.wallet-full h2{margin-bottom:10px}.expense-list{display:grid;gap:8px;margin-top:16px}.expense-row{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:15px;border-radius:18px;background:white;touch-action:pan-y}.expense-row button{border:0;background:none;text-align:left;flex:1}.expense-row strong{display:block}.expense-row .delete{flex:none;color:#a62339}.expense-summary strong{font-size:30px;letter-spacing:-1px;display:block}.expense-form{display:grid;gap:13px}.expense-form label{display:grid;gap:5px}.expense-form input,.expense-form select{min-height:44px;border:1px solid #d6dae8;border-radius:12px;padding:10px;font:inherit;width:100%}.expense-form .toggle{display:flex;align-items:center;justify-content:space-between}.expense-form input[type=checkbox]{width:24px}.segmented{display:flex;gap:4px;background:#e8eaf3;padding:4px;border-radius:12px}.segmented label{flex:1;text-align:center}.segmented input{position:absolute;opacity:0;width:1px}.segmented span{padding:8px;display:block;border-radius:8px}.segmented input:checked+span{background:white;box-shadow:0 1px 5px #0001}@keyframes lift{from{transform:translateY(90%)}to{transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script>
+sections.push(["gastos","Gastos","ticket"]);
+q("#navigation").innerHTML=sections.map(([key,label,glyph])=>'<button class="nav-button" type="button" data-view="'+key+'" aria-controls="'+key+'">'+icon(glyph)+label+'</button>').join("");
+q("#screen").insertAdjacentHTML("beforeend",'<section id="gastos" hidden><header class="view-heading"><div><h1 tabindex="-1">Gastos</h1><p class="small">Los gastos de vuestro viaje</p></div></header><div id="expense-body"></div></section>');
+const previousShowView=showView;
+showView=function(view,focus=true){
+ document.body.classList.toggle("map-mode",view==="mapa");
+ document.body.classList.toggle("weather-mode",view==="tiempo");
+ q(".stop-sheet")?.remove();
+ previousShowView(view,focus);
+ if(view==="gastos")renderExpenses();
+};
+let stopIndex=0, selectedMapDay=null, googleMap=null, googlePins=[],googleLine=null, googlePending=null;
+
+function stopKeys(){return [...new Set(fromDay(day).events.map(e=>e[4]).filter(Boolean))];}
+function mapStop(key){
+ const t=fromDay(day), indexes=t.events.flatMap((e,i)=>e[4]===key?[i]:[]);
+ const i=indexes[0], e=t.events[i];
+ return {key,index:i,time:e?.[0]||"",title:spots[key][0],description:e?.[2]||mapGroups[key]||"",kind:["norte","sur"].includes(key)?"Alojamiento":key==="tfn"?"Aeropuerto":["zicatela","cordero"].includes(key)?"Restaurante":key==="roques"||key==="cruz"?"Naturaleza":"Visita",
+ traits:key==="gar"?["Casco hist�rico","Paseo"]:key==="roque"?["Costa","Arena negra"]:key==="cruz"?["Laurisilva","Sendero"]:key==="masca"?["Mirador","Opcional"]:key==="roques"?["Senderismo","Paisaje volc�nico"]:["norte","sur"].includes(key)?["Apartamento","Reservado"]:[]};
+}
+function selectStop(index){
+ const keys=stopKeys();stopIndex=(index+keys.length)%keys.length;
+ const s=mapStop(keys[stopIndex]);
+ q(".stop-sheet")?.remove();
+ const sheet=document.createElement("section");sheet.className="stop-sheet glass";sheet.dataset.height="mid";sheet.setAttribute("aria-label","Detalle de la parada");
+ sheet.innerHTML='<button class="handle" aria-label="Cambiar altura de la hoja"></button><div class="event-head"><div><p class="kicker">'+escapeText(s.kind)+' � '+s.time+'</p><h2 class="panel-title">'+s.title+'</h2></div><div class="stop-arrows"><button class="circle" data-step="-1" aria-label="Parada anterior"><</button><button class="circle" data-step="1" aria-label="Parada siguiente">></button></div></div><div class="traits">'+s.traits.map(x=>tag(x)).join("")+'</div><p class="small">'+escapeText(s.description)+'</p><div class="actions">'+ext("Google Maps",mapsLink(s.key),"action","pin")+ext("Apple Maps","https://maps.apple.com/?q="+encodeURIComponent(spots[s.key][3]),"action","pin")+actionLinks(eventExtras[day+"-"+s.index]||[])+'</div>';
+ document.body.append(sheet);
+ sheet.querySelector(".handle").onclick=()=>{sheet.dataset.height=sheet.dataset.height==="mid"?"full":sheet.dataset.height==="full"?"min":"mid";};
+ sheet.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>selectStop(stopIndex+Number(b.dataset.step)));
+ let start=null;
+ sheet.addEventListener("pointerdown",e=>{start={x:e.clientX,y:e.clientY};});
+ sheet.addEventListener("pointerup",e=>{if(!start)return;const x=e.clientX-start.x,y=e.clientY-start.y;if(Math.abs(x)>65&&Math.abs(x)>Math.abs(y))selectStop(stopIndex+(x<0?1:-1));else if(Math.abs(y)>55)sheet.dataset.height=y>0?"min":"full";start=null;});
+ if(googleMap){googleMap.panTo({lat:spots[s.key][1],lng:spots[s.key][2]});googlePins.forEach((m,i)=>m.setIcon({path:google.maps.SymbolPath.CIRCLE,scale:i===stopIndex?16:12,fillColor:i===stopIndex?"#1677ff":"#fff",fillOpacity:1,strokeColor:"#1677ff",strokeWeight:2}));}
+ else if(leafletReady){leaflet.panTo(point(s.key),{animate:true});overlay.eachLayer(layer=>{if(layer.getLatLng){const p=layer.getLatLng(),selected=Math.abs(p.lat-spots[s.key][1])<.00001&&Math.abs(p.lng-spots[s.key][2])<.00001;layer.setIcon(window.L.divIcon({className:"",html:`<span class="map-pin" style="background:${selected?"#1677ff":"white"};color:${selected?"white":"#1677ff"};transform:scale(${selected?1.3:1})">${stopKeys().findIndex(k=>Math.abs(spots[k][1]-p.lat)<.00001&&Math.abs(spots[k][2]-p.lng)<.00001)+1}</span>`,iconSize:[25,25],iconAnchor:[12,12]}));}});}
+}
+markerStops=function(){return stopKeys().map(key=>[key,[day]]);};
+mapMarker=function(key,numbers,fallbackIndex){return {number:stopKeys().indexOf(key)+1,color:"#1677ff",label:spots[key][0]};};
+Object.keys(tones).forEach(n=>tones[n]="#1677ff");
+const originalRenderMap=renderMap;
+renderMap=function(){
+ mapDay=day;
+ originalRenderMap();
+ q("#mapa .route-pill")?.remove();q("#mapa .map-tools")?.remove();
+ q("#mapa").insertAdjacentHTML("beforeend",'<div class="route-pill glass">'+fromDay(day).weekday+' '+day+' � '+stopKeys().length+' paradas</div><div class="map-tools"><button class="circle glass" id="locate" aria-label="Centrar en mi ubicaci�n">'+icon("pin")+'</button><button class="circle glass" id="fit-route" aria-label="Encuadrar ruta">'+icon("map")+'</button></div>');
+ q("#locate").onclick=()=>navigator.geolocation?navigator.geolocation.getCurrentPosition(p=>{if(googleMap){googleMap.panTo({lat:p.coords.latitude,lng:p.coords.longitude});googleMap.setZoom(14);}else if(leafletReady)leaflet.setView([p.coords.latitude,p.coords.longitude],14);},()=>openSheet("Ubicaci�n","Permiso de ubicaci�n","<p>Permite el acceso a tu ubicaci�n en el navegador para centrar el mapa.</p>")):null;
+ q("#fit-route").onclick=()=>{if(googleMap){const b=new google.maps.LatLngBounds();stopKeys().forEach(k=>b.extend({lat:spots[k][1],lng:spots[k][2]}));googleMap.fitBounds(b,{top:80,right:60,bottom:260,left:30});}else drawMapSurface(true);};
+ if(selectedMapDay!==day){stopIndex=0;selectedMapDay=day;}
+ selectStop(stopIndex);
+
+};
+showStop=function(key){const i=stopKeys().indexOf(key);if(i>=0)selectStop(i);};
+const walletColors=["#245893","#354673","#4c5076","#397869","#8b5473","#975b44","#5e704a"];
+const walletItems=[
+ {title:"Vuelo de ida",sub:"Iberia � IB1569",date:"Domingo 6 de diciembre",glyph:"plane",data:["Madrid 11:30  Tenerife Norte 13:25","V�ctor Saiz � Iberia IB1569","Salida en hora peninsular, llegada en hora canaria","Estar en Madrid-Barajas a las 09:30","Maleta de cabina y bolso peque�o","Reserva Consultar confirmaci�n privada � eDreams Consultar confirmaci�n privada","Dani � Barcelona 08:40  TFN 11:15, por verificar"],links:docs.vic},
+ {title:"Vuelo de vuelta",sub:"Iberia � IB1574",date:"Jueves 10 de diciembre",glyph:"plane",data:["Tenerife Norte 16:20  Madrid 20:05","V�ctor Saiz � Iberia IB1574","Salida en hora canaria, llegada en hora peninsular","Estar en Tenerife Norte a las 14:20","Maleta de cabina y bolso peque�o","Reserva Consultar confirmaci�n privada","Dani � TFN 16:40  Barcelona 21:00, por verificar"],links:docs.vic},
+ ...[2,3,4,5,6].map(i=>({title:reservations[i][0],sub:reserveMeta[i][2],date:reservations[i][1],glyph:reserveMeta[i][1],data:[...reservations[i][3],...reservations[i][4]],links:[...reserveMeta[i][3],...reservations[i][5]]}))
+];
+renderReserves=function(){
+ q("#reservas .view-heading p").textContent="Toca una tarjeta para verla completa";
+ q("#reserve-body").innerHTML='<div class="wallet-stack">'+walletItems.map((w,i)=>'<button class="wallet-card" style="background:'+walletColors[i]+';z-index:'+i+'" data-wallet="'+i+'"><div class="event-head"><strong>'+w.title+'</strong>'+icon(w.glyph)+'</div><small>'+w.sub+'</small>'+(i===0?'<p>'+w.date+'<br>'+w.data[0]+'</p>':"")+'</button>').join("")+'</div>';
+ q("#reserve-body").querySelectorAll("[data-wallet]").forEach(b=>b.onclick=()=>openWallet(Number(b.dataset.wallet)));
+};
+function openWallet(i){
+ const w=walletItems[i],page=document.createElement("div");page.className="wallet-full";page.setAttribute("role","dialog");page.setAttribute("aria-modal","true");page.setAttribute("aria-label",w.title);
+ page.innerHTML='<div class="wallet-top"><strong>Reservas</strong><button class="circle" aria-label="Cerrar tarjeta">'+icon("x")+'</button></div><article class="wallet-paper"><div class="res-icon" style="background:'+walletColors[i]+';color:white">'+icon(w.glyph)+'</div><h2>'+w.title+'</h2><p>'+w.date+'</p><ul>'+w.data.map(x=>'<li>'+escapeText(x)+'</li>').join("")+'</ul><div class="actions">'+actionLinks(w.links)+'</div></article>';
+ document.body.append(page);const restore=document.activeElement;const close=()=>{page.remove();restore?.focus();};page.querySelector("button").onclick=close;page.querySelector("button").focus();
+ page.onkeydown=e=>{if(e.key==="Escape")close();if(e.key==="Tab"){const list=[...page.querySelectorAll("button,a")];if(e.shiftKey&&document.activeElement===list[0]){e.preventDefault();list.at(-1).focus();}else if(!e.shiftKey&&document.activeElement===list.at(-1)){e.preventDefault();list[0].focus();}}};
+ let y;page.addEventListener("pointerdown",e=>{y=page.scrollTop===0?e.clientY:null;});page.addEventListener("pointerup",e=>{if(y!==null&&e.clientY-y>120)close();});
+}
+</script>
+
+<script>
+const money=n=>new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR"}).format(n/100);
+const initialExpenses=[
+ {id:"diamond",concept:"Local Diamond",amount:19154,payer:"Vic",vic:9577,date:"2026-12-04"},
+ {id:"cozy",concept:"Nice&Cozy",amount:16100,payer:"Vic",vic:8050,date:"2026-12-04"},
+ {id:"car",concept:"Coche Turisprime",amount:9071,payer:"Vic",vic:4536,date:"2026-12-04"},
+ {id:"flights",concept:"Vuelos de Vic",amount:10800,payer:"Dani",vic:10800,date:"2026-12-04"}
+];
+let expenses=readSaved("expenses5")||[],settlements=readSaved("settlements5")||[];
+function balance(){return expenses.reduce((sum,e)=>sum+(e.payer==="Vic"?e.amount:0)-e.vic,0)-settlements.reduce((sum,e)=>sum+e.amount,0);}
+function persistExpenses(){save("expenses5",expenses);save("settlements5",settlements);renderExpenses();}
+function renderExpenses(){
+ const b=balance(),total=expenses.reduce((s,e)=>s+e.amount,0),vicPaid=expenses.filter(e=>e.payer==="Vic").reduce((s,e)=>s+e.amount,0),vicShare=expenses.reduce((s,e)=>s+e.vic,0);
+ q("#expense-body").innerHTML='<div class="panel expense-summary"><p class="kicker">Qui�n debe a qui�n</p><strong>'+(b>0?"Dani te debe "+money(b):b<0?"Debes "+money(-b):"Est�is a mano")+'</strong><p class="small">Total '+money(total)+' � Vic '+money(vicShare)+' � Dani '+money(total-vicShare)+'</p><p class="small">Ha pagado Vic '+money(vicPaid)+' � Dani '+money(total-vicPaid)+'</p><div class="actions"><button class="action primary" id="add-expense">A�adir gasto</button>'+(b?'<button class="action" id="settle">Marcar como saldado</button>':"")+'</div></div><div class="expense-list">'+expenses.map(e=>'<article class="expense-row" data-id="'+escapeText(e.id)+'">'+icon("ticket")+'<button data-edit="'+escapeText(e.id)+'"><strong>'+escapeText(e.concept)+'</strong><small>'+escapeText(e.date)+' � '+escapeText(e.payer)+'</small></button><b>'+money(e.amount)+'</b><button class="delete" data-delete="'+escapeText(e.id)+'" aria-label="Borrar '+escapeText(e.concept)+'">'+icon("x")+'</button></article>').join("")+'</div><div class="actions"><button class="action" id="export-expenses">Exportar JSON</button><button class="action" id="import-expenses">Importar JSON</button><input id="expense-import" type="file" accept="application/json" hidden></div><p class="small">Los vuelos de Vic se asignan �ntegramente a Vic. Los dem�s gastos iniciales se reparten al 50 %. Puedes editar el reparto.</p>';
+ q("#add-expense").onclick=()=>expenseForm();
+ q("#settle")&&(q("#settle").onclick=()=>{if(confirm("�Confirmas que se ha pagado el saldo de "+money(Math.abs(b))+"?")){settlements.push({amount:b,date:clock().date});persistExpenses();}});
+ q("#expense-body").querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>expenseForm(b.dataset.edit));
+ q("#expense-body").querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>deleteExpense(b.dataset.delete));
+ q("#expense-body").querySelectorAll(".expense-row").forEach(row=>{let x;row.onpointerdown=e=>{x=e.clientX;};row.onpointerup=e=>{if(Math.abs(e.clientX-x)>80){if(e.clientX<x)deleteExpense(row.dataset.id);else expenseForm(row.dataset.id);}};});
+ q("#export-expenses").onclick=()=>{const a=document.createElement("a"),url=URL.createObjectURL(new Blob([JSON.stringify({version:1,expenses,settlements},null,2)],{type:"application/json"}));a.href=url;a.download="tenerife-gastos.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);};
+ q("#import-expenses").onclick=()=>q("#expense-import").click();
+ q("#expense-import").onchange=async e=>{try{const data=JSON.parse(await e.target.files[0].text());if(data.version!==1||!Array.isArray(data.expenses)||!Array.isArray(data.settlements)||!data.expenses.every(e=>typeof e.id==="string"&&typeof e.concept==="string"&&typeof e.date==="string"&&["Vic","Dani"].includes(e.payer)&&Number.isSafeInteger(e.amount)&&e.amount>0&&Number.isSafeInteger(e.vic)&&e.vic>=0&&e.vic<=e.amount)||new Set(data.expenses.map(e=>e.id)).size!==data.expenses.length||!data.settlements.every(e=>Number.isSafeInteger(e.amount)&&typeof e.date==="string"))throw Error();if(confirm("�Sustituir los gastos actuales por este archivo?")){expenses=data.expenses;settlements=data.settlements;persistExpenses();}}catch{alert("El archivo no contiene gastos v�lidos.");}};
+}
+function deleteExpense(id){const e=expenses.find(x=>x.id===id);if(e&&confirm("�Borrar �"+e.concept+"�?")){expenses=expenses.filter(e=>e.id!==id);persistExpenses();}}
+function expenseForm(id){
+ const e=expenses.find(e=>e.id===id),split=!e||Math.abs(e.vic-e.amount/2)<=.5;
+ openSheet(e?"Editar gasto":"A�adir gasto","Reparto entre Vic y Dani",'<form class="expense-form" id="expense-form"><label>Importe (?)<input name="amount" inputmode="decimal" required value="'+(e?(e.amount/100).toFixed(2):"")+'"></label><label>Concepto<input name="concept" required maxlength="120" value="'+escapeText(e?.concept||"")+'"></label><fieldset style="border:0;padding:0"><legend>�Qui�n lo ha pagado?</legend><div class="segmented">'+["Vic","Dani"].map(p=>'<label><input type="radio" name="payer" value="'+p+'" '+((e?.payer||"Vic")===p?"checked":"")+'><span>'+p+'</span></label>').join("")+'</div></fieldset><label class="toggle">Dividir al 50 %<input type="checkbox" name="split" '+(split?"checked":"")+'></label><label id="custom-share" '+(split?"hidden":"")+'>Parte de Vic (?)<input name="vic" inputmode="decimal" value="'+(e?(e.vic/100).toFixed(2):"")+'"><small>El resto corresponde a Dani.</small></label><button class="action primary" type="submit">Guardar</button><p class="small" id="expense-error" role="alert"></p></form>');
+ const form=q("#expense-form");form.elements.split.onchange=()=>q("#custom-share").hidden=form.elements.split.checked;
+ form.onsubmit=event=>{event.preventDefault();const parse=s=>Math.round(Number(s.replace(",","."))*100),amount=parse(form.elements.amount.value),vic=form.elements.split.checked?Math.round(amount/2):parse(form.elements.vic.value),concept=form.elements.concept.value.trim();if(!Number.isSafeInteger(amount)||amount<=0||!Number.isSafeInteger(vic)||vic<0||vic>amount||!concept){q("#expense-error").textContent="Revisa el importe y el reparto.";return;}const item={id:e?.id||crypto.randomUUID(),date:e?.date||clock().date,concept,amount,vic,payer:form.elements.payer.value};expenses=e?expenses.map(x=>x.id===id?item:x):[...expenses,item];persistExpenses();q("#detail").close();};
+}
+</script>
+
+<script>
+const weatherZones={north:{name:"Norte � Puerto de la Cruz",lat:28.4167,lon:-16.55},south:{name:"Sur � Costa Adeje",lat:28.088,lon:-16.735},anaga:{name:"Anaga",lat:28.532,lon:-16.28},teide:{name:"Teide � Roques de Garc�a",lat:28.224,lon:-16.63},west:{name:"Oeste � Los Gigantes",lat:28.244,lon:-16.841}};
+let weatherZone="north",iosWeather=readSaved("iosWeather6")||{},iosLoading=false;
+q("#weather-days").hidden=true;
+q("#wx-zone").replaceWith(q("#wx-zone").cloneNode());
+q("#wx-zone").innerHTML=Object.entries(weatherZones).map(([k,z])=>'<option value="'+k+'">'+z.name+'</option>').join("");
+q("#wx-zone").onchange=e=>{weatherZone=e.target.value;renderWeather();requestWeather();};
+q("#refresh").replaceWith(q("#refresh").cloneNode());
+q("#refresh").onclick=()=>requestWeather(true);
+renderWeather=function(){
+ const z=weatherZones[weatherZone],cache=iosWeather[weatherZone],data=cache?.data,now=clock(),time=now.date+"T"+now.time;
+ const hours=data?.hourly?.time||[],index=Math.max(0,hours.findIndex(t=>t>=time)-1),h=data?.hourly,d=data?.daily,current=key=>h?.[key]?.[index],today=Math.max(0,d?.time.indexOf(now.date)??0);
+ const [condition,glyph]=weatherType(current("weather_code"),current("is_day")??1);
+ document.body.classList.remove("sunny","night","rainy","cloudy");
+ if(active==="tiempo")document.body.classList.add(current("is_day")===0?"night":glyph==="rain"?"rainy":glyph==="sun"?"sunny":"cloudy");
+ q("#weather-status").textContent=iosLoading?"Actualizando.":cache?"Actualizado "+new Date(cache.checked).toLocaleString("es-ES",{timeZone:"Atlantic/Canary",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+" � Hora canaria":"Conecta para cargar la previsi�n";
+ const upcoming=hours.slice(index,index+24).flatMap((t,j)=>{const i=index+j,items=[{sort:t,html:'<div class="hour"><span>'+(j===0?"Ahora":t.slice(-5))+'</span>'+icon(weatherType(h.weather_code[i],h.is_day[i])[1])+'<strong>'+temperature(h.temperature_2m[i])+'</strong></div>'}];for(const key of ["sunrise","sunset"]){const solar=d[key]?.find(s=>s>=t&&s<t.slice(0,11)+String(Number(t.slice(11,13))+1).padStart(2,"0")+":00");if(solar)items.push({sort:solar,html:'<div class="hour"><span>'+solar.slice(-5)+'</span>'+icon(key)+'<small>'+(key==="sunrise"?"Amanece":"Anochece")+'</small></div>'});}return items;}).sort((a,b)=>a.sort.localeCompare(b.sort())).map(x=>x.html).join("");
+ const lows=d?.temperature_2m_min||[],highs=d?.temperature_2m_max||[],min=Math.min(...lows),max=Math.max(...highs),span=max-min||1;
+ const days=(d?.time||[]).slice(0,10).map((date,i)=>'<div class="ten-day"><strong>'+new Date(date+"T12:00:00Z").toLocaleDateString("es-ES",{weekday:"short",day:"numeric",timeZone:"Atlantic/Canary"})+'</strong>'+icon(weatherType(d.weather_code[i])[1])+'<small>'+temperature(lows[i])+' / '+temperature(highs[i])+'</small><div class="range"><i style="left:'+((lows[i]-min)/span*100)+'%;width:'+((highs[i]-lows[i])/span*100)+'%"></i></div></div>').join("");
+ const details=[
+ ["Viento",quantity(current("wind_speed_10m")," km/h"),"Direcci�n "+quantity(current("wind_direction_10m"),"�"),"wind"],
+ ["Humedad",quantity(current("relative_humidity_2m")," %"),"Punto de roc�o "+temperature(current("dew_point_2m")),"drop"],
+ ["Probabilidad de lluvia",quantity(current("precipitation_probability")," %"),"Precipitaci�n "+quantity(current("precipitation")," mm"),"rain"],
+ ["Puesta y salida",d?.sunset?.[today]?.slice(-5)||"-","Amanecer "+(d?.sunrise?.[today]?.slice(-5)||"-"),"sunset"],
+ ["�ndice UV",quantity(current("uv_index"),""),"M�ximo del d�a "+quantity(d?.uv_index_max?.[today],""),"sun"],
+ ["Sensaci�n t�rmica",temperature(current("apparent_temperature")),"Temperatura "+temperature(current("temperature_2m")),"sun"]
+ ];
+ q("#weather-body").innerHTML='<div class="wx-summary"><h2>'+z.name+'</h2><div class="degree">'+temperature(current("temperature_2m"))+'</div><p>'+escapeText(condition||"Sin datos disponibles")+'</p><p>M�x. '+temperature(highs[today])+' � M�n. '+temperature(lows[today])+'</p></div><div class="weather-stack"><div class="panel"><h2 class="panel-title">Por horas</h2><div class="forecast-row">'+(upcoming||'<p>La previsi�n se guarda tras la primera consulta.</p>')+'</div></div><div class="panel"><h2 class="panel-title">Pr�ximos 10 d�as</h2><div class="forecast-row">'+days+'</div></div><div class="metrics" style="grid-template-columns:repeat(2,minmax(0,1fr))">'+details.map(([title,value,label,glyph],i)=>'<button type="button" class="panel metric" data-metric="'+i+'" style="text-align:left">'+ '<h3>'+icon(glyph)+title+'</h3><strong>'+value+'</strong><p>'+label+'</p></button>').join("")+'</div></div>';
+ q("#weather-body").querySelectorAll("[data-metric]").forEach(b=>b.onclick=()=>{const [title,value,label]=details[Number(b.dataset.metric)];openSheet(title,z.name,'<h3>'+value+'</h3><p>'+label+'</p><p>Datos para '+hours[index]?.replace("T"," a las ")+' en hora canaria. Previsi�n de Open-Meteo.</p>');});
+};
+requestWeather=async function(force=false){
+ if(iosLoading)return;
+ const key=weatherZone,cache=iosWeather[key];
+ if(!force&&cache&&Date.now()-cache.checked<1800000){renderWeather();return;}
+ iosLoading=true;renderWeather();
+ const z=weatherZones[key],params=new URLSearchParams({latitude:z.lat,longitude:z.lon,timezone:"Atlantic/Canary",forecast_days:"10",hourly:"temperature_2m,apparent_temperature,relative_humidity_2m,dew_point_2m,precipitation_probability,precipitation,weather_code,is_day,uv_index,wind_speed_10m,wind_direction_10m",daily:"temperature_2m_min,temperature_2m_max,weather_code,sunrise,sunset,uv_index_max"});
+ try{const data=await net("https://api.open-meteo.com/v1/forecast?"+params,9000);if(!data.hourly?.time?.length||!data.daily?.time?.length)throw Error();iosWeather[key]={data,checked:Date.now()};save("iosWeather6",iosWeather);}catch{}finally{iosLoading=false;if(active==="tiempo"){renderWeather();if(!iosWeather[key])q("#weather-status").textContent="No se pudo conectar. Pulsa Actualizar para reintentar.";}}
+};
+showView("plan",false);
+</script>
+
+<style>
+.map-fallback{width:100%;height:100%}.stop-sheet{overflow-x:hidden}.stop-sheet p{overflow-wrap:anywhere}.stop-sheet .event-head>div:first-child{min-width:0}.map-tools{max-width:48px}.view-heading h1:focus{outline:none}.wallet-card{min-height:128px;margin-top:-72px;padding-top:12px;display:block}.wallet-card:not(:first-child){display:flex;flex-direction:column;justify-content:flex-start}.wallet-card:first-child{min-height:220px}.map-surface .map-fallback text{pointer-events:none}
+</style>
+<style>html,body{max-width:100%;overflow-x:hidden}.wrap{width:100%}.nav{max-width:calc(100vw - 18px)}.stop-sheet{width:100vw}.map-fallback{width:100%;height:100%}</style>
+</body>
+</html>
