@@ -53,29 +53,33 @@
       "stops": [
         {
           "id": "vuelo-ida",
-          "time": "13:25",
-          "name": "Llegada TFN (IB1569)",
+          "time": "11:30",
+          "name": "Vuelo IB1569 · MAD → TFN",
           "type": "vuelo",
           "status": "plan",
           "lat": 28.4827,
           "lng": -16.3415,
           "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
           "details": {
-            "summary": "Aterrizaje en Tenerife Norte a las 13:25. La recogida del coche está prevista para las 14:00.",
+            "summary": "Salida de Madrid a las 11:30 (hora peninsular). Llegada a Tenerife Norte a las 13:25 (hora canaria). Maleta de cabina y bolso pequeño. No es una tarjeta de embarque.",
             "traits": [
-              "IB1569",
-              "Tenerife Norte"
+              "Salida: hora de Madrid",
+              "Llegada 13:25 Canarias"
             ],
             "todo": [
-              "Consultar las llegadas",
-              "Recoger el equipaje si procede",
-              "Seguir al punto de alquiler"
+              "Estar en Madrid-Barajas sobre las 09:30",
+              "Descargar la tarjeta en el check-in de Iberia",
+              "Llegada a Tenerife Norte a las 13:25"
             ],
             "verified": true,
             "sources": [
               "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4827,-16.3415"
           }
         },
         {
@@ -88,7 +92,7 @@
           "lng": -16.3415,
           "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
           "details": {
-            "summary": "Recogida del alquiler en el aeropuerto. Lleva permiso físico y tarjeta física a nombre del conductor.",
+            "summary": "Shuttle gratuito en la parada 15, planta baja de Tenerife Norte. Fianza de 350 €. Lleva carné físico, DNI y tarjeta física a nombre de Víctor. Recogida a las 14:00, margen de 60 minutos.",
             "traits": [
               "Turisprime",
               "Depósito de 350 €"
@@ -102,31 +106,16 @@
             "sources": [
               "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
             ],
-            "photos": []
-          }
-        },
-        {
-          "id": "nicecozy",
-          "time": "15:00",
-          "name": "Check-in Nice&Cozy",
-          "type": "alojamiento",
-          "status": "plan",
-          "lat": 28.443,
-          "lng": -16.449,
-          "web": "",
-          "details": {
-            "summary": "Entrada a partir de las 15:00. El alojamiento está en La Matanza de Acentejo.",
-            "traits": [
-              "Entrada desde las 15:00"
+            "photos": [],
+            "tips": [
+              "El vale admite Visa/Mastercard de débito, pero el recordatorio del 4 de diciembre dice que no se aceptan. Llevar crédito físico o confirmarlo con Turisprime."
             ],
-            "todo": [
-              "Revisar el mensaje del anfitrión",
-              "Consultar el acceso",
-              "Confirmar la salida antes de las 11:00"
-            ],
-            "verified": false,
-            "sources": [],
-            "photos": []
+            "contact": "+34 672 224 323"
+          },
+          "phone": "+34 672 224 323",
+          "links": {
+            "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4827,-16.3415"
           }
         },
         {
@@ -154,6 +143,154 @@
               "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4874,-16.3159"
+          }
+        },
+        {
+          "id": "lights-A-0",
+          "time": "18:00",
+          "name": "Luces de La Laguna",
+          "type": "luces",
+          "lightsRoute": "A",
+          "status": "plan",
+          "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+          "sources": [
+            "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+          ],
+          "lat": 28.4899889,
+          "lng": -16.3188181,
+          "details": {
+            "summary": "Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+            "traits": [
+              "A pie",
+              "Luces de Navidad"
+            ],
+            "todo": [
+              "Más de 3.500 motivos LED en el casco",
+              "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+            ],
+            "sources": [
+              "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+            ],
+            "verified": false,
+            "photos": [],
+            "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+          },
+          "links": {
+            "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4899889,-16.3188181"
+          }
+        },
+        {
+          "id": "lights-A2-0",
+          "time": "18:45",
+          "name": "Casa navideña de Valle de Guerra",
+          "type": "luces",
+          "lightsRoute": "A2",
+          "status": "sugerencia",
+          "web": "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/",
+          "sources": [
+            "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
+          ],
+          "lat": 28.5071861,
+          "lng": -16.3796415,
+          "details": {
+            "summary": "Extra opcional. Carretera de El Boquerón 189. Encendido anunciado para el 5 de diciembre a las 19:00. Horario posterior sin publicar: comprobar antes de ir.",
+            "traits": [
+              "A pie",
+              "Opcional"
+            ],
+            "todo": [
+              "Extra opcional",
+              "Carretera de El Boquerón 189",
+              "Encendido anunciado para el 5 de diciembre a las 19:00"
+            ],
+            "sources": [
+              "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
+            ],
+            "verified": false,
+            "photos": [],
+            "coordinateStatus": "Nominatim solo identifica la carretera, no el número 189. Punto aproximado."
+          },
+          "links": {
+            "web": "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.5071861,-16.3796415"
+          }
+        },
+        {
+          "id": "nicecozy",
+          "name": "Check-in Nice&Cozy",
+          "time": "19:30",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.443,
+          "lng": -16.449,
+          "web": "https://www.airbnb.es/trips/v1",
+          "phone": "+34 671 37 04 43",
+          "details": {
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+            "traits": [
+              "2 noches",
+              "2 adultos"
+            ],
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+            "checkIn": "2026-12-06 desde las 15:00",
+            "checkOut": "2026-12-08 antes de las 11:00",
+            "contact": "+34 671 37 04 43",
+            "bookingRef": "HMWXAAX8NQ",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
+            "todo": [
+              "2026-12-06 desde las 15:00",
+              "2026-12-08 antes de las 11:00",
+              "Reserva HMWXAAX8NQ"
+            ],
+            "verified": true,
+            "photos": []
+          },
+          "links": {
+            "web": "https://www.airbnb.es/trips/v1",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.443,-16.449"
+          }
+        },
+        {
+          "id": "night-0",
+          "name": "Alojamiento de esta noche",
+          "time": "23:00",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.443,
+          "lng": -16.449,
+          "web": "https://www.airbnb.es/trips/v1",
+          "phone": "+34 671 37 04 43",
+          "details": {
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+            "traits": [
+              "2 noches",
+              "2 adultos"
+            ],
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+            "checkIn": "2026-12-06 desde las 15:00",
+            "checkOut": "2026-12-08 antes de las 11:00",
+            "contact": "+34 671 37 04 43",
+            "bookingRef": "HMWXAAX8NQ",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
+            "todo": [
+              "2026-12-06 desde las 15:00",
+              "2026-12-08 antes de las 11:00",
+              "Reserva HMWXAAX8NQ"
+            ],
+            "verified": true,
+            "photos": []
+          },
+          "nightOnly": true,
+          "links": {
+            "web": "https://www.airbnb.es/trips/v1",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.443,-16.449"
           }
         }
       ],
@@ -183,9 +320,14 @@
               "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4872,-16.3137"
           }
         }
-      ]
+      ],
+      "night": "nice-cozy"
     },
     {
       "date": "2026-12-07",
@@ -216,6 +358,81 @@
               "https://www.webtenerife.com/que-visitar/otros-espacios-naturales/parque-rural-de-anaga/"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/que-visitar/otros-espacios-naturales/parque-rural-de-anaga/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.532,-16.265"
+          }
+        },
+        {
+          "id": "lights-B2-1",
+          "time": "18:00",
+          "name": "Luces y belenes de La Orotava",
+          "type": "luces",
+          "lightsRoute": "B2",
+          "status": "sugerencia",
+          "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
+          "sources": [
+            "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+          ],
+          "lat": 28.3891194,
+          "lng": -16.5254319,
+          "details": {
+            "summary": "Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas. Feria hasta el 8 de diciembre.",
+            "traits": [
+              "A pie",
+              "Opcional"
+            ],
+            "todo": [
+              "Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas",
+              "Feria hasta el 8 de diciembre."
+            ],
+            "sources": [
+              "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+            ],
+            "verified": false,
+            "photos": [],
+            "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+          },
+          "hours": "Belén del Ayuntamiento visible 24 h",
+          "links": {
+            "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.3891194,-16.5254319"
+          }
+        },
+        {
+          "id": "lights-B-1",
+          "time": "19:00",
+          "name": "Luces de Puerto de la Cruz",
+          "type": "luces",
+          "lightsRoute": "B",
+          "status": "plan",
+          "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
+          "sources": [
+            "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+          ],
+          "lat": 28.4165259,
+          "lng": -16.5505548,
+          "details": {
+            "summary": "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+            "traits": [
+              "A pie",
+              "Luces de Navidad"
+            ],
+            "todo": [
+              "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
+              "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+            ],
+            "sources": [
+              "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+            ],
+            "verified": false,
+            "photos": [],
+            "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+          },
+          "links": {
+            "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4165259,-16.5505548"
           }
         },
         {
@@ -229,7 +446,7 @@
           "phone": "",
           "web": "",
           "details": {
-            "summary": "Cena reservada para dos a las 20:30, en el Puerto de la Cruz.",
+            "summary": "Mesa confirmada para dos a nombre de Víctor. Lunes 7 a las 20:30, Paseo de los Dragos 7, Puerto de la Cruz.",
             "traits": [
               "Mesa para dos",
               "Reserva confirmada"
@@ -241,7 +458,48 @@
             ],
             "verified": false,
             "sources": [],
+            "photos": [],
+            "address": "Paseo de los Dragos 7, Puerto de la Cruz"
+          },
+          "links": {
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4146,-16.5484"
+          }
+        },
+        {
+          "id": "night-1",
+          "name": "Alojamiento de esta noche",
+          "time": "23:00",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.443,
+          "lng": -16.449,
+          "web": "https://www.airbnb.es/trips/v1",
+          "phone": "+34 671 37 04 43",
+          "details": {
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+            "traits": [
+              "2 noches",
+              "2 adultos"
+            ],
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+            "checkIn": "2026-12-06 desde las 15:00",
+            "checkOut": "2026-12-08 antes de las 11:00",
+            "contact": "+34 671 37 04 43",
+            "bookingRef": "HMWXAAX8NQ",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
+            "todo": [
+              "2026-12-06 desde las 15:00",
+              "2026-12-08 antes de las 11:00",
+              "Reserva HMWXAAX8NQ"
+            ],
+            "verified": true,
             "photos": []
+          },
+          "nightOnly": true,
+          "links": {
+            "web": "https://www.airbnb.es/trips/v1",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.443,-16.449"
           }
         }
       ],
@@ -271,9 +529,14 @@
               "https://www.webtenerife.com/que-visitar/playas/san-telmo/"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/que-visitar/playas/san-telmo/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4172,-16.5474"
           }
         }
-      ]
+      ],
+      "night": "nice-cozy"
     },
     {
       "date": "2026-12-08",
@@ -281,26 +544,38 @@
       "stops": [
         {
           "id": "checkout-nc",
-          "time": "10:30",
+          "time": "09:15",
           "name": "Check-out Nice&Cozy",
-          "type": "gestion",
+          "type": "alojamiento",
           "status": "plan",
           "lat": 28.443,
           "lng": -16.449,
-          "web": "",
+          "web": "https://www.airbnb.es/trips/v1",
           "details": {
-            "summary": "Salida de Nice&Cozy antes de las 11:00.",
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "traits": [
-              "Salida antes de las 11:00"
+              "2 noches",
+              "2 adultos"
             ],
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+            "checkIn": "2026-12-06 desde las 15:00",
+            "checkOut": "2026-12-08 antes de las 11:00",
+            "contact": "+34 671 37 04 43",
+            "bookingRef": "HMWXAAX8NQ",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
             "todo": [
-              "Devolver las llaves según las indicaciones",
-              "Revisar el equipaje",
-              "Preparar la ruta hacia la costa"
+              "2026-12-06 desde las 15:00",
+              "2026-12-08 antes de las 11:00",
+              "Reserva HMWXAAX8NQ"
             ],
-            "verified": false,
-            "sources": [],
+            "verified": true,
             "photos": []
+          },
+          "phone": "+34 671 37 04 43",
+          "links": {
+            "web": "https://www.airbnb.es/trips/v1",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.443,-16.449"
           }
         },
         {
@@ -319,9 +594,9 @@
               "Escaleras"
             ],
             "todo": [
-              "Bajar al mirador si el acceso está abierto",
-              "Pasear por San Juan de la Rambla",
-              "Observar el mar antes de acercarse al agua"
+              "Piscina natural de agua salada junto al océano",
+              "Mejor con mar calmado: comprobar las señales",
+              "Acceso con escaleras desde el paseo"
             ],
             "verified": true,
             "sources": [
@@ -330,7 +605,16 @@
             "photos": [],
             "tips": [
               "Con oleaje, respeta las señales y observa desde el paseo."
+            ],
+            "location": "San Juan de la Rambla",
+            "photoLabels": [
+              "El charco",
+              "Acceso"
             ]
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/que-visitar/piscinas-naturales/charco-de-la-laja/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.3949,-16.6511"
           }
         },
         {
@@ -345,8 +629,8 @@
           "details": {
             "summary": "Casco histórico de Garachico y vistas de El Caletón. El paseo por el pueblo es el plan principal.",
             "traits": [
-              "Casco histórico",
-              "Costa volcánica"
+              "Piscinas El Caletón",
+              "Casco histórico"
             ],
             "todo": [
               "Pasear por la plaza de la Libertad",
@@ -359,8 +643,19 @@
             ],
             "photos": [],
             "tips": [
-              "Con oleaje, respeta las señales y observa desde el paseo."
+              "Con oleaje, respeta las señales y observa desde el paseo.",
+              "El belén de CajaCanarias, en Esteban de Ponte 31, está cerrado el martes 8 de diciembre (festivo)."
+            ],
+            "location": "Piscinas El Caletón",
+            "photoLabels": [
+              "El Caletón",
+              "Casco",
+              "Costa"
             ]
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.373,-16.764"
           }
         },
         {
@@ -387,31 +682,122 @@
             "sources": [
               "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/"
             ],
-            "photos": []
+            "photos": [],
+            "location": "Caserío · miradores"
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.305,-16.84"
           }
         },
         {
           "id": "localdiamond",
-          "time": "18:00",
           "name": "Check-in Local Diamond",
+          "time": "18:00",
           "type": "alojamiento",
           "status": "plan",
           "lat": 28.205,
           "lng": -16.774,
-          "web": "",
+          "web": "https://www.booking.com/myreservations.es.html",
+          "phone": "+34 634 309 730",
           "details": {
-            "summary": "Entrada en Local Diamond, en Agua Dulce, entre las 15:00 y las 23:00.",
+            "summary": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
             "traits": [
-              "Entrada 15:00–23:00"
+              "2 noches",
+              "2 adultos"
+            ],
+            "address": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+            "checkIn": "2026-12-08 de 15:00 a 23:00",
+            "checkOut": "2026-12-10 de 07:00 a 11:00",
+            "contact": "+34 634 309 730",
+            "bookingRef": "5249633639",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
+            "todo": [
+              "2026-12-08 de 15:00 a 23:00",
+              "2026-12-10 de 07:00 a 11:00",
+              "Reserva 5249633639"
+            ],
+            "verified": true,
+            "photos": []
+          },
+          "links": {
+            "web": "https://www.booking.com/myreservations.es.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.205,-16.774"
+          }
+        },
+        {
+          "id": "lights-B2-2",
+          "time": "18:30",
+          "name": "Belenes de La Orotava (opcional)",
+          "type": "luces",
+          "lightsRoute": "B2",
+          "status": "sugerencia",
+          "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
+          "sources": [
+            "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+          ],
+          "lat": 28.3891194,
+          "lng": -16.5254319,
+          "details": {
+            "summary": "Alternativa si os quedáis en el norte. Plaza del Ayuntamiento: belén visible las 24 horas. La feria de la Constitución termina el 8 de diciembre. No es una parada obligatoria.",
+            "traits": [
+              "A pie",
+              "Opcional"
             ],
             "todo": [
-              "Consultar las instrucciones del anfitrión",
-              "Guardar la confirmación en el teléfono",
-              "Revisar la hora de salida"
+              "Alternativa si os quedáis en el norte",
+              "Plaza del Ayuntamiento: belén visible las 24 horas",
+              "La feria de la Constitución termina el 8 de diciembre"
+            ],
+            "sources": [
+              "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
             ],
             "verified": false,
-            "sources": [],
+            "photos": [],
+            "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+          },
+          "hours": "Belén del Ayuntamiento visible 24 h",
+          "links": {
+            "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.3891194,-16.5254319"
+          }
+        },
+        {
+          "id": "night-2",
+          "name": "Alojamiento de esta noche",
+          "time": "23:00",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.205,
+          "lng": -16.774,
+          "web": "https://www.booking.com/myreservations.es.html",
+          "phone": "+34 634 309 730",
+          "details": {
+            "summary": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+            "traits": [
+              "2 noches",
+              "2 adultos"
+            ],
+            "address": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+            "checkIn": "2026-12-08 de 15:00 a 23:00",
+            "checkOut": "2026-12-10 de 07:00 a 11:00",
+            "contact": "+34 634 309 730",
+            "bookingRef": "5249633639",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
+            "todo": [
+              "2026-12-08 de 15:00 a 23:00",
+              "2026-12-10 de 07:00 a 11:00",
+              "Reserva 5249633639"
+            ],
+            "verified": true,
             "photos": []
+          },
+          "nightOnly": true,
+          "links": {
+            "web": "https://www.booking.com/myreservations.es.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.205,-16.774"
           }
         }
       ],
@@ -441,9 +827,14 @@
               "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.3729,-16.7645"
           }
         }
-      ]
+      ],
+      "night": "local-diamond"
     },
     {
       "date": "2026-12-09",
@@ -477,6 +868,45 @@
             "tips": [
               "Lleva abrigo y revisa el estado del acceso."
             ]
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/que-hacer/naturaleza/senderismo/senderos/roques-garcia/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.225,-16.627"
+          }
+        },
+        {
+          "id": "lights-C-3",
+          "time": "18:00",
+          "name": "Bosque de Las Nieves · luces",
+          "type": "luces",
+          "lightsRoute": "C",
+          "status": "plan",
+          "web": "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves",
+          "sources": [
+            "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
+          ],
+          "details": {
+            "summary": "Ecoespacio de Adeje, calle Jardín Botánico. Iluminación navideña del 5 de diciembre al 4 de enero. Entrada gratuita; horario indicado en el documento: 09:00–22:30 en Navidad, pendiente de reconfirmar.",
+            "traits": [
+              "A pie",
+              "Luces de Navidad"
+            ],
+            "todo": [
+              "Ecoespacio de Adeje, calle Jardín Botánico",
+              "Iluminación navideña del 5 de diciembre al 4 de enero",
+              "Entrada gratuita; horario indicado en el documento: 09:00–22:30 en Navidad, pendiente de reconfirmar."
+            ],
+            "sources": [
+              "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
+            ],
+            "verified": false,
+            "photos": [],
+            "coordinateStatus": "Bosque de Las Nieves pendiente de verificar; no se usa la Plaza de España como ubicación del bosque."
+          },
+          "hours": "09:00–22:30 en Navidad (según documento, por reconfirmar)",
+          "links": {
+            "web": "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.1231253,-16.7239794"
           }
         },
         {
@@ -501,7 +931,49 @@
             ],
             "verified": false,
             "sources": [],
+            "photos": [],
+            "address": "TF-652, 8, El Monte / Guargacho, San Miguel de Abona"
+          },
+          "phone": "+34 610 186 000",
+          "links": {
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.074,-16.674"
+          }
+        },
+        {
+          "id": "night-3",
+          "name": "Alojamiento de esta noche",
+          "time": "23:00",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.205,
+          "lng": -16.774,
+          "web": "https://www.booking.com/myreservations.es.html",
+          "phone": "+34 634 309 730",
+          "details": {
+            "summary": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+            "traits": [
+              "2 noches",
+              "2 adultos"
+            ],
+            "address": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+            "checkIn": "2026-12-08 de 15:00 a 23:00",
+            "checkOut": "2026-12-10 de 07:00 a 11:00",
+            "contact": "+34 634 309 730",
+            "bookingRef": "5249633639",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
+            "todo": [
+              "2026-12-08 de 15:00 a 23:00",
+              "2026-12-10 de 07:00 a 11:00",
+              "Reserva 5249633639"
+            ],
+            "verified": true,
             "photos": []
+          },
+          "nightOnly": true,
+          "links": {
+            "web": "https://www.booking.com/myreservations.es.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.205,-16.774"
           }
         }
       ],
@@ -531,14 +1003,55 @@
               "https://www.webtenerife.com/que-visitar/playas/playa-san-juan/"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.webtenerife.com/que-visitar/playas/playa-san-juan/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.1797,-16.8125"
           }
         }
-      ]
+      ],
+      "night": "local-diamond"
     },
     {
       "date": "2026-12-10",
       "base": "localdiamond",
       "stops": [
+        {
+          "id": "checkout-ld",
+          "name": "Check-out Local Diamond",
+          "time": "09:00",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.205,
+          "lng": -16.774,
+          "web": "https://www.booking.com/myreservations.es.html",
+          "phone": "+34 634 309 730",
+          "details": {
+            "summary": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+            "traits": [
+              "2 noches",
+              "2 adultos"
+            ],
+            "address": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+            "checkIn": "2026-12-08 de 15:00 a 23:00",
+            "checkOut": "2026-12-10 de 07:00 a 11:00",
+            "contact": "+34 634 309 730",
+            "bookingRef": "5249633639",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
+            "todo": [
+              "2026-12-08 de 15:00 a 23:00",
+              "2026-12-10 de 07:00 a 11:00",
+              "Reserva 5249633639"
+            ],
+            "verified": true,
+            "photos": []
+          },
+          "links": {
+            "web": "https://www.booking.com/myreservations.es.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.205,-16.774"
+          }
+        },
         {
           "id": "alcala",
           "time": "10:00",
@@ -567,26 +1080,30 @@
             "tips": [
               "Con oleaje, respeta las señales y observa desde el paseo."
             ]
+          },
+          "links": {
+            "web": "https://visitguiadeisora.es/que-hacer/costas-playas/la-jaquita/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.203,-16.829"
           }
         },
         {
           "id": "devolucion",
           "time": "13:30",
-          "name": "Devolución coche (13:30, no 15:00)",
+          "name": "Devolución del coche · prevista 13:30",
           "type": "gestion",
           "status": "plan",
           "lat": 28.4827,
           "lng": -16.3415,
           "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
           "details": {
-            "summary": "Devolver el coche a las 13:30 en Tenerife Norte.",
+            "summary": "Contrato: devolución el jueves 10 a las 15:00. Plan recomendado: 13:30, pendiente de acordar con Turisprime al recogerlo. Shuttle hasta la terminal para el vuelo de las 16:20.",
             "traits": [
-              "13:30",
-              "Turisprime"
+              "Contrato 15:00",
+              "13:30 por confirmar"
             ],
             "todo": [
-              "Salir de la costa a las 11:45 como máximo",
-              "Revisar el combustible pactado",
+              "Confirmar la entrega adelantada al recogerlo",
+              "Devolver el depósito lleno",
               "Guardar el justificante de entrega"
             ],
             "verified": true,
@@ -594,6 +1111,10 @@
               "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4827,-16.3415"
           }
         },
         {
@@ -621,6 +1142,10 @@
               "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4827,-16.3415"
           }
         }
       ],
@@ -650,12 +1175,17 @@
               "https://visitguiadeisora.es/que-hacer/cultura-patrimonio/alcala/"
             ],
             "photos": []
+          },
+          "links": {
+            "web": "https://visitguiadeisora.es/que-hacer/cultura-patrimonio/alcala/",
+            "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.2015,-16.8301"
           }
         }
       ],
       "warnings": [
-        "Aeropuerto TFN está a ~1 h 15 min de Alcalá en coche: sal de la zona a las 11:45 como máximo para devolver el coche a las 13:30. Comprueba la ruta real con OSRM."
-      ]
+        "Devolución contratada a las 15:00; entrega a las 13:30 pendiente de confirmar. Consulta la ruta real antes de salir hacia TFN."
+      ],
+      "night": null
     }
   ],
   "bookings": [
@@ -667,9 +1197,13 @@
       "depart": "11:30",
       "arrive": "13:25",
       "airline": "Iberia Express",
-      "passenger": "Vic",
-      "bags": "bolsa de cabina + bolso pequeño",
-      "beAt": "09:30"
+      "passenger": "Víctor Saiz Alfageme",
+      "bags": "Maleta de cabina + maleta pequeña",
+      "beAt": "09:30",
+      "airlineRef": "J5NVT",
+      "bookingRef": "26188545928",
+      "amount": 108.42,
+      "note": "Importe del correo eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
     },
     {
       "id": "vuelo-vuelta",
@@ -679,37 +1213,51 @@
       "depart": "16:20",
       "arrive": "20:05",
       "airline": "Iberia Express",
-      "passenger": "Vic",
-      "bags": "bolsa de cabina + bolso pequeño",
-      "beAt": "14:20"
+      "passenger": "Víctor Saiz Alfageme",
+      "bags": "Maleta de cabina + maleta pequeña",
+      "beAt": "14:20",
+      "airlineRef": "J5NVT",
+      "bookingRef": "26188545928",
+      "amount": 108.42,
+      "note": "Importe del correo eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
     },
     {
       "id": "coche",
       "type": "coche",
       "title": "Turisprime",
       "pickup": "2026-12-06 14:00",
-      "dropoff": "2026-12-10 13:30",
+      "dropoff": "2026-12-10 15:00 (contrato)",
       "deposit": "350 EUR con tarjeta física a nombre de Vic",
-      "note": "Carnet físico obligatorio. Avisar en recogida de la devolución a las 13:30.",
-      "amount": 90.71
+      "note": "Entrega prevista 13:30, pendiente de confirmar. Shuttle gratis parada 15, planta baja. Polo manual o similar, lleno-lleno, km ilimitado. Carné y DNI físicos. Vale admite débito Visa/Mastercard, recordatorio 4 dic rechaza débito: confirmar o llevar crédito físico.",
+      "amount": 90.71,
+      "bookingRef": "D015660612",
+      "confirmation": "66058",
+      "policy": "P-FC-26-4Q2EX867",
+      "phone": "+34 672 224 323"
     },
     {
       "id": "nicecozy",
       "type": "alojamiento",
       "title": "Nice&Cozy (Airbnb)",
-      "address": "Avenida Berlín 9, La Matanza de Acentejo",
-      "checkin": "2026-12-06 desde 15:00",
-      "checkout": "2026-12-08 antes de 11:00",
-      "amount": 161
+      "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+      "checkin": "2026-12-06 desde las 15:00",
+      "checkout": "2026-12-08 antes de las 11:00",
+      "amount": 161,
+      "bookingRef": "HMWXAAX8NQ",
+      "phone": "+34 671 37 04 43",
+      "note": "Nataliya · 2 adultos · 2 noches · Reserva en la cuenta Airbnb de Dani"
     },
     {
       "id": "localdiamond",
       "type": "alojamiento",
       "title": "Local Diamond (Booking)",
-      "address": "Agua Dulce, Guía de Isora",
-      "checkin": "2026-12-08 15:00-23:00",
-      "checkout": "2026-12-10 07:00-11:00",
-      "amount": 191.54
+      "address": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+      "checkin": "2026-12-08 de 15:00 a 23:00",
+      "checkout": "2026-12-10 de 07:00 a 11:00",
+      "amount": 191.54,
+      "bookingRef": "5249633639",
+      "phone": "+34 634 309 730",
+      "note": "2 adultos · 2 noches · Pagado, no reembolsable · Licencia VV-38-4-0114865"
     },
     {
       "id": "zicatela",
@@ -764,6 +1312,538 @@
       "amount": 108,
       "paidBy": "Dani",
       "split": 50
+    }
+  ],
+  "lodgings": {
+    "nice-cozy": {
+      "name": "Nice&Cozy",
+      "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
+      "checkIn": "2026-12-06 desde las 15:00",
+      "checkOut": "2026-12-08 antes de las 11:00",
+      "nights": 2,
+      "total": 161,
+      "phone": "+34 671 37 04 43",
+      "bookingRef": "HMWXAAX8NQ",
+      "host": "Nataliya",
+      "source": "Confirmación Airbnb reenviada por Dani",
+      "web": "https://www.airbnb.es/trips/v1",
+      "lat": 28.443,
+      "lng": -16.449
+    },
+    "local-diamond": {
+      "name": "Local Diamond",
+      "address": "Cale El Brezo, Agua Dulce, 38687 Guía de Isora",
+      "checkIn": "2026-12-08 de 15:00 a 23:00",
+      "checkOut": "2026-12-10 de 07:00 a 11:00",
+      "nights": 2,
+      "total": 191.54,
+      "phone": "+34 634 309 730",
+      "bookingRef": "5249633639",
+      "source": "Confirmación Booking.com",
+      "web": "https://www.booking.com/myreservations.es.html",
+      "lat": 28.205,
+      "lng": -16.774
+    }
+  },
+  "lightPoints": [
+    {
+      "id": "a-concepcion",
+      "q": "Plaza de la Concepción, San Cristóbal de La Laguna",
+      "lat": 28.4899889,
+      "lng": -16.3188181,
+      "type": "luces",
+      "lightsRoute": "A",
+      "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+      "sources": [
+        "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      ],
+      "details": {
+        "summary": "Plaza de la Concepción, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Más de 3.500 motivos LED en el casco",
+          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+        ],
+        "sources": [
+          "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Plaza de la Concepción",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "a-obispo",
+      "q": "Calle Obispo Rey Redondo, San Cristóbal de La Laguna",
+      "lat": 28.4882135,
+      "lng": -16.3158945,
+      "label": "Calle Obispo Rey Redondo, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
+      "type": "luces",
+      "lightsRoute": "A",
+      "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+      "sources": [
+        "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      ],
+      "details": {
+        "summary": "Calle Obispo Rey Redondo, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Más de 3.500 motivos LED en el casco",
+          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+        ],
+        "sources": [
+          "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Calle Obispo Rey Redondo",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "a-adelantado",
+      "q": "Plaza del Adelantado, San Cristóbal de La Laguna",
+      "lat": 28.4875079,
+      "lng": -16.3136143,
+      "label": "Plaza del Adelantado, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, España",
+      "type": "luces",
+      "lightsRoute": "A",
+      "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+      "sources": [
+        "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      ],
+      "details": {
+        "summary": "Plaza del Adelantado, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Más de 3.500 motivos LED en el casco",
+          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+        ],
+        "sources": [
+          "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Plaza del Adelantado",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "a-herradores",
+      "q": "Calle Herradores, San Cristóbal de La Laguna",
+      "lat": 28.4894247,
+      "lng": -16.3190418,
+      "label": "Calle Herradores, San Honorato, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38202, España",
+      "type": "luces",
+      "lightsRoute": "A",
+      "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+      "sources": [
+        "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      ],
+      "details": {
+        "summary": "Calle Herradores, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Más de 3.500 motivos LED en el casco",
+          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+        ],
+        "sources": [
+          "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Calle Herradores",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "a-agustin",
+      "q": "Calle San Agustín, San Cristóbal de La Laguna",
+      "lat": 28.4894571,
+      "lng": -16.3149147,
+      "label": "Calle San Agustín, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
+      "type": "luces",
+      "lightsRoute": "A",
+      "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+      "sources": [
+        "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      ],
+      "details": {
+        "summary": "Calle San Agustín, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Más de 3.500 motivos LED en el casco",
+          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+        ],
+        "sources": [
+          "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Calle San Agustín",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "a-san-miguel",
+      "q": "Ermita de San Miguel, San Cristóbal de La Laguna",
+      "lat": 28.4875083,
+      "lng": -16.3129312,
+      "label": "Ermita de San Miguel, Plaza del Adelantado, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
+      "type": "luces",
+      "lightsRoute": "A",
+      "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+      "sources": [
+        "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      ],
+      "details": {
+        "summary": "Ermita de San Miguel, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Más de 3.500 motivos LED en el casco",
+          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+        ],
+        "sources": [
+          "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim.",
+        "hours": "10:00–13:00 y 17:00–20:00, hasta el 5 de enero"
+      },
+      "name": "Ermita de San Miguel",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "a-capitanes",
+      "q": "Casa de los Capitanes, San Cristóbal de La Laguna",
+      "lat": 28.4874007,
+      "lng": -16.3147345,
+      "label": "Casa de Alvarado-Bracamonte, 7, Calle Obispo Rey Redondo, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
+      "type": "luces",
+      "lightsRoute": "A",
+      "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
+      "sources": [
+        "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      ],
+      "details": {
+        "summary": "Casa de los Capitanes, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Más de 3.500 motivos LED en el casco",
+          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+        ],
+        "sources": [
+          "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim.",
+        "hours": "L–V 10:00–20:00; sábado 10:00–14:00. Domingo sin horario publicado."
+      },
+      "name": "Casa de los Capitanes",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "a2-casa",
+      "q": "189 Carretera El Boquerón, Valle de Guerra",
+      "lat": 28.5071861,
+      "lng": -16.3796415,
+      "label": "Carretera de El Boquerón, Garimba, Valle de Guerra, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38297, España",
+      "type": "luces",
+      "lightsRoute": "A2",
+      "web": "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/",
+      "sources": [
+        "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
+      ],
+      "details": {
+        "summary": "189 Carretera El Boquerón, Valle de Guerra. Extra opcional. Carretera de El Boquerón 189. Encendido anunciado para el 5 de diciembre a las 19:00. Horario posterior sin publicar: comprobar antes de ir.",
+        "traits": [
+          "A pie",
+          "Opcional"
+        ],
+        "todo": [
+          "Extra opcional",
+          "Carretera de El Boquerón 189",
+          "Encendido anunciado para el 5 de diciembre a las 19:00"
+        ],
+        "sources": [
+          "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenada de la carretera: número 189 pendiente de verificar."
+      },
+      "name": "189 Carretera El Boquerón",
+      "time": "18:45",
+      "status": "sugerencia"
+    },
+    {
+      "id": "b-charco",
+      "q": "Plaza del Charco, Puerto de la Cruz",
+      "lat": 28.4165259,
+      "lng": -16.5505548,
+      "label": "Plaza del Charco, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, España",
+      "type": "luces",
+      "lightsRoute": "B",
+      "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
+      "sources": [
+        "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      ],
+      "details": {
+        "summary": "Plaza del Charco, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
+          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+        ],
+        "sources": [
+          "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Plaza del Charco",
+      "time": "19:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "b-iglesia",
+      "q": "Plaza de la Iglesia, Puerto de la Cruz",
+      "lat": 28.4168936,
+      "lng": -16.5487319,
+      "label": "Plaza de la Iglesia, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, España",
+      "type": "luces",
+      "lightsRoute": "B",
+      "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
+      "sources": [
+        "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      ],
+      "details": {
+        "summary": "Plaza de la Iglesia, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
+          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+        ],
+        "sources": [
+          "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Plaza de la Iglesia",
+      "time": "19:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "b-muelle",
+      "q": "Muelle, Puerto de la Cruz",
+      "lat": 28.4182119,
+      "lng": -16.5539996,
+      "label": "Explanada del Muelle, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, España",
+      "type": "luces",
+      "lightsRoute": "B",
+      "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
+      "sources": [
+        "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      ],
+      "details": {
+        "summary": "Muelle, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
+          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+        ],
+        "sources": [
+          "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Muelle",
+      "time": "19:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "b-puntabrava",
+      "q": "Iglesia de Punta Brava, Puerto de la Cruz",
+      "lat": 28.4099376,
+      "lng": -16.565552,
+      "label": "Iglesia de Santa Rita, Calle Bencomo, Punta Brava, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38417, España",
+      "type": "luces",
+      "lightsRoute": "B",
+      "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
+      "sources": [
+        "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      ],
+      "details": {
+        "summary": "Iglesia de Punta Brava, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
+          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+        ],
+        "sources": [
+          "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim.",
+        "hours": "Lunes 7, 18:00–20:00"
+      },
+      "name": "Iglesia de Punta Brava",
+      "time": "19:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "b2-constitucion",
+      "q": "Plaza de la Constitución, La Orotava",
+      "lat": 28.3906101,
+      "lng": -16.5233784,
+      "label": "Plaza de la Constitución, Dehesa Alta, El Bebedero, La Orotava, Santa Cruz de Tenerife, Canarias, España",
+      "type": "luces",
+      "lightsRoute": "B2",
+      "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
+      "sources": [
+        "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+      ],
+      "details": {
+        "summary": "Plaza de la Constitución, La Orotava. Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas. Feria hasta el 8 de diciembre.",
+        "traits": [
+          "A pie",
+          "Opcional"
+        ],
+        "todo": [
+          "Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas",
+          "Feria hasta el 8 de diciembre."
+        ],
+        "sources": [
+          "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Plaza de la Constitución",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "b2-ayuntamiento",
+      "q": "Plaza del Ayuntamiento, La Orotava",
+      "lat": 28.3891818,
+      "lng": -16.5247912,
+      "label": "Plaza del Ayuntamiento, Dehesa Alta, El Bebedero, La Orotava, Santa Cruz de Tenerife, Canarias, 38311, España",
+      "type": "luces",
+      "lightsRoute": "B2",
+      "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
+      "sources": [
+        "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+      ],
+      "details": {
+        "summary": "Plaza del Ayuntamiento, La Orotava. Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas. Feria hasta el 8 de diciembre.",
+        "traits": [
+          "A pie",
+          "Opcional"
+        ],
+        "todo": [
+          "Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas",
+          "Feria hasta el 8 de diciembre."
+        ],
+        "sources": [
+          "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Plaza del Ayuntamiento",
+      "time": "18:00",
+      "status": "sugerencia"
+    },
+    {
+      "id": "c-plaza",
+      "q": "Plaza de España, Adeje",
+      "lat": 28.1231253,
+      "lng": -16.7239794,
+      "label": "Plaza de España, La Postura, Adeje, Santa Cruz de Tenerife, Canarias, España",
+      "type": "luces",
+      "lightsRoute": "C",
+      "web": "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves",
+      "sources": [
+        "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
+      ],
+      "details": {
+        "summary": "Plaza de España, Adeje. Ecoespacio de Adeje, calle Jardín Botánico. Iluminación navideña del 5 de diciembre al 4 de enero. Entrada gratuita; horario indicado en el documento: 09:00–22:30 en Navidad, pendiente de reconfirmar.",
+        "traits": [
+          "A pie",
+          "Luces de Navidad"
+        ],
+        "todo": [
+          "Ecoespacio de Adeje, calle Jardín Botánico",
+          "Iluminación navideña del 5 de diciembre al 4 de enero",
+          "Entrada gratuita; horario indicado en el documento: 09:00–22:30 en Navidad, pendiente de reconfirmar."
+        ],
+        "sources": [
+          "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
+        ],
+        "verified": false,
+        "photos": [],
+        "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
+      },
+      "name": "Plaza de España",
+      "time": "18:00",
+      "status": "sugerencia"
     }
   ]
 }

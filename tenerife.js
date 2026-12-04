@@ -23,7 +23,7 @@ function toast(message){const el=$("#toast");el.textContent=message;el.hidden=fa
 const current=()=>data.days[day];
 const allStops=()=>[...current().stops,...current().suggestions].sort((a,b)=>a.time.localeCompare(b.time));
 const suggestionSet=()=>new Set(read("tenerife-route-suggestions",[]));
-const routeStops=()=>allStops().filter(s=>s.status==="plan"||suggestionSet().has(s.id));
+let routeStops=()=>allStops().filter(s=>s.status==="plan"||suggestionSet().has(s.id));
 const header=(title,sub="")=>'<header><h1>'+title+'</h1>'+(sub?'<p class="sub">'+sub+'</p>':"")+'</header>';
 function display(next){view=next;renderTabs();map?.remove();map=null;mapSequence++;window.scrollTo(0,0);({plan:renderPlan,map:renderMap,weather:renderWeather,wallet:renderWallet,expense:renderExpenses}[view])();}
 function renderTabs(){$("#tabs").innerHTML=tabItems.map(([id,label,glyph])=>'<button data-tab="'+id+'" '+(view===id?'aria-current="page"':'')+'>'+icon(glyph)+label+'</button>').join("");}
@@ -245,27 +245,6 @@ dialog.close=function(){
  else {dialog.classList.remove("fallback-open");dialog.dispatchEvent(new Event("close"));}
 };
 
-const baseRenderPlan=renderPlan;
-renderPlan=function(animate=false){
- baseRenderPlan(animate);
- $("#app").querySelectorAll(".days button").forEach((button,i)=>{
-  button.innerHTML="<span>"+dateName(data.days[i].date,{weekday:"short"}).replace(".","").toUpperCase()+"</span>"+Number(data.days[i].date.slice(-2));
- });
- $("#app").querySelectorAll(".entry summary").forEach(summary=>{
-  const details=summary.parentElement;
-  summary.onclick=event=>{
-   event.preventDefault();
-   const index=Array.from($("#app").querySelectorAll(".entry")).indexOf(details);
-   const item=allStops().filter(s=>showSuggestions||s.status==="plan")[index];
-   sheet(item.name,detailsContent(item));
-  };
- });
- const next=$("#app .next");
- if(next){
-  const item=allStops().find(s=>s.id===next.dataset.next);
-  next.innerHTML="<small>SIGUIENTE · "+item.time+"</small><strong>"+safe(item.name)+"</strong>";
- }
-};
 function flightVisual(booking) {
  const outbound=booking.id==="vuelo-ida";
  return '<div class="flightAirports"><b>'+(outbound?"MAD":"TFN")+'</b><span class="flightLine">'+icon("plane")+'</span><b>'+(outbound?"TFN":"MAD")+'</b></div><div class="flightTimes"><span>'+safe(booking.depart)+'</span><span>'+safe(booking.arrive)+'</span></div><div class="flightTags"><span>'+safe(booking.date)+'</span><span>'+safe(booking.bags)+'</span></div>';
@@ -312,5 +291,75 @@ renderExpenses=function(){
  group.classList.add("expenseGroup");
  page.querySelector(".sectionLabel").hidden=true;
 };
+
+/* Agenda and map v3. Weather, expenses and Wallet presentation are preserved. */
+types.luces=['Luces de Navidad','sun','#c88a17'];
+Object.assign(fieldNames,{airlineRef:'Localizador Iberia',bookingRef:'Referencia de reserva',confirmation:'Confirmación proveedor',policy:'Cobertura Total',phone:'Teléfono'});
+const located=s=>Number.isFinite(s.lat)&&Number.isFinite(s.lng);
+const visibleMapStops=()=>allStops().filter(s=>located(s)&&!s.nightOnly&&(s.type!=='luces'||lightsVisible));
+routeStops=()=>allStops().filter(s=>located(s)&&!s.nightOnly&&s.type!=='luces'&&s.status==='plan');
+const practicalLabels={address:'Dirección',checkIn:'Entrada',checkOut:'Salida',hours:'Horario',price:'Entrada',parking:'Aparcamiento',footwear:'Calzado',recommendedDuration:'Duración',difficulty:'Dificultad',bestTime:'Mejor hora',contact:'Contacto',bookingRef:'Reserva',coordinateStatus:'Ubicación'};
+const planSubtitle=s=>[types[s.type][0],s.details?.location||(s.type==='alojamiento'?s.details?.address:'')].filter(Boolean).join(' · ');
+function miniatures(s,count=2){
+ if(!['laja','garachico'].includes(s.id)&&!s.details?.photos?.length)return '';
+ const labels=s.details?.photoLabels||[types[s.type][0],'Acceso','Entorno'];
+ return '<div class="placePhotos" aria-label="Ilustraciones de referencia"><span class="sr-only">Ilustraciones del diseño de referencia</span>'+Array.from({length:count},(_,i)=>{const p=s.details?.photos?.[i];return '<figure class="scenery scenery-'+s.id+'-'+i+'">'+(p?'<img src="'+safe(p.url)+'" alt="'+safe(p.alt||s.name)+'">':'')+'<figcaption>'+safe(labels[i]||'Entorno')+'</figcaption></figure>';}).join('')+'</div>';
+}
+function placeLinks(s,agenda=false){return '<div class="actions placeLinks">'+link(agenda?'Cómo llegar':'Google Maps',s.links?.gmaps||maps(s),'primary')+(s.links?.web||s.web?link('Web',s.links?.web||s.web):'')+'</div>';}
+function inlinePlan(s){return miniatures(s)+'<ul class="blueBullets">'+(s.details?.todo||[s.details?.summary]).filter(Boolean).slice(0,3).map(t=>'<li>'+safe(t)+'</li>').join('')+'</ul>'+placeLinks(s,true)+'<button class="textMore" data-place-full="'+safe(s.id)+'">Ver ficha completa</button>';}
+let expandedPlan='',lightsVisible=true,shortSheet=null,placePopup=null;
+renderPlan=function(){
+ document.body.classList.remove('mapSheetOpen');document.body.dataset.screen='plan';
+ const today=now(),stops=allStops(),next=today.date<current().date?current().stops[0]:today.date===current().date?current().stops.find(s=>s.time>=today.time):null;
+ $('#app').innerHTML='<section class="page itineraryPage '+(next?'hasNext':'')+'">'+header('Itinerario','Tenerife · con Dani')+'<div class="days" aria-label="Días del viaje">'+data.days.map((d,i)=>'<button data-day="'+i+'" aria-pressed="'+(i===day)+'" aria-label="'+dateName(d.date,{weekday:'long',day:'numeric',month:'long'})+'"><span>'+dateName(d.date,{weekday:'short'}).replace('.','').toUpperCase()+'</span>'+Number(d.date.slice(-2))+'</button>').join('')+'</div><div class="list agendaList">'+stops.filter(s=>showSuggestions||s.status==='plan').map(s=>'<details name="agenda" class="card entry '+(s.nightOnly?'nightCard':'')+'" data-plan-id="'+s.id+'" '+(expandedPlan===s.id?'open':'')+'><summary><time>'+s.time+'</time><span><strong>'+safe(s.name)+'</strong><small>'+safe(planSubtitle(s))+'</small>'+(s.status==='sugerencia'?'<span class="suggestLabel">Sugerencia</span>':'')+'</span><span class="chev">'+icon('chev')+'</span></summary><div class="inside">'+inlinePlan(s)+'</div></details>').join('')+'</div></section>'+(next?'<button class="next glass" data-place-full="'+safe(next.id)+'"><small>SIGUIENTE</small><strong>'+safe(next.name)+'</strong></button>':'');
+ $('#app').querySelectorAll('details.entry').forEach(el=>{el.querySelector('summary').onclick=e=>{e.preventDefault();const open=!el.open;$('#app').querySelectorAll('details[open]').forEach(x=>x.open=false);el.open=open;expandedPlan=open?el.dataset.planId:'';if(open){el.querySelector('.inside').animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:380,easing:'cubic-bezier(.2,.8,.2,1.15)'});toneAgenda(el);}};});
+ const observer=new IntersectionObserver(entries=>{const e=entries.find(x=>x.isIntersecting);if(e)toneAgenda(e.target);},{rootMargin:'-20% 0px -65% 0px'});$('#app').querySelectorAll('.entry').forEach(el=>observer.observe(el));
+};
+function toneAgenda(el){const hour=Number(el.querySelector('time')?.textContent.slice(0,2)||12);$('.itineraryPage')?.style.setProperty('--agenda-warmth',Math.max(0,Math.min(.4,(hour-12)/20)));}
+function getPlace(id){return allStops().find(s=>s.id===id)||data.lightPoints?.find(s=>s.id===id);}
+function closeMapStop(){
+ shortSheet?.close();const host=$('#mapSheet');if(host)host.hidden=true;selected='';document.body.classList.remove('mapSheetOpen');if(map&&markers)drawMarkers();
+}
+showStop=function(id,fly=true){
+ const s=getPlace(id);if(!s)return;selected=id;
+ const el=$('#mapSheet');if(!el)return;
+ const order=current().stops.filter(s=>!s.nightOnly),index=order.findIndex(x=>x.id===s.id),detail=s.details||{};
+ el.hidden=false;el.innerHTML='<div class="sheet-modal-inner"><div class="mapDrag" aria-hidden="true"><span></span></div><button class="circle mapSheetClose" aria-label="Cerrar ficha" data-map-close>'+icon('x')+'</button><h2>'+safe(s.name)+'</h2><p class="stopMeta">'+(index>=0?'Parada '+(index+1)+' de '+order.length+' · ':'')+safe(types[s.type][0])+' · '+safe(s.time)+' estimado</p><div class="placeChips">'+(detail.traits||[]).map(t=>'<span class="chip">'+safe(t)+'</span>').join('')+'</div><p class="shortDescription">'+safe(detail.summary)+'</p><button class="textMore" data-place-full="'+safe(s.id)+'">Más información '+icon('chev')+'</button>'+placeLinks(s)+'</div>';
+ document.body.classList.add('mapSheetOpen');
+ prepareFrameworkSheet();
+ if(!shortSheet&&frameworkApp)shortSheet=frameworkApp.sheet.create({el,backdrop:false,swipeToClose:true,swipeHandler:'.mapDrag',on:{closed(){selected='';el.hidden=true;document.body.classList.remove('mapSheetOpen');if(map&&markers)drawMarkers();}}});
+ shortSheet?.open();
+ let sy=null;el.querySelector('.mapDrag').onpointerdown=e=>{sy=e.clientY;e.target.setPointerCapture?.(e.pointerId);};el.querySelector('.mapDrag').onpointerup=e=>{if(sy!==null&&e.clientY-sy>50)closeMapStop();sy=null;};
+ if(map){drawMarkers();if(fly){const zoom=Math.max(map.getZoom(),12);map.flyTo([s.lat,s.lng],zoom,{duration:.55});map.once('moveend',()=>{if(selected===id)map.panBy([0,el.getBoundingClientRect().height/3],{animate:true,duration:.3});});}}
+};
+drawMarkers=function(){
+ if(!markers)return;markers.clearLayers();const collisions=new Map(),plans=current().stops.filter(s=>!s.nightOnly);
+ const stops=visibleMapStops().filter(s=>s.type!=='luces');
+ if(lightsVisible){const routes=new Set(current().stops.filter(s=>s.type==='luces').map(s=>s.lightsRoute));stops.push(...(data.lightPoints||[]).filter(s=>routes.has(s.lightsRoute)));}
+ for(const s of stops){const key=s.lat+','+s.lng,offset=collisions.get(key)||0;collisions.set(key,offset+1);const active=selected===s.id,light=s.type==='luces';const m=L.marker([s.lat,s.lng],{title:s.name,alt:s.name,zIndexOffset:active?1000:0,icon:L.divIcon({className:'',iconSize:[34,34],iconAnchor:[17-offset*19,17+offset*7],html:'<span class="pin '+(active?'selected ':'')+(light?'lightPin':'')+'">'+(light?'★':(plans.indexOf(s)+1||icon(types[s.type][1])))+'</span>'})});m.on('click',e=>{L.DomEvent.stopPropagation(e);showStop(s.id);});m.addTo(markers);}
+};
+function drawLightRoutes(){if(!map)return;lightLayer?.clearLayers();if(!lightsVisible)return;const routes=[...new Set(current().stops.filter(s=>s.type==='luces').map(s=>s.lightsRoute))];for(const route of routes){const pts=(data.lightPoints||[]).filter(p=>p.lightsRoute===route&&located(p));if(pts.length>1)L.polyline(pts.map(p=>[p.lat,p.lng]),{color:'#db9a19',weight:4,dashArray:'2 9',lineCap:'round'}).addTo(lightLayer);}}
+let lightLayer=null;
+fit=function(){if(map){const pts=visibleMapStops().map(s=>[s.lat,s.lng]);if(pts.length)map.fitBounds(pts,{paddingTopLeft:[32,140],paddingBottomRight:[32,120],maxZoom:13});}};
+renderMap=function(){
+ document.body.dataset.screen='map';document.body.classList.remove('mapSheetOpen');shortSheet?.destroy();shortSheet=null;
+ const sequence=++mapSequence,rkey=routeKey();
+ $('#app').innerHTML='<section class="mapView" aria-label="Mapa"><div id="mapCanvas" class="mapCanvas"></div><button class="mapPill glass" data-map-day aria-label="Elegir día del mapa">'+icon('pin')+' '+capitalize(dateName(current().date,{weekday:'long',day:'numeric'}))+' · '+current().stops.filter(s=>!s.nightOnly).length+' paradas <span class="downChevron">⌄</span></button><label class="lightsToggle glass">Luces de Navidad <input type="checkbox" id="lightsVisible" '+(lightsVisible?'checked':'')+'></label><div class="mapTools"><button class="circle glass" data-locate aria-label="Mi ubicación">'+icon('pin')+'</button></div><p class="mapNote" id="routeNote" role="status">Calculando ruta…</p><div class="attribution"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a> · OSRM</div><section id="mapSheet" hidden class="sheet-modal stopSheet glass" aria-label="Detalle de la parada"></section></section>';
+ if(window.L){map=L.map('mapCanvas',{zoomControl:false,attributionControl:false});L.tileLayer(TILE_URL,{maxZoom:19}).addTo(map);markers=L.layerGroup().addTo(map);path=L.layerGroup().addTo(map);lightLayer=L.layerGroup().addTo(map);fit();drawMarkers();drawLightRoutes();map.on('click',closeMapStop);}else{$('#routeNote').textContent='No se ha podido cargar el mapa. Revisa la conexión.';}
+ $('#lightsVisible').onchange=e=>{lightsVisible=e.target.checked;drawMarkers();drawLightRoutes();};
+ const paint=result=>{if(view!=='map'||sequence!==mapSequence||rkey!==routeKey())return;$('#routeNote').textContent=result?'':'Sin ruta por carretera disponible';$('#routeNote').hidden=!!result;if(map){path.clearLayers();if(result)L.polyline(result.coordinates,{color:'#0788ed',weight:4}).addTo(path);}};requestRoute().then(paint);
+ if(selected&&getPlace(selected))showStop(selected,false);
+};
+function chooseMapDay(){prepareFrameworkSheet();if(!frameworkApp)return;frameworkApp.actions.create({buttons:[data.days.map((d,i)=>({text:capitalize(dateName(d.date,{weekday:'long',day:'numeric'}))+' · '+d.stops.filter(s=>!s.nightOnly).length+' paradas',bold:i===day,onClick(){closeMapStop();day=i;selected='';map?.remove();map=null;renderMap();}})),[{text:'Cancelar',color:'red'}]]}).open();}
+function openPlace(id){
+ const s=getPlace(id);if(!s)return;prepareFrameworkSheet();const d=s.details||{},stops=current().stops.filter(x=>!x.nightOnly),at=stops.findIndex(x=>x.id===id),near=stops.slice(Math.max(0,at-1),Math.max(0,at-1)+3);
+ const facts=Object.entries(practicalLabels).filter(([k])=>d[k]||s[k]).map(([k,label])=>'<div><dt>'+label+'</dt><dd>'+safe(d[k]||s[k])+'</dd></div>').join('');
+ const bullets=(d.todo||[]).map(t=>'<li>'+safe(t)+'</li>').join('');
+ const extra=(title,items)=>items?.length?'<h3 class="sectionLabel">'+title+'</h3><ul class="blueBullets">'+items.map(t=>'<li>'+safe(typeof t==='string'?t:t.name+(t.distance?' · '+t.distance:''))+'</li>').join('')+'</ul>':'';
+ const html='<div class="popup placePopup"><div class="placeScroll"><div class="placeHero"><button class="circle placeClose" data-place-close aria-label="Cerrar información">'+icon('x')+'</button><div><h1>'+safe(s.name)+'</h1><p>'+safe(types[s.type][0])+(at>=0?' · parada '+(at+1)+' de '+stops.length:'')+'</p></div></div><article class="placeBody"><div class="placeChips">'+(d.traits||[]).map(t=>'<span class="chip">'+safe(t)+'</span>').join('')+'</div><ul class="blueBullets">'+bullets+'</ul><h3 class="sectionLabel">RUTA DEL DÍA</h3><div class="routeDots">'+near.map(t=>'<span class="'+(t.id===s.id?'active':'')+'"><i></i>'+safe(t.name)+'</span>').join('')+'</div>'+miniatures(s,3)+placeLinks(s)+'<p class="placeSummary">'+safe(d.summary)+'</p>'+(facts?'<dl class="facts">'+facts+'</dl>':'')+extra('Cerca',d.nearby)+extra('Consejos',d.tips)+(d.source?'<p class="sub">Fuente: '+safe(d.source)+'</p>':'')+'</article></div></div>';
+ placePopup?.destroy();placePopup=frameworkApp.popup.create({content:html,swipeToClose:true,swipeHandler:'.placeHero',on:{closed(){placePopup?.destroy();placePopup=null;}}});placePopup.open();
+}
+document.addEventListener('click',e=>{const el=e.target.closest('[data-map-close],[data-map-day],[data-place-full],[data-place-close]');if(!el)return;e.preventDefault();e.stopImmediatePropagation();if(el.hasAttribute('data-map-close'))closeMapStop();if(el.hasAttribute('data-map-day'))chooseMapDay();if(el.dataset.placeFull)openPlace(el.dataset.placeFull);if(el.hasAttribute('data-place-close'))placePopup?.close();},true);
+const displayV2=display;display=function(next){if(view==='map')closeMapStop();document.body.dataset.screen=next;displayV2(next);};
 
 init();
