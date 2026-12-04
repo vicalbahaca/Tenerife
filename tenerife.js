@@ -282,6 +282,8 @@ booking=function(index){
  baseBooking(index);
  const item=data.bookings[index];
  if(item.type==="vuelo"){
+  const ticket=document.createElement("article");ticket.className="walletTicket";
+  const container=$("#dialogBody");const hero=$(".bookingHero"),facts=container.querySelector(".facts"),actions=container.querySelector(".actions");container.append(ticket);ticket.append(hero);if(facts)ticket.append(facts);if(actions)ticket.append(actions);
   $(".bookingHero").innerHTML='<div class="line"><strong>'+safe(item.airline)+'</strong><span class="chip">'+safe(item.title.split(" ")[0])+'</span></div>'+flightVisual(item);
  }
 };

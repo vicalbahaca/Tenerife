@@ -1,4 +1,4 @@
-const CACHE = "tenerife-skin-8";
+const CACHE = "tenerife-skin-9";
 const CORE = ["./tenerife.html","./tenerife.css","./reference.css","./tenerife.js","./data.json","./manifest.json","./icon-192.png","./icon-512.png"];
 self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith("tenerife-v2-") && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
