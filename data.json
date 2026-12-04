@@ -1,0 +1,769 @@
+{
+  "trip": {
+    "name": "Tenerife con Dani",
+    "start": "2026-12-06",
+    "end": "2026-12-10",
+    "timezone": "Atlantic/Canary"
+  },
+  "people": [
+    "Vic",
+    "Dani"
+  ],
+  "zones": [
+    {
+      "id": "norte",
+      "name": "Norte",
+      "ref": "Puerto de la Cruz",
+      "lat": 28.4146,
+      "lng": -16.5484
+    },
+    {
+      "id": "sur",
+      "name": "Sur",
+      "ref": "Costa Adeje",
+      "lat": 28.1228,
+      "lng": -16.726
+    },
+    {
+      "id": "anaga",
+      "name": "Anaga",
+      "ref": "Mirador de Jardina",
+      "lat": 28.532,
+      "lng": -16.265
+    },
+    {
+      "id": "teide",
+      "name": "Teide",
+      "ref": "Roques de García",
+      "lat": 28.225,
+      "lng": -16.627
+    },
+    {
+      "id": "oeste",
+      "name": "Oeste",
+      "ref": "Puerto de Santiago",
+      "lat": 28.2374,
+      "lng": -16.841
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-06",
+      "base": "nicecozy",
+      "stops": [
+        {
+          "id": "vuelo-ida",
+          "time": "13:25",
+          "name": "Llegada TFN (IB1569)",
+          "type": "vuelo",
+          "status": "plan",
+          "lat": 28.4827,
+          "lng": -16.3415,
+          "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+          "details": {
+            "summary": "Aterrizaje en Tenerife Norte a las 13:25. La recogida del coche está prevista para las 14:00.",
+            "traits": [
+              "IB1569",
+              "Tenerife Norte"
+            ],
+            "todo": [
+              "Consultar las llegadas",
+              "Recoger el equipaje si procede",
+              "Seguir al punto de alquiler"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
+            ],
+            "photos": []
+          }
+        },
+        {
+          "id": "coche",
+          "time": "14:00",
+          "name": "Recogida coche Turisprime",
+          "type": "gestion",
+          "status": "plan",
+          "lat": 28.4827,
+          "lng": -16.3415,
+          "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+          "details": {
+            "summary": "Recogida del alquiler en el aeropuerto. Lleva permiso físico y tarjeta física a nombre del conductor.",
+            "traits": [
+              "Turisprime",
+              "Depósito de 350 €"
+            ],
+            "todo": [
+              "Revisar el contrato",
+              "Fotografiar el vehículo al recogerlo",
+              "Avisar de la devolución a las 13:30"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
+            ],
+            "photos": []
+          }
+        },
+        {
+          "id": "nicecozy",
+          "time": "15:00",
+          "name": "Check-in Nice&Cozy",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.443,
+          "lng": -16.449,
+          "web": "",
+          "details": {
+            "summary": "Entrada a partir de las 15:00. El alojamiento está en La Matanza de Acentejo.",
+            "traits": [
+              "Entrada desde las 15:00"
+            ],
+            "todo": [
+              "Revisar el mensaje del anfitrión",
+              "Consultar el acceso",
+              "Confirmar la salida antes de las 11:00"
+            ],
+            "verified": false,
+            "sources": [],
+            "photos": []
+          }
+        },
+        {
+          "id": "lalaguna",
+          "time": "17:00",
+          "name": "La Laguna (ambiente navideño)",
+          "type": "pueblo",
+          "status": "plan",
+          "lat": 28.4874,
+          "lng": -16.3159,
+          "web": "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna",
+          "details": {
+            "summary": "Paseo por el casco histórico de San Cristóbal de La Laguna.",
+            "traits": [
+              "Casco histórico",
+              "Paseo"
+            ],
+            "todo": [
+              "Pasear por la calle Herradores",
+              "Acercarse a la plaza del Adelantado",
+              "Recorrer el entorno de la Concepción"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna"
+            ],
+            "photos": []
+          }
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "s-6-laguna",
+          "time": "19:00",
+          "name": "Paseo por la plaza del Adelantado",
+          "type": "pueblo",
+          "status": "sugerencia",
+          "lat": 28.4872,
+          "lng": -16.3137,
+          "web": "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna",
+          "details": {
+            "summary": "Un paseo corto por las plazas del casco después de ver las luces.",
+            "todo": [
+              "Recorrer los soportales",
+              "Volver por las calles peatonales",
+              "Acortar el paseo si hace frío"
+            ],
+            "traits": [
+              "Paseo al aire libre"
+            ],
+            "verified": true,
+            "priceNote": "Paseo de acceso público",
+            "sources": [
+              "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna"
+            ],
+            "photos": []
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "base": "nicecozy",
+      "stops": [
+        {
+          "id": "anaga",
+          "time": "10:00",
+          "name": "Anaga",
+          "type": "ruta",
+          "status": "plan",
+          "lat": 28.532,
+          "lng": -16.265,
+          "web": "https://www.webtenerife.com/que-visitar/otros-espacios-naturales/parque-rural-de-anaga/",
+          "details": {
+            "summary": "Laurisilva y miradores en el Parque Rural de Anaga. La Cruz del Carmen es un buen punto de partida.",
+            "traits": [
+              "Laurisilva",
+              "Sendero"
+            ],
+            "todo": [
+              "Visitar la Cruz del Carmen",
+              "Recorrer un tramo de los Senderos de los Sentidos",
+              "Consultar el estado de los caminos"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.webtenerife.com/que-visitar/otros-espacios-naturales/parque-rural-de-anaga/"
+            ],
+            "photos": []
+          }
+        },
+        {
+          "id": "zicatela",
+          "time": "20:30",
+          "name": "Cena Zicatela (reserva 20:30)",
+          "type": "restaurante",
+          "status": "plan",
+          "lat": 28.4146,
+          "lng": -16.5484,
+          "phone": "",
+          "web": "",
+          "details": {
+            "summary": "Cena reservada para dos a las 20:30, en el Puerto de la Cruz.",
+            "traits": [
+              "Mesa para dos",
+              "Reserva confirmada"
+            ],
+            "todo": [
+              "Confirmar la hora en el mensaje de reserva",
+              "Llegar andando desde el paseo litoral",
+              "Consultar la carta del día"
+            ],
+            "verified": false,
+            "sources": [],
+            "photos": []
+          }
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "s-7-telmo",
+          "time": "17:30",
+          "name": "Paseo de San Telmo",
+          "type": "playa",
+          "status": "sugerencia",
+          "lat": 28.4172,
+          "lng": -16.5474,
+          "web": "https://www.webtenerife.com/que-visitar/playas/san-telmo/",
+          "details": {
+            "summary": "Paseo litoral del Puerto de la Cruz antes de cenar.",
+            "todo": [
+              "Caminar junto a la ermita",
+              "Ver los charcos desde el paseo",
+              "Volver al centro para cenar"
+            ],
+            "traits": [
+              "Paseo al aire libre"
+            ],
+            "verified": true,
+            "priceNote": "Paseo de acceso público",
+            "sources": [
+              "https://www.webtenerife.com/que-visitar/playas/san-telmo/"
+            ],
+            "photos": []
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "base": "localdiamond",
+      "stops": [
+        {
+          "id": "checkout-nc",
+          "time": "10:30",
+          "name": "Check-out Nice&Cozy",
+          "type": "gestion",
+          "status": "plan",
+          "lat": 28.443,
+          "lng": -16.449,
+          "web": "",
+          "details": {
+            "summary": "Salida de Nice&Cozy antes de las 11:00.",
+            "traits": [
+              "Salida antes de las 11:00"
+            ],
+            "todo": [
+              "Devolver las llaves según las indicaciones",
+              "Revisar el equipaje",
+              "Preparar la ruta hacia la costa"
+            ],
+            "verified": false,
+            "sources": [],
+            "photos": []
+          }
+        },
+        {
+          "id": "laja",
+          "time": "11:30",
+          "name": "Charco de la Laja",
+          "type": "piscina",
+          "status": "plan",
+          "lat": 28.3949,
+          "lng": -16.6511,
+          "web": "https://www.webtenerife.com/que-visitar/piscinas-naturales/charco-de-la-laja/",
+          "details": {
+            "summary": "Piscina natural volcánica en San Juan de la Rambla. El acceso baja por el litoral.",
+            "traits": [
+              "Piscina natural",
+              "Escaleras"
+            ],
+            "todo": [
+              "Bajar al mirador si el acceso está abierto",
+              "Pasear por San Juan de la Rambla",
+              "Observar el mar antes de acercarse al agua"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.webtenerife.com/que-visitar/piscinas-naturales/charco-de-la-laja/"
+            ],
+            "photos": [],
+            "tips": [
+              "Con oleaje, respeta las señales y observa desde el paseo."
+            ]
+          }
+        },
+        {
+          "id": "garachico",
+          "time": "13:00",
+          "name": "Garachico + El Caletón",
+          "type": "pueblo",
+          "status": "plan",
+          "lat": 28.373,
+          "lng": -16.764,
+          "web": "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/",
+          "details": {
+            "summary": "Casco histórico de Garachico y vistas de El Caletón. El paseo por el pueblo es el plan principal.",
+            "traits": [
+              "Casco histórico",
+              "Costa volcánica"
+            ],
+            "todo": [
+              "Pasear por la plaza de la Libertad",
+              "Ver el castillo de San Miguel desde el paseo",
+              "Asomarse a El Caletón desde zona segura"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/"
+            ],
+            "photos": [],
+            "tips": [
+              "Con oleaje, respeta las señales y observa desde el paseo."
+            ]
+          }
+        },
+        {
+          "id": "masca",
+          "time": "16:00",
+          "name": "Masca (pueblo y miradores)",
+          "type": "mirador",
+          "status": "plan",
+          "lat": 28.305,
+          "lng": -16.84,
+          "web": "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/",
+          "details": {
+            "summary": "Visita al caserío y a sus miradores. La carretera tiene tramos estrechos y muchas curvas.",
+            "traits": [
+              "Caserío",
+              "Miradores"
+            ],
+            "todo": [
+              "Pasear por el caserío",
+              "Ver el barranco desde un mirador señalizado",
+              "Comprobar el acceso y el aparcamiento"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/"
+            ],
+            "photos": []
+          }
+        },
+        {
+          "id": "localdiamond",
+          "time": "18:00",
+          "name": "Check-in Local Diamond",
+          "type": "alojamiento",
+          "status": "plan",
+          "lat": 28.205,
+          "lng": -16.774,
+          "web": "",
+          "details": {
+            "summary": "Entrada en Local Diamond, en Agua Dulce, entre las 15:00 y las 23:00.",
+            "traits": [
+              "Entrada 15:00–23:00"
+            ],
+            "todo": [
+              "Consultar las instrucciones del anfitrión",
+              "Guardar la confirmación en el teléfono",
+              "Revisar la hora de salida"
+            ],
+            "verified": false,
+            "sources": [],
+            "photos": []
+          }
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "s-8-casco",
+          "time": "14:00",
+          "name": "Paseo por el casco de Garachico",
+          "type": "pueblo",
+          "status": "sugerencia",
+          "lat": 28.3729,
+          "lng": -16.7645,
+          "web": "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/",
+          "details": {
+            "summary": "Tiempo libre para recorrer el casco después de la parada en El Caletón.",
+            "todo": [
+              "Pasar por la plaza",
+              "Ver las fachadas históricas",
+              "Salir hacia Masca con margen"
+            ],
+            "traits": [
+              "Paseo al aire libre"
+            ],
+            "verified": true,
+            "priceNote": "Paseo de acceso público",
+            "sources": [
+              "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/"
+            ],
+            "photos": []
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "base": "localdiamond",
+      "stops": [
+        {
+          "id": "teide",
+          "time": "10:00",
+          "name": "Teide / Roques de García",
+          "type": "ruta",
+          "status": "plan",
+          "lat": 28.225,
+          "lng": -16.627,
+          "web": "https://www.webtenerife.com/que-hacer/naturaleza/senderismo/senderos/roques-garcia/",
+          "details": {
+            "summary": "Visita a Roques de García desde el mirador de La Ruleta. El tramo inicial es llano.",
+            "traits": [
+              "Sin cima ni teleférico",
+              "Paisaje volcánico"
+            ],
+            "todo": [
+              "Ver el Roque Cinchado",
+              "Pasear por el tramo inicial",
+              "Volver por el mismo camino para una visita corta"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.webtenerife.com/que-hacer/naturaleza/senderismo/senderos/roques-garcia/"
+            ],
+            "photos": [],
+            "tips": [
+              "Lleva abrigo y revisa el estado del acceso."
+            ]
+          }
+        },
+        {
+          "id": "cordero",
+          "time": "20:00",
+          "name": "Cena Guachinche El Cordero (sin reserva)",
+          "type": "restaurante",
+          "status": "plan",
+          "lat": 28.074,
+          "lng": -16.674,
+          "web": "",
+          "details": {
+            "summary": "Cena a las 20:00 en El Cordero, en Guargacho. El plan indica que se entra sin reserva.",
+            "traits": [
+              "Guargacho",
+              "Sin reserva"
+            ],
+            "todo": [
+              "Consultar el horario del día",
+              "Preguntar por la especialidad de la casa",
+              "Confirmar el precio antes de pedir"
+            ],
+            "verified": false,
+            "sources": [],
+            "photos": []
+          }
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "s-9-sanjuan",
+          "time": "17:30",
+          "name": "Atardecer en Playa San Juan",
+          "type": "playa",
+          "status": "sugerencia",
+          "lat": 28.1797,
+          "lng": -16.8125,
+          "web": "https://www.webtenerife.com/que-visitar/playas/playa-san-juan/",
+          "details": {
+            "summary": "Paseo junto al puerto de pescadores y la playa, cerca de la zona de alojamiento.",
+            "todo": [
+              "Pasear junto a la escollera",
+              "Acercarse al paseo marítimo",
+              "Regresar por el mismo camino"
+            ],
+            "traits": [
+              "Paseo al aire libre"
+            ],
+            "verified": true,
+            "priceNote": "Paseo de acceso público",
+            "sources": [
+              "https://www.webtenerife.com/que-visitar/playas/playa-san-juan/"
+            ],
+            "photos": []
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "base": "localdiamond",
+      "stops": [
+        {
+          "id": "alcala",
+          "time": "10:00",
+          "name": "Alcalá - La Jaquita",
+          "type": "playa",
+          "status": "plan",
+          "lat": 28.203,
+          "lng": -16.829,
+          "web": "https://visitguiadeisora.es/que-hacer/costas-playas/la-jaquita/",
+          "details": {
+            "summary": "Paseo litoral llano entre Alcalá y La Jaquita, con vistas al mar y a La Gomera cuando hay visibilidad.",
+            "traits": [
+              "Paseo llano",
+              "Costa"
+            ],
+            "todo": [
+              "Salir desde Alcalá",
+              "Caminar junto a las piscinas",
+              "Regresar con margen para el aeropuerto"
+            ],
+            "verified": true,
+            "sources": [
+              "https://visitguiadeisora.es/que-hacer/costas-playas/la-jaquita/"
+            ],
+            "photos": [],
+            "tips": [
+              "Con oleaje, respeta las señales y observa desde el paseo."
+            ]
+          }
+        },
+        {
+          "id": "devolucion",
+          "time": "13:30",
+          "name": "Devolución coche (13:30, no 15:00)",
+          "type": "gestion",
+          "status": "plan",
+          "lat": 28.4827,
+          "lng": -16.3415,
+          "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+          "details": {
+            "summary": "Devolver el coche a las 13:30 en Tenerife Norte.",
+            "traits": [
+              "13:30",
+              "Turisprime"
+            ],
+            "todo": [
+              "Salir de la costa a las 11:45 como máximo",
+              "Revisar el combustible pactado",
+              "Guardar el justificante de entrega"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
+            ],
+            "photos": []
+          }
+        },
+        {
+          "id": "vuelo-vuelta",
+          "time": "16:20",
+          "name": "Vuelo IB1574 TFN - MAD",
+          "type": "vuelo",
+          "status": "plan",
+          "lat": 28.4827,
+          "lng": -16.3415,
+          "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
+          "details": {
+            "summary": "Salida hacia Madrid a las 16:20. Hora recomendada para estar en la terminal, 14:20.",
+            "traits": [
+              "IB1574",
+              "Tenerife Norte"
+            ],
+            "todo": [
+              "Comprobar la puerta de embarque",
+              "Tener a mano la documentación",
+              "Confirmar el equipaje permitido"
+            ],
+            "verified": true,
+            "sources": [
+              "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html"
+            ],
+            "photos": []
+          }
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "s-10-alcala",
+          "time": "09:15",
+          "name": "Paseo por el muelle de Alcalá",
+          "type": "pueblo",
+          "status": "sugerencia",
+          "lat": 28.2015,
+          "lng": -16.8301,
+          "web": "https://visitguiadeisora.es/que-hacer/cultura-patrimonio/alcala/",
+          "details": {
+            "summary": "Vuelta corta por el núcleo marinero antes del paseo de La Jaquita.",
+            "todo": [
+              "Ver el antiguo entorno pesquero",
+              "Recorrer el frente marítimo",
+              "Dejar margen para el aeropuerto"
+            ],
+            "traits": [
+              "Paseo al aire libre"
+            ],
+            "verified": true,
+            "priceNote": "Paseo de acceso público",
+            "sources": [
+              "https://visitguiadeisora.es/que-hacer/cultura-patrimonio/alcala/"
+            ],
+            "photos": []
+          }
+        }
+      ],
+      "warnings": [
+        "Aeropuerto TFN está a ~1 h 15 min de Alcalá en coche: sal de la zona a las 11:45 como máximo para devolver el coche a las 13:30. Comprueba la ruta real con OSRM."
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "vuelo-ida",
+      "type": "vuelo",
+      "title": "IB1569 MAD - TFN",
+      "date": "2026-12-06",
+      "depart": "11:30",
+      "arrive": "13:25",
+      "airline": "Iberia Express",
+      "passenger": "Vic",
+      "bags": "bolsa de cabina + bolso pequeño",
+      "beAt": "09:30"
+    },
+    {
+      "id": "vuelo-vuelta",
+      "type": "vuelo",
+      "title": "IB1574 TFN - MAD",
+      "date": "2026-12-10",
+      "depart": "16:20",
+      "arrive": "20:05",
+      "airline": "Iberia Express",
+      "passenger": "Vic",
+      "bags": "bolsa de cabina + bolso pequeño",
+      "beAt": "14:20"
+    },
+    {
+      "id": "coche",
+      "type": "coche",
+      "title": "Turisprime",
+      "pickup": "2026-12-06 14:00",
+      "dropoff": "2026-12-10 13:30",
+      "deposit": "350 EUR con tarjeta física a nombre de Vic",
+      "note": "Carnet físico obligatorio. Avisar en recogida de la devolución a las 13:30.",
+      "amount": 90.71
+    },
+    {
+      "id": "nicecozy",
+      "type": "alojamiento",
+      "title": "Nice&Cozy (Airbnb)",
+      "address": "Avenida Berlín 9, La Matanza de Acentejo",
+      "checkin": "2026-12-06 desde 15:00",
+      "checkout": "2026-12-08 antes de 11:00",
+      "amount": 161
+    },
+    {
+      "id": "localdiamond",
+      "type": "alojamiento",
+      "title": "Local Diamond (Booking)",
+      "address": "Agua Dulce, Guía de Isora",
+      "checkin": "2026-12-08 15:00-23:00",
+      "checkout": "2026-12-10 07:00-11:00",
+      "amount": 191.54
+    },
+    {
+      "id": "zicatela",
+      "type": "cena",
+      "title": "Zicatela",
+      "date": "2026-12-07 20:30",
+      "address": "Paseo de los Dragos 7, Puerto de la Cruz",
+      "note": "Reserva confirmada para 2"
+    },
+    {
+      "id": "cordero",
+      "type": "cena",
+      "title": "Guachinche El Cordero",
+      "date": "2026-12-09 20:00",
+      "address": "El Monte, Guargacho",
+      "note": "Sin reserva, se entra directamente"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "concept": "Local Diamond",
+      "category": "alojamiento",
+      "date": "2026-11-15",
+      "amount": 191.54,
+      "paidBy": "Vic",
+      "split": 50
+    },
+    {
+      "id": "e2",
+      "concept": "Nice&Cozy (Airbnb)",
+      "category": "alojamiento",
+      "date": "2026-11-17",
+      "amount": 161,
+      "paidBy": "Vic",
+      "split": 50
+    },
+    {
+      "id": "e3",
+      "concept": "Coche Turisprime",
+      "category": "transporte",
+      "date": "2026-11-15",
+      "amount": 90.71,
+      "paidBy": "Vic",
+      "split": 50
+    },
+    {
+      "id": "e4",
+      "concept": "Vuelos de Vic",
+      "category": "transporte",
+      "date": "2026-11-15",
+      "amount": 108,
+      "paidBy": "Dani",
+      "split": 50
+    }
+  ]
+}
