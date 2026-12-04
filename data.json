@@ -1203,7 +1203,7 @@
       "airlineRef": "J5NVT",
       "bookingRef": "26188545928",
       "amount": 108.42,
-      "note": "Importe del correo eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
+      "note": "Importe conjunto de ida y vuelta según eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
     },
     {
       "id": "vuelo-vuelta",
@@ -1219,7 +1219,7 @@
       "airlineRef": "J5NVT",
       "bookingRef": "26188545928",
       "amount": 108.42,
-      "note": "Importe del correo eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
+      "note": "Importe conjunto de ida y vuelta según eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
     },
     {
       "id": "coche",
@@ -1358,14 +1358,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Plaza de la Concepción, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "summary": "Inicio del paseo de luces de La Laguna, en la plaza de La Concepción. Encendido principal celebrado el 20 de noviembre.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Más de 3.500 motivos LED en el casco",
-          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+          "Inicio del paseo de luces de La Laguna, en la plaza de La Concepción. Encendido principal celebrado el 20 de noviembre."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -1376,7 +1375,11 @@
       },
       "name": "Plaza de la Concepción",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4899889,-16.3188181",
+        "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      }
     },
     {
       "id": "a-obispo",
@@ -1391,14 +1394,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Calle Obispo Rey Redondo, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "summary": "Calle Obispo Rey Redondo: doce grandes ángeles luminosos en el recorrido navideño del casco.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Más de 3.500 motivos LED en el casco",
-          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+          "Calle Obispo Rey Redondo: doce grandes ángeles luminosos en el recorrido navideño del casco."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -1409,7 +1411,11 @@
       },
       "name": "Calle Obispo Rey Redondo",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4882135,-16.3158945",
+        "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      }
     },
     {
       "id": "a-adelantado",
@@ -1424,14 +1430,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Plaza del Adelantado, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "summary": "Plaza del Adelantado, junto a la ermita de San Miguel y su belén de más de 300 figuras.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Más de 3.500 motivos LED en el casco",
-          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+          "Plaza del Adelantado, junto a la ermita de San Miguel y su belén de más de 300 figuras."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -1442,7 +1447,11 @@
       },
       "name": "Plaza del Adelantado",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4875079,-16.3136143",
+        "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      }
     },
     {
       "id": "a-herradores",
@@ -1457,14 +1466,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Calle Herradores, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "summary": "Paseo por la calle Herradores y sus decoraciones navideñas.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Más de 3.500 motivos LED en el casco",
-          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+          "Paseo por la calle Herradores y sus decoraciones navideñas."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -1475,7 +1483,11 @@
       },
       "name": "Calle Herradores",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4894247,-16.3190418",
+        "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      }
     },
     {
       "id": "a-agustin",
@@ -1490,14 +1502,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Calle San Agustín, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "summary": "Calle San Agustín, tramo final del paseo por las calles iluminadas del casco.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Más de 3.500 motivos LED en el casco",
-          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+          "Calle San Agustín, tramo final del paseo por las calles iluminadas del casco."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -1508,7 +1519,11 @@
       },
       "name": "Calle San Agustín",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4894571,-16.3149147",
+        "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      }
     },
     {
       "id": "a-san-miguel",
@@ -1523,14 +1538,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Ermita de San Miguel, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "summary": "Belén de la Junta de Hermandades y Cofradías, en la ermita de San Miguel. Abierto hasta el 5 de enero.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Más de 3.500 motivos LED en el casco",
-          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+          "Belén de la Junta de Hermandades y Cofradías, en la ermita de San Miguel. Abierto hasta el 5 de enero."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -1542,7 +1556,11 @@
       },
       "name": "Ermita de San Miguel",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4875083,-16.3129312",
+        "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      }
     },
     {
       "id": "a-capitanes",
@@ -1557,14 +1575,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Casa de los Capitanes, San Cristóbal de La Laguna. Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
+        "summary": "Belén de la Casa de los Capitanes. No hay horario publicado para el domingo 6: no contar con visitarlo ese día.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Más de 3.500 motivos LED en el casco",
-          "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
+          "Belén de la Casa de los Capitanes. No hay horario publicado para el domingo 6: no contar con visitarlo ese día."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -1576,7 +1593,11 @@
       },
       "name": "Casa de los Capitanes",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4874007,-16.3147345",
+        "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
+      }
     },
     {
       "id": "a2-casa",
@@ -1591,15 +1612,13 @@
         "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
       ],
       "details": {
-        "summary": "189 Carretera El Boquerón, Valle de Guerra. Extra opcional. Carretera de El Boquerón 189. Encendido anunciado para el 5 de diciembre a las 19:00. Horario posterior sin publicar: comprobar antes de ir.",
+        "summary": "Casa navideña de Valle de Guerra, Carretera de El Boquerón 189. La coordenada identifica la carretera, no la entrada de la casa. Confirmar acceso y horario antes de ir.",
         "traits": [
           "A pie",
           "Opcional"
         ],
         "todo": [
-          "Extra opcional",
-          "Carretera de El Boquerón 189",
-          "Encendido anunciado para el 5 de diciembre a las 19:00"
+          "Casa navideña de Valle de Guerra, Carretera de El Boquerón 189. La coordenada identifica la carretera, no la entrada de la casa. Confirmar acceso y horario antes de ir."
         ],
         "sources": [
           "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
@@ -1610,7 +1629,11 @@
       },
       "name": "189 Carretera El Boquerón",
       "time": "18:45",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.5071861,-16.3796415",
+        "web": "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
+      }
     },
     {
       "id": "b-charco",
@@ -1625,14 +1648,13 @@
         "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
       ],
       "details": {
-        "summary": "Plaza del Charco, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "summary": "Plaza del Charco, primera parada del paseo navideño por el centro de Puerto de la Cruz.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
-          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+          "Plaza del Charco, primera parada del paseo navideño por el centro de Puerto de la Cruz."
         ],
         "sources": [
           "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
@@ -1643,7 +1665,11 @@
       },
       "name": "Plaza del Charco",
       "time": "19:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4165259,-16.5505548",
+        "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      }
     },
     {
       "id": "b-iglesia",
@@ -1658,14 +1684,13 @@
         "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
       ],
       "details": {
-        "summary": "Plaza de la Iglesia, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "summary": "Plaza de la Iglesia, punto del encendido navideño del centro el 27 de noviembre.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
-          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+          "Plaza de la Iglesia, punto del encendido navideño del centro el 27 de noviembre."
         ],
         "sources": [
           "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
@@ -1676,7 +1701,11 @@
       },
       "name": "Plaza de la Iglesia",
       "time": "19:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4168936,-16.5487319",
+        "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      }
     },
     {
       "id": "b-muelle",
@@ -1691,14 +1720,13 @@
         "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
       ],
       "details": {
-        "summary": "Muelle, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "summary": "Feria de Navidad en la Explanada del Muelle. Permanece durante las fiestas; horario sin publicar en la fuente.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
-          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+          "Feria de Navidad en la Explanada del Muelle. Permanece durante las fiestas; horario sin publicar en la fuente."
         ],
         "sources": [
           "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
@@ -1709,7 +1737,11 @@
       },
       "name": "Muelle",
       "time": "19:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4182119,-16.5539996",
+        "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      }
     },
     {
       "id": "b-puntabrava",
@@ -1724,14 +1756,13 @@
         "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
       ],
       "details": {
-        "summary": "Iglesia de Punta Brava, Puerto de la Cruz. Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+        "summary": "Enciende tu Navidad de los barrios. Plaza de la Iglesia de Punta Brava: lunes 7 de diciembre de 18:00 a 20:00.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
-          "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+          "Enciende tu Navidad de los barrios. Plaza de la Iglesia de Punta Brava: lunes 7 de diciembre de 18:00 a 20:00."
         ],
         "sources": [
           "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
@@ -1743,7 +1774,11 @@
       },
       "name": "Iglesia de Punta Brava",
       "time": "19:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.4099376,-16.565552",
+        "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
+      }
     },
     {
       "id": "b2-constitucion",
@@ -1758,14 +1793,13 @@
         "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
       ],
       "details": {
-        "summary": "Plaza de la Constitución, La Orotava. Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas. Feria hasta el 8 de diciembre.",
+        "summary": "Plaza de la Constitución de La Orotava: decoración y feria de Navidad hasta el 8 de diciembre.",
         "traits": [
           "A pie",
           "Opcional"
         ],
         "todo": [
-          "Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas",
-          "Feria hasta el 8 de diciembre."
+          "Plaza de la Constitución de La Orotava: decoración y feria de Navidad hasta el 8 de diciembre."
         ],
         "sources": [
           "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
@@ -1776,7 +1810,11 @@
       },
       "name": "Plaza de la Constitución",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.3906101,-16.5233784",
+        "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+      }
     },
     {
       "id": "b2-ayuntamiento",
@@ -1791,14 +1829,13 @@
         "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
       ],
       "details": {
-        "summary": "Plaza del Ayuntamiento, La Orotava. Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas. Feria hasta el 8 de diciembre.",
+        "summary": "Belén municipal de la Plaza del Ayuntamiento de La Orotava, visible las 24 horas hasta el 6 de enero.",
         "traits": [
           "A pie",
           "Opcional"
         ],
         "todo": [
-          "Extra opcional: Carrera Escultor Estévez, Plaza de la Constitución y belén de la Plaza del Ayuntamiento, visible las 24 horas",
-          "Feria hasta el 8 de diciembre."
+          "Belén municipal de la Plaza del Ayuntamiento de La Orotava, visible las 24 horas hasta el 6 de enero."
         ],
         "sources": [
           "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
@@ -1809,7 +1846,11 @@
       },
       "name": "Plaza del Ayuntamiento",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.3891818,-16.5247912",
+        "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
+      }
     },
     {
       "id": "c-plaza",
@@ -1824,15 +1865,13 @@
         "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
       ],
       "details": {
-        "summary": "Plaza de España, Adeje. Ecoespacio de Adeje, calle Jardín Botánico. Iluminación navideña del 5 de diciembre al 4 de enero. Entrada gratuita; horario indicado en el documento: 09:00–22:30 en Navidad, pendiente de reconfirmar.",
+        "summary": "Plaza de España de Adeje: alumbrado encendido desde el 27 de noviembre. Extra opcional; esta ubicación no corresponde al Bosque de Las Nieves.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Ecoespacio de Adeje, calle Jardín Botánico",
-          "Iluminación navideña del 5 de diciembre al 4 de enero",
-          "Entrada gratuita; horario indicado en el documento: 09:00–22:30 en Navidad, pendiente de reconfirmar."
+          "Plaza de España de Adeje: alumbrado encendido desde el 27 de noviembre. Extra opcional; esta ubicación no corresponde al Bosque de Las Nieves."
         ],
         "sources": [
           "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
@@ -1843,7 +1882,11 @@
       },
       "name": "Plaza de España",
       "time": "18:00",
-      "status": "sugerencia"
+      "status": "sugerencia",
+      "links": {
+        "gmaps": "https://www.google.com/maps/dir/?api=1&destination=28.1231253,-16.7239794",
+        "web": "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
+      }
     }
   ]
 }
