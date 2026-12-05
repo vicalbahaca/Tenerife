@@ -34,7 +34,7 @@
     {
       "id": "teide",
       "name": "Teide",
-      "ref": "Roques de Garc�a",
+      "ref": "Roques de García",
       "lat": 28.225,
       "lng": -16.627
     },
@@ -60,10 +60,10 @@
           "lat": 28.4827,
           "lng": -16.3415,
           "details": {
-            "summary": "BCN 08:40  TFN 11:15. Horario de referencia, por confirmar con la tarjeta de embarque. Espera de 2 h 10 min hasta la llegada de Vic.",
+            "summary": "BCN 08:40 → TFN 11:15. Horario de referencia, por confirmar con la tarjeta de embarque. Espera de 2 h 10 min hasta la llegada de Vic.",
             "todo": [
-              "Comprobar horario y n�mero de vuelo con Dani",
-              "Opci�n sencilla: esperar en el aeropuerto y recoger el coche juntos a las 14:00"
+              "Comprobar horario y número de vuelo con Dani",
+              "Opción sencilla: esperar en el aeropuerto y recoger el coche juntos a las 14:00"
             ],
             "traits": [],
             "verified": true,
@@ -76,7 +76,7 @@
         {
           "id": "vuelo-ida",
           "time": "11:30",
-          "name": "Vuelo IB1569 � MAD  TFN",
+          "name": "Vuelo IB1569 · MAD → TFN",
           "type": "vuelo",
           "status": "plan",
           "lat": 28.4827,
@@ -114,15 +114,15 @@
           "lng": -16.3415,
           "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
           "details": {
-            "summary": "Shuttle gratuito en la parada 15, planta baja de Tenerife Norte. Fianza de 350 ?. Lleva carn� f�sico, DNI y tarjeta f�sica a nombre de V�ctor. Recogida a las 14:00, margen de 60 minutos.",
+            "summary": "Shuttle gratuito en la parada 15, planta baja de Tenerife Norte. Fianza de 350 €. Lleva carné físico, DNI y tarjeta física a nombre de Víctor. Recogida a las 14:00, margen de 60 minutos.",
             "traits": [
               "Turisprime",
-              "Dep�sito de 350 ?"
+              "Depósito de 350 €"
             ],
             "todo": [
-              "Tarjeta f�sica a nombre de V�ctor, preferible cr�dito; fianza 350 ?",
-              "Carn� y DNI f�sicos; shuttle gratuito parada 15, planta baja",
-              "Ayuda +34 672 224 323 � devoluci�n recomendada 13:30, avisar al recoger"
+              "Tarjeta física a nombre de Víctor, preferible crédito; fianza 350 €",
+              "Carné y DNI físicos; shuttle gratuito parada 15, planta baja",
+              "Ayuda +34 672 224 323 · devolución recomendada 13:30, avisar al recoger"
             ],
             "verified": true,
             "sources": [
@@ -130,7 +130,7 @@
             ],
             "photos": [],
             "tips": [
-              "El vale admite Visa/Mastercard de d�bito, pero el recordatorio del 4 de diciembre dice que no se aceptan. Llevar cr�dito f�sico o confirmarlo con Turisprime."
+              "El vale admite Visa/Mastercard de débito, pero el recordatorio del 4 de diciembre dice que no se aceptan. Llevar crédito físico o confirmarlo con Turisprime."
             ],
             "contact": "+34 672 224 323"
           },
@@ -149,10 +149,10 @@
           "lat": 28.4882,
           "lng": -16.3137,
           "details": {
-            "summary": "Comer en el casco sin desv�os; local sin reserva, por confirmar.",
+            "summary": "Comer en el casco sin desvíos; local sin reserva, por confirmar.",
             "todo": [
               "Elegir restaurante al llegar",
-              "Casa Tom�s en Tegueste es una alternativa: llamar antes de ir"
+              "Casa Tomás en Tegueste es una alternativa: llamar antes de ir"
             ],
             "traits": [],
             "verified": true,
@@ -165,22 +165,22 @@
         {
           "id": "lalaguna",
           "time": "14:45",
-          "name": "La Laguna (ambiente navide�o)",
+          "name": "La Laguna (ambiente navideño)",
           "type": "pueblo",
           "status": "plan",
           "lat": 28.4874,
           "lng": -16.3159,
           "web": "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna",
           "details": {
-            "summary": "Paseo por el casco hist�rico de San Crist�bal de La Laguna.",
+            "summary": "Paseo por el casco histórico de San Cristóbal de La Laguna.",
             "traits": [
-              "Casco hist�rico",
+              "Casco histórico",
               "Paseo"
             ],
             "todo": [
               "Pasear por la calle Herradores",
               "Acercarse a la plaza del Adelantado",
-              "Recorrer el entorno de la Concepci�n"
+              "Recorrer el entorno de la Concepción"
             ],
             "verified": true,
             "sources": [
@@ -207,14 +207,14 @@
           "lat": 28.4899889,
           "lng": -16.3188181,
           "details": {
-            "summary": "M�s de 3.500 motivos LED en el casco. Paseo por La Concepci�n, Obispo Rey Redondo, Adelantado, Herradores y San Agust�n.",
+            "summary": "Más de 3.500 motivos LED en el casco. Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín.",
             "traits": [
               "A pie",
               "Luces de Navidad"
             ],
             "todo": [
-              "M�s de 3.500 motivos LED en el casco",
-              "Paseo por La Concepci�n, Obispo Rey Redondo, Adelantado, Herradores y San Agust�n."
+              "Más de 3.500 motivos LED en el casco",
+              "Paseo por La Concepción, Obispo Rey Redondo, Adelantado, Herradores y San Agustín."
             ],
             "sources": [
               "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -239,18 +239,18 @@
           "web": "https://www.airbnb.es/rooms/49422869",
           "phone": "+34 671 37 04 43",
           "details": {
-            "summary": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "checkIn": "2026-12-06 desde las 15:00",
             "checkOut": "2026-12-08 antes de las 11:00",
             "contact": "+34 671 37 04 43",
             "bookingRef": "HMWXAAX8NQ",
-            "source": "Confirmaci�n Airbnb reenviada por Dani",
-            "coordinateStatus": "Ubicaci�n aproximada del alojamiento; confirmar el acceso con el anfitri�n.",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
             "todo": [
               "2026-12-06 desde las 15:00",
               "2026-12-08 antes de las 11:00",
@@ -275,18 +275,18 @@
           "web": "https://www.airbnb.es/rooms/49422869",
           "phone": "+34 671 37 04 43",
           "details": {
-            "summary": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "checkIn": "2026-12-06 desde las 15:00",
             "checkOut": "2026-12-08 antes de las 11:00",
             "contact": "+34 671 37 04 43",
             "bookingRef": "HMWXAAX8NQ",
-            "source": "Confirmaci�n Airbnb reenviada por Dani",
-            "coordinateStatus": "Ubicaci�n aproximada del alojamiento; confirmar el acceso con el anfitri�n.",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
             "todo": [
               "2026-12-06 desde las 15:00",
               "2026-12-08 antes de las 11:00",
@@ -312,7 +312,7 @@
           "lat": 28.4375,
           "lng": -16.4393,
           "details": {
-            "summary": "Plan tranquilo: compra, descanso y cena en casa. TFN  La Matanza: 21 km, 24 min.",
+            "summary": "Plan tranquilo: compra, descanso y cena en casa. TFN → La Matanza: 21 km, 24 min.",
             "todo": [],
             "traits": [],
             "verified": true,
@@ -328,7 +328,7 @@
         {
           "id": "i6-casa-tomas",
           "time": "15:00",
-          "name": "Casa Tom�s, Tegueste",
+          "name": "Casa Tomás, Tegueste",
           "type": "restaurante",
           "status": "sugerencia",
           "lat": 28.519,
@@ -357,7 +357,7 @@
           "lat": 28.489,
           "lng": -16.315,
           "details": {
-            "summary": "Mercadillo de artesan�a en plaza Hermano Ram�n, La Laguna, hasta el 8 de diciembre.",
+            "summary": "Mercadillo de artesanía en plaza Hermano Ramón, La Laguna, hasta el 8 de diciembre.",
             "todo": [],
             "traits": [],
             "verified": true,
@@ -380,17 +380,17 @@
           "lng": -16.3137,
           "web": "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna",
           "details": {
-            "summary": "Un paseo corto por las plazas del casco despu�s de ver las luces.",
+            "summary": "Un paseo corto por las plazas del casco después de ver las luces.",
             "todo": [
               "Recorrer los soportales",
               "Volver por las calles peatonales",
-              "Acortar el paseo si hace fr�o"
+              "Acortar el paseo si hace frío"
             ],
             "traits": [
               "Paseo al aire libre"
             ],
             "verified": true,
-            "priceNote": "Paseo de acceso p�blico",
+            "priceNote": "Paseo de acceso público",
             "sources": [
               "https://www.unesco.org/en/world-heritage/san-cristobal-de-la-laguna"
             ],
@@ -403,7 +403,7 @@
         }
       ],
       "night": "nice-cozy",
-      "warning": "Antes de recoger el coche: tarjeta f�sica a nombre de Vic (mejor cr�dito), carn� y DNI f�sicos, fianza 350 ?. Shuttle en parada 15, planta baja. Ayuda +34 672 224 323."
+      "warning": "Antes de recoger el coche: tarjeta física a nombre de Vic (mejor crédito), carné y DNI físicos, fianza 350 €. Shuttle en parada 15, planta baja. Ayuda +34 672 224 323."
     },
     {
       "date": "2026-12-07",
@@ -425,7 +425,7 @@
               "Centro de visitantes"
             ],
             "todo": [
-              "Centro de visitantes: 09:30-16:00 � +34 922 633 576",
+              "Centro de visitantes: 09:30–16:00 · +34 922 633 576",
               "Comprobar el tiempo en Anaga y reducir miradores si llueve"
             ],
             "verified": true,
@@ -448,9 +448,9 @@
           "lat": 28.5309,
           "lng": -16.2802,
           "details": {
-            "summary": "Circular f�cil de 1,24 km, unos 35 min, sin reserva.",
+            "summary": "Circular fácil de 1,24 km, unos 35 min, sin reserva.",
             "todo": [
-              "Seguir el sendero se�alizado desde Cruz del Carmen",
+              "Seguir el sendero señalizado desde Cruz del Carmen",
               "Calzado con agarre si ha llovido"
             ],
             "traits": [],
@@ -465,7 +465,7 @@
         {
           "id": "pico-ingles",
           "time": "11:15",
-          "name": "Mirador Pico del Ingl�s",
+          "name": "Mirador Pico del Inglés",
           "type": "mirador",
           "status": "plan",
           "lat": 28.532,
@@ -528,7 +528,7 @@
         {
           "id": "almaciga",
           "time": "15:00",
-          "name": "Roque de las Bodegas y Alm�ciga",
+          "name": "Roque de las Bodegas y Almáciga",
           "type": "playa",
           "status": "plan",
           "lat": 28.565,
@@ -536,7 +536,7 @@
           "details": {
             "summary": "Costa de Anaga: parada para pasear y mirar el mar.",
             "todo": [
-              "No ba�arse con oleaje",
+              "No bañarse con oleaje",
               "Regresar hacia Puerto de la Cruz con margen para la cena"
             ],
             "traits": [],
@@ -561,14 +561,14 @@
           "lat": 28.4165259,
           "lng": -16.5505548,
           "details": {
-            "summary": "Antes o despu�s de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Bel�n del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
+            "summary": "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle. Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00.",
             "traits": [
               "A pie",
               "Luces de Navidad"
             ],
             "todo": [
-              "Antes o despu�s de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
-              "Bel�n del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
+              "Antes o después de Zicatela: Plaza del Charco, Plaza de la Iglesia y feria en la Explanada del Muelle",
+              "Belén del Calvario de 17:00 a 20:00; Punta Brava el lunes 7 de 18:00 a 20:00."
             ],
             "sources": [
               "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
@@ -593,14 +593,14 @@
           "phone": "+34 922 19 69 26",
           "web": "https://www.zicatelagroup.com/",
           "details": {
-            "summary": "Mesa confirmada para dos a nombre de V�ctor. Lunes 7 a las 20:30, Paseo de los Dragos 7, Puerto de la Cruz.",
+            "summary": "Mesa confirmada para dos a nombre de Víctor. Lunes 7 a las 20:30, Paseo de los Dragos 7, Puerto de la Cruz.",
             "traits": [
               "Mesa para dos",
               "Reserva confirmada"
             ],
             "todo": [
-              "Mesa confirmada para 2 a las 20:30 a nombre de V�ctor",
-              "Tel�fono: +34 922 19 69 26",
+              "Mesa confirmada para 2 a las 20:30 a nombre de Víctor",
+              "Teléfono: +34 922 19 69 26",
               "Desde Anaga, salir con margen para pasear antes de cenar"
             ],
             "verified": false,
@@ -624,18 +624,18 @@
           "web": "https://www.airbnb.es/rooms/49422869",
           "phone": "+34 671 37 04 43",
           "details": {
-            "summary": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "checkIn": "2026-12-06 desde las 15:00",
             "checkOut": "2026-12-08 antes de las 11:00",
             "contact": "+34 671 37 04 43",
             "bookingRef": "HMWXAAX8NQ",
-            "source": "Confirmaci�n Airbnb reenviada por Dani",
-            "coordinateStatus": "Ubicaci�n aproximada del alojamiento; confirmar el acceso con el anfitri�n.",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
             "todo": [
               "2026-12-06 desde las 15:00",
               "2026-12-08 antes de las 11:00",
@@ -661,7 +661,7 @@
           "lat": 28.3891,
           "lng": -16.5254,
           "details": {
-            "summary": "Alternativa de menos conducci�n: 14 km desde la casa, 7 km a Zicatela. Feria y Ruta de los Belenes.",
+            "summary": "Alternativa de menos conducción: 14 km desde la casa, 7 km a Zicatela. Feria y Ruta de los Belenes.",
             "todo": [],
             "traits": [],
             "verified": true,
@@ -706,7 +706,7 @@
           "lat": 28.556,
           "lng": -16.341,
           "details": {
-            "summary": "Piscinas municipales gratuitas. Comprobar da�os y apertura tras temporales.",
+            "summary": "Piscinas municipales gratuitas. Comprobar daños y apertura tras temporales.",
             "todo": [],
             "traits": [],
             "verified": false,
@@ -746,7 +746,7 @@
         {
           "id": "i7-lago",
           "time": "17:00",
-          "name": "Lago Marti�nez",
+          "name": "Lago Martiánez",
           "type": "piscina",
           "status": "sugerencia",
           "lat": 28.416,
@@ -808,7 +808,7 @@
               "Paseo al aire libre"
             ],
             "verified": true,
-            "priceNote": "Paseo de acceso p�blico",
+            "priceNote": "Paseo de acceso público",
             "sources": [
               "https://www.webtenerife.com/que-visitar/playas/san-telmo/"
             ],
@@ -822,13 +822,13 @@
         {
           "id": "i7-playajardin",
           "time": "18:00",
-          "name": "Playa Jard�n",
+          "name": "Playa Jardín",
           "type": "playa",
           "status": "sugerencia",
           "lat": 28.42,
           "lng": -16.558,
           "details": {
-            "summary": "A 2 km de Zicatela. Ba�o solo si el estado del agua y mar es favorable.",
+            "summary": "A 2 km de Zicatela. Baño solo si el estado del agua y mar es favorable.",
             "todo": [],
             "traits": [],
             "verified": false,
@@ -859,18 +859,18 @@
           "lng": -16.449,
           "web": "https://www.airbnb.es/rooms/49422869",
           "details": {
-            "summary": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "summary": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+            "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
             "checkIn": "2026-12-06 desde las 15:00",
             "checkOut": "2026-12-08 antes de las 11:00",
             "contact": "+34 671 37 04 43",
             "bookingRef": "HMWXAAX8NQ",
-            "source": "Confirmaci�n Airbnb reenviada por Dani",
-            "coordinateStatus": "Ubicaci�n aproximada del alojamiento; confirmar el acceso con el anfitri�n.",
+            "source": "Confirmación Airbnb reenviada por Dani",
+            "coordinateStatus": "Ubicación aproximada del alojamiento; confirmar el acceso con el anfitrión.",
             "todo": [
               "2026-12-06 desde las 15:00",
               "2026-12-08 antes de las 11:00",
@@ -895,13 +895,13 @@
           "lng": -16.6511,
           "web": "https://www.webtenerife.com/que-visitar/piscinas-naturales/charco-de-la-laja/",
           "details": {
-            "summary": "Piscina natural volc�nica en San Juan de la Rambla. El acceso baja por el litoral.",
+            "summary": "Piscina natural volcánica en San Juan de la Rambla. El acceso baja por el litoral.",
             "traits": [
               "Piscina natural",
               "Escaleras"
             ],
             "todo": [
-              "Opcional: decidir seg�n el estado del mar",
+              "Opcional: decidir según el estado del mar",
               "Sin socorrista en diciembre; con oleaje puede estar cerrada",
               "Escaleras desde el paseo de San Juan de la Rambla"
             ],
@@ -911,7 +911,7 @@
             ],
             "photos": [],
             "tips": [
-              "Con oleaje, respeta las se�ales y observa desde el paseo."
+              "Con oleaje, respeta las señales y observa desde el paseo."
             ],
             "location": "San Juan de la Rambla",
             "photoLabels": [
@@ -934,15 +934,15 @@
           "lng": -16.764,
           "web": "https://www.webtenerife.com/tenerife/la-isla/zonas-turisticas/isla-baja/",
           "details": {
-            "summary": "Casco de Garachico y paseo junto al mar. El Calet�n tiene su propia parada para decidir el ba�o all�.",
+            "summary": "Casco de Garachico y paseo junto al mar. El Caletón tiene su propia parada para decidir el baño allí.",
             "traits": [
-              "Piscinas El Calet�n",
-              "Casco hist�rico"
+              "Piscinas El Caletón",
+              "Casco histórico"
             ],
             "todo": [
               "Pasear por la plaza de la Libertad",
               "Ver el castillo de San Miguel desde el paseo",
-              "Asomarse a El Calet�n desde zona segura"
+              "Asomarse a El Caletón desde zona segura"
             ],
             "verified": true,
             "sources": [
@@ -950,12 +950,12 @@
             ],
             "photos": [],
             "tips": [
-              "Con oleaje, respeta las se�ales y observa desde el paseo.",
-              "El bel�n de CajaCanarias, en Esteban de Ponte 31, est� cerrado el martes 8 de diciembre (festivo)."
+              "Con oleaje, respeta las señales y observa desde el paseo.",
+              "El belén de CajaCanarias, en Esteban de Ponte 31, está cerrado el martes 8 de diciembre (festivo)."
             ],
-            "location": "Piscinas El Calet�n",
+            "location": "Piscinas El Caletón",
             "photoLabels": [
-              "El Calet�n",
+              "El Caletón",
               "Casco",
               "Costa"
             ]
@@ -968,16 +968,16 @@
         {
           "id": "caleton",
           "time": "11:30",
-          "name": "Piscinas de El Calet�n",
+          "name": "Piscinas de El Caletón",
           "type": "piscina",
           "status": "plan",
           "lat": 28.3734,
           "lng": -16.7645,
           "details": {
-            "summary": "Piscinas naturales volc�nicas en Garachico, acceso libre. Ba�o si el mar y la bandera lo permiten.",
+            "summary": "Piscinas naturales volcánicas en Garachico, acceso libre. Baño si el mar y la bandera lo permiten.",
             "todo": [
               "Elegida como piscina principal del viaje",
-              "Agua apta; socorristas hasta el 24 de diciembre seg�n la informaci�n consultada",
+              "Agua apta; socorristas hasta el 24 de diciembre según la información consultada",
               "Con bandera roja, no entrar. Aparcamiento de pago cerca"
             ],
             "traits": [],
@@ -985,8 +985,8 @@
             "photos": [
               {
                 "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garachico%20-%20Calet%C3%B3n.jpg?width=800",
-                "alt": "Piscinas de El Calet�n",
-                "credit": "Xavigivax � Wikimedia Commons",
+                "alt": "Piscinas de El Caletón",
+                "credit": "Xavigivax · Wikimedia Commons",
                 "source": "https://commons.wikimedia.org/wiki/File:Garachico%20-%20Calet%C3%B3n.jpg"
               }
             ]
@@ -1007,7 +1007,7 @@
           "details": {
             "summary": "Comida sin reserva en el casco. Festivo: apertura del restaurante por confirmar.",
             "todo": [
-              "Silog�a cierra el martes; elegir otro local del casco",
+              "Silogía cierra el martes; elegir otro local del casco",
               "Salir hacia Masca hacia las 14:00 para llegar al alojamiento a tiempo"
             ],
             "traits": [],
@@ -1028,13 +1028,13 @@
           "lng": -16.84,
           "web": "https://www.buenavistadelnorte.es/regulacion-acceso-barranco-y-embarcadero-de-masca/",
           "details": {
-            "summary": "Visita breve si la TF-436 est� abierta a coches de alquiler. Carretera estrecha, parking escaso y salida antes de las 15:30 para llegar al check-in de 16:00-17:00.",
+            "summary": "Visita breve si la TF-436 está abierta a coches de alquiler. Carretera estrecha, parking escaso y salida antes de las 15:30 para llegar al check-in de 16:00–17:00.",
             "traits": [
-              "Caser�o",
+              "Caserío",
               "Miradores"
             ],
             "todo": [
-              "Comprobar controles de acceso a Masca la misma ma�ana: con alerta de incendio pueden impedir el paso de coches tur�sticos (09:00-16:00)",
+              "Comprobar controles de acceso a Masca la misma mañana: con alerta de incendio pueden impedir el paso de coches turísticos (09:00–16:00)",
               "Plan B: Mirador de Cherfe desde Santiago del Teide o Archipenque; guaguas 355/365",
               "Aparcamiento muy limitado. No conducir la TF-436 de noche; puesta de sol aprox. 18:10"
             ],
@@ -1046,11 +1046,11 @@
               {
                 "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Masca%20Tenerife.jpg?width=800",
                 "alt": "Masca (pueblo y miradores)",
-                "credit": "Zitumassin � Wikimedia Commons",
+                "credit": "Zitumassin · Wikimedia Commons",
                 "source": "https://commons.wikimedia.org/wiki/File:Masca%20Tenerife.jpg"
               }
             ],
-            "location": "Caser�o � miradores",
+            "location": "Caserío · miradores",
             "tips": [
               "Estado de carreteras: https://cic.tenerife.es/",
               "Acceso oficial: https://www.buenavistadelnorte.es/regulacion-acceso-barranco-y-embarcadero-de-masca/"
@@ -1072,18 +1072,18 @@
           "web": "https://www.booking.com/myreservations.es.html",
           "phone": "+34 634 309 730",
           "details": {
-            "summary": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "summary": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "address": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "checkIn": "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
             "checkOut": "2026-12-10 de 07:00 a 11:00",
             "contact": "+34 634 309 730",
             "bookingRef": "5249633639",
-            "source": "Confirmaci�n Booking.com",
-            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la direcci�n de la reserva en Maps para llegar.",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la dirección de la reserva en Maps para llegar.",
             "todo": [
               "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
               "2026-12-10 de 07:00 a 11:00",
@@ -1108,18 +1108,18 @@
           "web": "https://www.booking.com/myreservations.es.html",
           "phone": "+34 634 309 730",
           "details": {
-            "summary": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "summary": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "address": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "checkIn": "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
             "checkOut": "2026-12-10 de 07:00 a 11:00",
             "contact": "+34 634 309 730",
             "bookingRef": "5249633639",
-            "source": "Confirmaci�n Booking.com",
-            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la direcci�n de la reserva en Maps para llegar.",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la dirección de la reserva en Maps para llegar.",
             "todo": [
               "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
               "2026-12-10 de 07:00 a 11:00",
@@ -1145,7 +1145,7 @@
           "lat": 28.394,
           "lng": -16.673,
           "details": {
-            "summary": "Alternativa a La Laja o extra de la ruta norte  oeste. Gratis, sin socorrista. Con marejada, mirar desde arriba.",
+            "summary": "Alternativa a La Laja o extra de la ruta norte → oeste. Gratis, sin socorrista. Con marejada, mirar desde arriba.",
             "todo": [],
             "traits": [],
             "verified": true,
@@ -1167,7 +1167,7 @@
           "lat": 28.38,
           "lng": -16.803,
           "details": {
-            "summary": "Charco en Los Silos. Acceso y estado por confirmar; a�ade un desv�o de 8 km desde El Calet�n.",
+            "summary": "Charco en Los Silos. Acceso y estado por confirmar; añade un desvío de 8 km desde El Caletón.",
             "todo": [],
             "traits": [],
             "verified": false,
@@ -1257,7 +1257,7 @@
           "lat": 28.18,
           "lng": -16.803,
           "details": {
-            "summary": "Cena en el apartamento o Tas-K, El Mes�n, Muelle Viejo. Apertura en festivo por confirmar.",
+            "summary": "Cena en el apartamento o Tas-K, El Mesón, Muelle Viejo. Apertura en festivo por confirmar.",
             "todo": [],
             "traits": [],
             "verified": false,
@@ -1281,7 +1281,7 @@
         {
           "id": "teide",
           "time": "10:00",
-          "name": "Roques de Garc�a � ruta circular",
+          "name": "Roques de García · ruta circular",
           "type": "ruta",
           "status": "plan",
           "lat": 28.225,
@@ -1296,10 +1296,10 @@
               "Dificultad media"
             ],
             "todo": [
-              "Opci�n A: circuito completo de 3,6 km en unas 2 h; rodear los roques dej�ndolos a la izquierda",
-              "Opci�n B con viento o cansancio: tramo inicial llano de ida y vuelta, 45-75 min",
+              "Opción A: circuito completo de 3,6 km en unas 2 h; rodear los roques dejándolos a la izquierda",
+              "Opción B con viento o cansancio: tramo inicial llano de ida y vuelta, 45–75 min",
               "Vistas del Roque Cinchado, Roques Blancos, Llano de Ucanca y Teide",
-              "Abrigo, cortavientos, agua y calzado con agarre. Comprobar carretera y sendero esa ma�ana"
+              "Abrigo, cortavientos, agua y calzado con agarre. Comprobar carretera y sendero esa mañana"
             ],
             "verified": true,
             "sources": [
@@ -1308,13 +1308,13 @@
             "photos": [
               {
                 "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roques%20de%20Garc%C3%ADa.jpg?width=800",
-                "alt": "Roques de Garc�a � ruta circular",
-                "credit": "Yerie2017 � Wikimedia Commons",
+                "alt": "Roques de García · ruta circular",
+                "credit": "Yerie2017 · Wikimedia Commons",
                 "source": "https://commons.wikimedia.org/wiki/File:Roques%20de%20Garc%C3%ADa.jpg"
               }
             ],
             "tips": [
-              "A unos 2.000 m puede hacer 4-11 �C y haber rachas fuertes. Previsi�n por confirmar el d�a anterior.",
+              "A unos 2.000 m puede hacer 4–11 °C y haber rachas fuertes. Previsión por confirmar el día anterior.",
               "En sentido inverso la subida final es pronunciada."
             ],
             "recommendedDuration": "2 h",
@@ -1338,7 +1338,7 @@
           "details": {
             "summary": "Mirador y pausa al acabar la ruta circular.",
             "todo": [
-              "Disfrutar las vistas sin m�s caminata"
+              "Disfrutar las vistas sin más caminata"
             ],
             "traits": [],
             "verified": true,
@@ -1351,7 +1351,7 @@
         {
           "id": "picnic",
           "time": "13:00",
-          "name": "Picnic en Las Ca�adas",
+          "name": "Picnic en Las Cañadas",
           "type": "restaurante",
           "status": "plan",
           "lat": 28.225,
@@ -1359,7 +1359,7 @@
           "details": {
             "summary": "Comida sencilla antes de regresar. Llevar algo de comer desde casa.",
             "todo": [
-              "Centro de Visitantes Ca�ada Blanca como alternativa, horario por confirmar"
+              "Centro de Visitantes Cañada Blanca como alternativa, horario por confirmar"
             ],
             "traits": [],
             "verified": true,
@@ -1407,7 +1407,7 @@
             ],
             "todo": [
               "Mesa reservada para las 20:00 (comprobar mensaje de la reserva)",
-              "Tel�fono fijo: +34 922 73 41 71 � WhatsApp: +34 610 186 000",
+              "Teléfono fijo: +34 922 73 41 71 · WhatsApp: +34 610 186 000",
               "Papas arrugadas, queso asado o carne fiesta; llevar efectivo por si acaso"
             ],
             "verified": false,
@@ -1433,18 +1433,18 @@
           "web": "https://www.booking.com/myreservations.es.html",
           "phone": "+34 634 309 730",
           "details": {
-            "summary": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "summary": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "address": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "checkIn": "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
             "checkOut": "2026-12-10 de 07:00 a 11:00",
             "contact": "+34 634 309 730",
             "bookingRef": "5249633639",
-            "source": "Confirmaci�n Booking.com",
-            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la direcci�n de la reserva en Maps para llegar.",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la dirección de la reserva en Maps para llegar.",
             "todo": [
               "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
               "2026-12-10 de 07:00 a 11:00",
@@ -1470,7 +1470,7 @@
           "lat": 28.224,
           "lng": -16.63,
           "details": {
-            "summary": "Alternativa con fr�o o viento: tramo llano de ida y vuelta, 45-75 min.",
+            "summary": "Alternativa con frío o viento: tramo llano de ida y vuelta, 45–75 min.",
             "todo": [],
             "traits": [],
             "verified": true,
@@ -1514,7 +1514,7 @@
           "lat": 28.233,
           "lng": -16.84,
           "details": {
-            "summary": "Tarde libre junto al mar, si hay energ�a tras el Teide.",
+            "summary": "Tarde libre junto al mar, si hay energía tras el Teide.",
             "todo": [],
             "traits": [],
             "verified": false,
@@ -1541,14 +1541,14 @@
             "summary": "Paseo junto al puerto de pescadores y la playa, cerca de la zona de alojamiento.",
             "todo": [
               "Pasear junto a la escollera",
-              "Acercarse al paseo mar�timo",
+              "Acercarse al paseo marítimo",
               "Regresar por el mismo camino"
             ],
             "traits": [
               "Paseo al aire libre"
             ],
             "verified": true,
-            "priceNote": "Paseo de acceso p�blico",
+            "priceNote": "Paseo de acceso público",
             "sources": [
               "https://www.webtenerife.com/que-visitar/playas/playa-san-juan/"
             ],
@@ -1590,7 +1590,7 @@
           "lat": 28.1231,
           "lng": -16.724,
           "details": {
-            "summary": "Ecoespacio navide�o de Adeje. Unos 16 min de Agua Dulce; prescindir si prefer�s descansar.",
+            "summary": "Ecoespacio navideño de Adeje. Unos 16 min de Agua Dulce; prescindir si preferís descansar.",
             "todo": [],
             "traits": [],
             "verified": true,
@@ -1621,18 +1621,18 @@
           "web": "https://www.booking.com/myreservations.es.html",
           "phone": "+34 634 309 730",
           "details": {
-            "summary": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "summary": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "traits": [
               "2 noches",
               "2 adultos"
             ],
-            "address": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+            "address": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
             "checkIn": "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
             "checkOut": "2026-12-10 de 07:00 a 11:00",
             "contact": "+34 634 309 730",
             "bookingRef": "5249633639",
-            "source": "Confirmaci�n Booking.com",
-            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la direcci�n de la reserva en Maps para llegar.",
+            "source": "Confirmación Booking.com",
+            "coordinateStatus": "Pin aproximado de Agua Dulce; abrir la dirección de la reserva en Maps para llegar.",
             "todo": [
               "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
               "2026-12-10 de 07:00 a 11:00",
@@ -1649,21 +1649,21 @@
         {
           "id": "alcala",
           "time": "10:00",
-          "name": "Alcal� - La Jaquita",
+          "name": "Alcalá - La Jaquita",
           "type": "playa",
           "status": "plan",
           "lat": 28.203,
           "lng": -16.829,
           "web": "https://visitguiadeisora.es/que-hacer/costas-playas/la-jaquita/",
           "details": {
-            "summary": "Paseo litoral llano entre Alcal� y La Jaquita, con vistas al mar y a La Gomera cuando hay visibilidad.",
+            "summary": "Paseo litoral llano entre Alcalá y La Jaquita, con vistas al mar y a La Gomera cuando hay visibilidad.",
             "traits": [
               "Paseo llano",
               "Costa"
             ],
             "todo": [
-              "Paseo Alcal�-La Jaquita y tres piscinas naturales de roca volc�nica",
-              "Ba�o solo si el mar y la se�alizaci�n lo permiten",
+              "Paseo Alcalá–La Jaquita y tres piscinas naturales de roca volcánica",
+              "Baño solo si el mar y la señalización lo permiten",
               "Desayuno largo y salir a TFN antes de las 12:00"
             ],
             "verified": true,
@@ -1672,7 +1672,7 @@
             ],
             "photos": [],
             "tips": [
-              "Con oleaje, respeta las se�ales y observa desde el paseo."
+              "Con oleaje, respeta las señales y observa desde el paseo."
             ]
           },
           "links": {
@@ -1691,8 +1691,8 @@
           "details": {
             "summary": "Unos 72 min de carretera desde Agua Dulce. Repostar antes de devolver el coche hacia las 13:30.",
             "todo": [
-              "Acordar la devoluci�n anticipada con Turisprime al recoger el coche",
-              "Llevar maletas y documentaci�n a mano"
+              "Acordar la devolución anticipada con Turisprime al recoger el coche",
+              "Llevar maletas y documentación a mano"
             ],
             "traits": [],
             "verified": true,
@@ -1705,21 +1705,21 @@
         {
           "id": "devolucion",
           "time": "13:30",
-          "name": "Devoluci�n del coche � prevista 13:30",
+          "name": "Devolución del coche · prevista 13:30",
           "type": "gestion",
           "status": "plan",
           "lat": 28.4827,
           "lng": -16.3415,
           "web": "https://www.aena.es/es/tenerife-norte-ciudad-de-la-laguna.html",
           "details": {
-            "summary": "Contrato: devoluci�n el jueves 10 a las 15:00. Plan recomendado: 13:30, pendiente de acordar con Turisprime al recogerlo. Shuttle hasta la terminal para el vuelo de las 16:20.",
+            "summary": "Contrato: devolución el jueves 10 a las 15:00. Plan recomendado: 13:30, pendiente de acordar con Turisprime al recogerlo. Shuttle hasta la terminal para el vuelo de las 16:20.",
             "traits": [
               "Contrato 15:00",
               "13:30 por confirmar"
             ],
             "todo": [
               "Confirmar la entrega adelantada al recogerlo",
-              "Devolver el dep�sito lleno",
+              "Devolver el depósito lleno",
               "Guardar el justificante de entrega"
             ],
             "verified": true,
@@ -1750,7 +1750,7 @@
             ],
             "todo": [
               "Comprobar la puerta de embarque",
-              "Tener a mano la documentaci�n",
+              "Tener a mano la documentación",
               "Confirmar el equipaje permitido"
             ],
             "verified": true,
@@ -1773,7 +1773,7 @@
           "lat": 28.4827,
           "lng": -16.3415,
           "details": {
-            "summary": "TFN 16:40  BCN 21:00 seg�n el planning. Horarios por confirmar con la tarjeta de embarque.",
+            "summary": "TFN 16:40 → BCN 21:00 según el planning. Horarios por confirmar con la tarjeta de embarque.",
             "todo": [
               "Llegar juntos al aeropuerto tras devolver el coche"
             ],
@@ -1813,24 +1813,24 @@
         {
           "id": "s-10-alcala",
           "time": "09:15",
-          "name": "Paseo por el muelle de Alcal�",
+          "name": "Paseo por el muelle de Alcalá",
           "type": "pueblo",
           "status": "sugerencia",
           "lat": 28.2015,
           "lng": -16.8301,
           "web": "https://visitguiadeisora.es/que-hacer/cultura-patrimonio/alcala/",
           "details": {
-            "summary": "Vuelta corta por el n�cleo marinero antes del paseo de La Jaquita.",
+            "summary": "Vuelta corta por el núcleo marinero antes del paseo de La Jaquita.",
             "todo": [
               "Ver el antiguo entorno pesquero",
-              "Recorrer el frente mar�timo",
+              "Recorrer el frente marítimo",
               "Dejar margen para el aeropuerto"
             ],
             "traits": [
               "Paseo al aire libre"
             ],
             "verified": true,
-            "priceNote": "Paseo de acceso p�blico",
+            "priceNote": "Paseo de acceso público",
             "sources": [
               "https://visitguiadeisora.es/que-hacer/cultura-patrimonio/alcala/"
             ],
@@ -1844,13 +1844,13 @@
         {
           "id": "i10-desayuno",
           "time": "09:30",
-          "name": "Desayuno largo en Alcal�",
+          "name": "Desayuno largo en Alcalá",
           "type": "restaurante",
           "status": "sugerencia",
           "lat": 28.2084,
           "lng": -16.8302,
           "details": {
-            "summary": "Opci�n tranquila antes de regresar. No retrasa la salida de las 12:00.",
+            "summary": "Opción tranquila antes de regresar. No retrasa la salida de las 12:00.",
             "todo": [],
             "traits": [],
             "verified": true,
@@ -1872,7 +1872,7 @@
           "lat": 28.356,
           "lng": -16.37,
           "details": {
-            "summary": "Opci�n de poco desv�o: 100 km hasta TFN v�a Candelaria, frente a 96 km directo. Salir antes, a las 11:00. Aperturas por confirmar.",
+            "summary": "Opción de poco desvío: 100 km hasta TFN vía Candelaria, frente a 96 km directo. Salir antes, a las 11:00. Aperturas por confirmar.",
             "todo": [],
             "traits": [],
             "verified": false,
@@ -1888,7 +1888,7 @@
         }
       ],
       "warnings": [
-        "Devoluci�n contratada a las 15:00; entrega a las 13:30 pendiente de confirmar. Consulta la ruta real antes de salir hacia TFN."
+        "Devolución contratada a las 15:00; entrega a las 13:30 pendiente de confirmar. Consulta la ruta real antes de salir hacia TFN."
       ],
       "night": null
     }
@@ -1902,13 +1902,13 @@
       "depart": "11:30",
       "arrive": "13:25",
       "airline": "Iberia Express",
-      "passenger": "V�ctor Saiz Alfageme",
-      "bags": "Maleta de cabina + maleta peque�a",
+      "passenger": "Víctor Saiz Alfageme",
+      "bags": "Maleta de cabina + maleta pequeña",
       "beAt": "09:30",
       "airlineRef": "J5NVT",
       "bookingRef": "26188545928",
       "amount": 108.42,
-      "note": "Importe conjunto de ida y vuelta seg�n eDreams: 108,42 ?. Gastos mantiene los 108 ? del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
+      "note": "Importe conjunto de ida y vuelta según eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
     },
     {
       "id": "vuelo-vuelta",
@@ -1918,13 +1918,13 @@
       "depart": "16:20",
       "arrive": "20:05",
       "airline": "Iberia Express",
-      "passenger": "V�ctor Saiz Alfageme",
-      "bags": "Maleta de cabina + maleta peque�a",
+      "passenger": "Víctor Saiz Alfageme",
+      "bags": "Maleta de cabina + maleta pequeña",
       "beAt": "14:20",
       "airlineRef": "J5NVT",
       "bookingRef": "26188545928",
       "amount": 108.42,
-      "note": "Importe conjunto de ida y vuelta seg�n eDreams: 108,42 ?. Gastos mantiene los 108 ? del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
+      "note": "Importe conjunto de ida y vuelta según eDreams: 108,42 €. Gastos mantiene los 108 € del reparto inicial. No hay tarjeta de embarque adjunta; descargarla en el check-in de Iberia."
     },
     {
       "id": "coche",
@@ -1932,8 +1932,8 @@
       "title": "Turisprime",
       "pickup": "2026-12-06 14:00",
       "dropoff": "2026-12-10 15:00 (contrato)",
-      "deposit": "350 EUR con tarjeta f�sica a nombre de Vic",
-      "note": "Entrega prevista 13:30, pendiente de confirmar. Shuttle gratis parada 15, planta baja. Polo manual o similar, lleno-lleno, km ilimitado. Carn� y DNI f�sicos. Vale admite d�bito Visa/Mastercard, recordatorio 4 dic rechaza d�bito: confirmar o llevar cr�dito f�sico.",
+      "deposit": "350 EUR con tarjeta física a nombre de Vic",
+      "note": "Entrega prevista 13:30, pendiente de confirmar. Shuttle gratis parada 15, planta baja. Polo manual o similar, lleno-lleno, km ilimitado. Carné y DNI físicos. Vale admite débito Visa/Mastercard, recordatorio 4 dic rechaza débito: confirmar o llevar crédito físico.",
       "amount": 90.71,
       "bookingRef": "D015660612",
       "confirmation": "66058",
@@ -1944,25 +1944,25 @@
       "id": "nicecozy",
       "type": "alojamiento",
       "title": "Nice&Cozy (Airbnb)",
-      "address": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+      "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
       "checkin": "2026-12-06 desde las 15:00",
       "checkout": "2026-12-08 antes de las 11:00",
       "amount": 161,
       "bookingRef": "HMWXAAX8NQ",
       "phone": "+34 671 37 04 43",
-      "note": "Nataliya � 2 adultos � 2 noches � Reserva en la cuenta Airbnb de Dani"
+      "note": "Nataliya · 2 adultos · 2 noches · Reserva en la cuenta Airbnb de Dani"
     },
     {
       "id": "localdiamond",
       "type": "alojamiento",
       "title": "Local Diamond (Booking)",
-      "address": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+      "address": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
       "checkin": "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
       "checkout": "2026-12-10 de 07:00 a 11:00",
       "amount": 191.54,
       "bookingRef": "5249633639",
       "phone": "+34 634 309 730",
-      "note": "2 adultos � 2 noches � Pagado, no reembolsable � Licencia VV-38-4-0114865"
+      "note": "2 adultos · 2 noches · Pagado, no reembolsable · Licencia VV-38-4-0114865"
     },
     {
       "id": "zicatela",
@@ -1978,30 +1978,30 @@
       "title": "Guachinche El Cordero",
       "date": "2026-12-09 20:00",
       "address": "El Monte, Guargacho",
-      "note": "Reservado para el mi�rcoles 9 a las 20:00; confirmar los detalles en el mensaje de reserva."
+      "note": "Reservado para el miércoles 9 a las 20:00; confirmar los detalles en el mensaje de reserva."
     },
     {
       "id": "vuelo-dani-ida",
       "type": "vuelo",
-      "title": "Vuelo Dani BCN - TFN � por confirmar",
+      "title": "Vuelo Dani BCN - TFN · por confirmar",
       "date": "2026-12-06",
       "depart": "08:40",
       "arrive": "11:15",
-      "airline": "Vueling � por confirmar",
-      "passenger": "Daniela G�mez",
-      "note": "Horarios de referencia del planning; no consta correo ni tarjeta de embarque. N�mero de vuelo y localizador por confirmar.",
+      "airline": "Vueling · por confirmar",
+      "passenger": "Daniela Gómez",
+      "note": "Horarios de referencia del planning; no consta correo ni tarjeta de embarque. Número de vuelo y localizador por confirmar.",
       "status": "por confirmar"
     },
     {
       "id": "vuelo-dani-vuelta",
       "type": "vuelo",
-      "title": "Vuelo Dani TFN - BCN � por confirmar",
+      "title": "Vuelo Dani TFN - BCN · por confirmar",
       "date": "2026-12-10",
       "depart": "16:40",
       "arrive": "21:00",
-      "airline": "Vueling � por confirmar",
-      "passenger": "Daniela G�mez",
-      "note": "Horarios de referencia del planning; no consta correo ni tarjeta de embarque. N�mero de vuelo y localizador por confirmar.",
+      "airline": "Vueling · por confirmar",
+      "passenger": "Daniela Gómez",
+      "note": "Horarios de referencia del planning; no consta correo ni tarjeta de embarque. Número de vuelo y localizador por confirmar.",
       "status": "por confirmar"
     }
   ],
@@ -2046,7 +2046,7 @@
   "lodgings": {
     "nice-cozy": {
       "name": "Nice&Cozy",
-      "address": "Av. Berl�n 9, 38379 La Matanza de Acentejo",
+      "address": "Av. Berlín 9, 38379 La Matanza de Acentejo",
       "checkIn": "2026-12-06 desde las 15:00",
       "checkOut": "2026-12-08 antes de las 11:00",
       "nights": 2,
@@ -2054,21 +2054,21 @@
       "phone": "+34 671 37 04 43",
       "bookingRef": "HMWXAAX8NQ",
       "host": "Nataliya",
-      "source": "Confirmaci�n Airbnb reenviada por Dani",
+      "source": "Confirmación Airbnb reenviada por Dani",
       "web": "https://www.airbnb.es/rooms/49422869",
       "lat": 28.443,
       "lng": -16.449
     },
     "local-diamond": {
       "name": "Local Diamond",
-      "address": "Calle El Brezo, Agua Dulce, 38687 Gu�a de Isora",
+      "address": "Calle El Brezo, Agua Dulce, 38687 Guía de Isora",
       "checkIn": "2026-12-08 de 16:00 a 17:00 (aprobado por el alojamiento)",
       "checkOut": "2026-12-10 de 07:00 a 11:00",
       "nights": 2,
       "total": 191.54,
       "phone": "+34 634 309 730",
       "bookingRef": "5249633639",
-      "source": "Confirmaci�n Booking.com",
+      "source": "Confirmación Booking.com",
       "web": "https://www.booking.com/myreservations.es.html",
       "lat": 28.1799,
       "lng": -16.803
@@ -2077,7 +2077,7 @@
   "lightPoints": [
     {
       "id": "a-concepcion",
-      "q": "Plaza de la Concepci�n, San Crist�bal de La Laguna",
+      "q": "Plaza de la Concepción, San Cristóbal de La Laguna",
       "lat": 28.4899889,
       "lng": -16.3188181,
       "type": "luces",
@@ -2087,13 +2087,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Inicio del paseo de luces de La Laguna, en la plaza de La Concepci�n. Encendido principal celebrado el 20 de noviembre.",
+        "summary": "Inicio del paseo de luces de La Laguna, en la plaza de La Concepción. Encendido principal celebrado el 20 de noviembre.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Inicio del paseo de luces de La Laguna, en la plaza de La Concepci�n. Encendido principal celebrado el 20 de noviembre."
+          "Inicio del paseo de luces de La Laguna, en la plaza de La Concepción. Encendido principal celebrado el 20 de noviembre."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -2102,7 +2102,7 @@
         "photos": [],
         "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
       },
-      "name": "Plaza de la Concepci�n",
+      "name": "Plaza de la Concepción",
       "time": "18:00",
       "status": "sugerencia",
       "links": {
@@ -2112,10 +2112,10 @@
     },
     {
       "id": "a-obispo",
-      "q": "Calle Obispo Rey Redondo, San Crist�bal de La Laguna",
+      "q": "Calle Obispo Rey Redondo, San Cristóbal de La Laguna",
       "lat": 28.4882135,
       "lng": -16.3158945,
-      "label": "Calle Obispo Rey Redondo, San Roque, La Cuesta, San Crist�bal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, Espa�a",
+      "label": "Calle Obispo Rey Redondo, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
       "type": "luces",
       "lightsRoute": "A",
       "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
@@ -2123,13 +2123,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Calle Obispo Rey Redondo: doce grandes �ngeles luminosos en el recorrido navide�o del casco.",
+        "summary": "Calle Obispo Rey Redondo: doce grandes ángeles luminosos en el recorrido navideño del casco.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Calle Obispo Rey Redondo: doce grandes �ngeles luminosos en el recorrido navide�o del casco."
+          "Calle Obispo Rey Redondo: doce grandes ángeles luminosos en el recorrido navideño del casco."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -2148,10 +2148,10 @@
     },
     {
       "id": "a-adelantado",
-      "q": "Plaza del Adelantado, San Crist�bal de La Laguna",
+      "q": "Plaza del Adelantado, San Cristóbal de La Laguna",
       "lat": 28.4875079,
       "lng": -16.3136143,
-      "label": "Plaza del Adelantado, San Roque, La Cuesta, San Crist�bal de La Laguna, Santa Cruz de Tenerife, Canarias, Espa�a",
+      "label": "Plaza del Adelantado, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, España",
       "type": "luces",
       "lightsRoute": "A",
       "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
@@ -2159,13 +2159,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Plaza del Adelantado, junto a la ermita de San Miguel y su bel�n de m�s de 300 figuras.",
+        "summary": "Plaza del Adelantado, junto a la ermita de San Miguel y su belén de más de 300 figuras.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Plaza del Adelantado, junto a la ermita de San Miguel y su bel�n de m�s de 300 figuras."
+          "Plaza del Adelantado, junto a la ermita de San Miguel y su belén de más de 300 figuras."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -2184,10 +2184,10 @@
     },
     {
       "id": "a-herradores",
-      "q": "Calle Herradores, San Crist�bal de La Laguna",
+      "q": "Calle Herradores, San Cristóbal de La Laguna",
       "lat": 28.4894247,
       "lng": -16.3190418,
-      "label": "Calle Herradores, San Honorato, La Cuesta, San Crist�bal de La Laguna, Santa Cruz de Tenerife, Canarias, 38202, Espa�a",
+      "label": "Calle Herradores, San Honorato, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38202, España",
       "type": "luces",
       "lightsRoute": "A",
       "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
@@ -2195,13 +2195,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Paseo por la calle Herradores y sus decoraciones navide�as.",
+        "summary": "Paseo por la calle Herradores y sus decoraciones navideñas.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Paseo por la calle Herradores y sus decoraciones navide�as."
+          "Paseo por la calle Herradores y sus decoraciones navideñas."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -2220,10 +2220,10 @@
     },
     {
       "id": "a-agustin",
-      "q": "Calle San Agust�n, San Crist�bal de La Laguna",
+      "q": "Calle San Agustín, San Cristóbal de La Laguna",
       "lat": 28.4894571,
       "lng": -16.3149147,
-      "label": "Calle San Agust�n, San Roque, La Cuesta, San Crist�bal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, Espa�a",
+      "label": "Calle San Agustín, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
       "type": "luces",
       "lightsRoute": "A",
       "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
@@ -2231,13 +2231,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Calle San Agust�n, tramo final del paseo por las calles iluminadas del casco.",
+        "summary": "Calle San Agustín, tramo final del paseo por las calles iluminadas del casco.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Calle San Agust�n, tramo final del paseo por las calles iluminadas del casco."
+          "Calle San Agustín, tramo final del paseo por las calles iluminadas del casco."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -2246,7 +2246,7 @@
         "photos": [],
         "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
       },
-      "name": "Calle San Agust�n",
+      "name": "Calle San Agustín",
       "time": "18:00",
       "status": "sugerencia",
       "links": {
@@ -2256,10 +2256,10 @@
     },
     {
       "id": "a-san-miguel",
-      "q": "Ermita de San Miguel, San Crist�bal de La Laguna",
+      "q": "Ermita de San Miguel, San Cristóbal de La Laguna",
       "lat": 28.4875083,
       "lng": -16.3129312,
-      "label": "Ermita de San Miguel, Plaza del Adelantado, San Roque, La Cuesta, San Crist�bal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, Espa�a",
+      "label": "Ermita de San Miguel, Plaza del Adelantado, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
       "type": "luces",
       "lightsRoute": "A",
       "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
@@ -2267,13 +2267,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Bel�n de la Junta de Hermandades y Cofrad�as, en la ermita de San Miguel. Abierto hasta el 5 de enero.",
+        "summary": "Belén de la Junta de Hermandades y Cofradías, en la ermita de San Miguel. Abierto hasta el 5 de enero.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Bel�n de la Junta de Hermandades y Cofrad�as, en la ermita de San Miguel. Abierto hasta el 5 de enero."
+          "Belén de la Junta de Hermandades y Cofradías, en la ermita de San Miguel. Abierto hasta el 5 de enero."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -2281,7 +2281,7 @@
         "verified": false,
         "photos": [],
         "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim.",
-        "hours": "10:00-13:00 y 17:00-20:00, hasta el 5 de enero"
+        "hours": "10:00–13:00 y 17:00–20:00, hasta el 5 de enero"
       },
       "name": "Ermita de San Miguel",
       "time": "18:00",
@@ -2293,10 +2293,10 @@
     },
     {
       "id": "a-capitanes",
-      "q": "Casa de los Capitanes, San Crist�bal de La Laguna",
+      "q": "Casa de los Capitanes, San Cristóbal de La Laguna",
       "lat": 28.4874007,
       "lng": -16.3147345,
-      "label": "Casa de Alvarado-Bracamonte, 7, Calle Obispo Rey Redondo, San Roque, La Cuesta, San Crist�bal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, Espa�a",
+      "label": "Casa de Alvarado-Bracamonte, 7, Calle Obispo Rey Redondo, San Roque, La Cuesta, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38201, España",
       "type": "luces",
       "lightsRoute": "A",
       "web": "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/",
@@ -2304,13 +2304,13 @@
         "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
       ],
       "details": {
-        "summary": "Bel�n de la Casa de los Capitanes. No hay horario publicado para el domingo 6: no contar con visitarlo ese d�a.",
+        "summary": "Belén de la Casa de los Capitanes. No hay horario publicado para el domingo 6: no contar con visitarlo ese día.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Bel�n de la Casa de los Capitanes. No hay horario publicado para el domingo 6: no contar con visitarlo ese d�a."
+          "Belén de la Casa de los Capitanes. No hay horario publicado para el domingo 6: no contar con visitarlo ese día."
         ],
         "sources": [
           "https://www.aytolalaguna.es/actualidad/noticias/La-Laguna-se-prepara-para-vivir-la-Navidad-con-mas-de-3.500-motivos-luminosos-y-una-renovada-decoracion-en-sus-calles/"
@@ -2318,7 +2318,7 @@
         "verified": false,
         "photos": [],
         "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim.",
-        "hours": "L-V 10:00-20:00; s�bado 10:00-14:00. Domingo sin horario publicado."
+        "hours": "L–V 10:00–20:00; sábado 10:00–14:00. Domingo sin horario publicado."
       },
       "name": "Casa de los Capitanes",
       "time": "18:00",
@@ -2330,10 +2330,10 @@
     },
     {
       "id": "a2-casa",
-      "q": "189 Carretera El Boquer�n, Valle de Guerra",
+      "q": "189 Carretera El Boquerón, Valle de Guerra",
       "lat": 28.5071861,
       "lng": -16.3796415,
-      "label": "Carretera de El Boquer�n, Garimba, Valle de Guerra, San Crist�bal de La Laguna, Santa Cruz de Tenerife, Canarias, 38297, Espa�a",
+      "label": "Carretera de El Boquerón, Garimba, Valle de Guerra, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Canarias, 38297, España",
       "type": "luces",
       "lightsRoute": "A2",
       "web": "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/",
@@ -2341,22 +2341,22 @@
         "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
       ],
       "details": {
-        "summary": "Casa navide�a de Valle de Guerra, Carretera de El Boquer�n 189. La coordenada identifica la carretera, no la entrada de la casa. Confirmar acceso y horario antes de ir.",
+        "summary": "Casa navideña de Valle de Guerra, Carretera de El Boquerón 189. La coordenada identifica la carretera, no la entrada de la casa. Confirmar acceso y horario antes de ir.",
         "traits": [
           "A pie",
           "Opcional"
         ],
         "todo": [
-          "Casa navide�a de Valle de Guerra, Carretera de El Boquer�n 189. La coordenada identifica la carretera, no la entrada de la casa. Confirmar acceso y horario antes de ir."
+          "Casa navideña de Valle de Guerra, Carretera de El Boquerón 189. La coordenada identifica la carretera, no la entrada de la casa. Confirmar acceso y horario antes de ir."
         ],
         "sources": [
           "https://tenerifewithlove.com/en/christmas-lights-tenerife-2026/"
         ],
         "verified": false,
         "photos": [],
-        "coordinateStatus": "Coordenada de la carretera: n�mero 189 pendiente de verificar."
+        "coordinateStatus": "Coordenada de la carretera: número 189 pendiente de verificar."
       },
-      "name": "189 Carretera El Boquer�n",
+      "name": "189 Carretera El Boquerón",
       "time": "18:45",
       "status": "sugerencia",
       "links": {
@@ -2369,7 +2369,7 @@
       "q": "Plaza del Charco, Puerto de la Cruz",
       "lat": 28.4165259,
       "lng": -16.5505548,
-      "label": "Plaza del Charco, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, Espa�a",
+      "label": "Plaza del Charco, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, España",
       "type": "luces",
       "lightsRoute": "B",
       "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
@@ -2377,13 +2377,13 @@
         "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
       ],
       "details": {
-        "summary": "Plaza del Charco, primera parada del paseo navide�o por el centro de Puerto de la Cruz.",
+        "summary": "Plaza del Charco, primera parada del paseo navideño por el centro de Puerto de la Cruz.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Plaza del Charco, primera parada del paseo navide�o por el centro de Puerto de la Cruz."
+          "Plaza del Charco, primera parada del paseo navideño por el centro de Puerto de la Cruz."
         ],
         "sources": [
           "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
@@ -2405,7 +2405,7 @@
       "q": "Plaza de la Iglesia, Puerto de la Cruz",
       "lat": 28.4168936,
       "lng": -16.5487319,
-      "label": "Plaza de la Iglesia, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, Espa�a",
+      "label": "Plaza de la Iglesia, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, España",
       "type": "luces",
       "lightsRoute": "B",
       "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
@@ -2413,13 +2413,13 @@
         "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
       ],
       "details": {
-        "summary": "Plaza de la Iglesia, punto del encendido navide�o del centro el 27 de noviembre.",
+        "summary": "Plaza de la Iglesia, punto del encendido navideño del centro el 27 de noviembre.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Plaza de la Iglesia, punto del encendido navide�o del centro el 27 de noviembre."
+          "Plaza de la Iglesia, punto del encendido navideño del centro el 27 de noviembre."
         ],
         "sources": [
           "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/"
@@ -2441,7 +2441,7 @@
       "q": "Muelle, Puerto de la Cruz",
       "lat": 28.4182119,
       "lng": -16.5539996,
-      "label": "Explanada del Muelle, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, Espa�a",
+      "label": "Explanada del Muelle, La Ranilla, San Fernando, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38400, España",
       "type": "luces",
       "lightsRoute": "B",
       "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
@@ -2477,7 +2477,7 @@
       "q": "Iglesia de Punta Brava, Puerto de la Cruz",
       "lat": 28.4099376,
       "lng": -16.565552,
-      "label": "Iglesia de Santa Rita, Calle Bencomo, Punta Brava, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38417, Espa�a",
+      "label": "Iglesia de Santa Rita, Calle Bencomo, Punta Brava, Las Dehesas, Puerto de la Cruz, Santa Cruz de Tenerife, Canarias, 38417, España",
       "type": "luces",
       "lightsRoute": "B",
       "web": "https://www.puertodelacruz.com/como-cada-ano-el-encendido-de-la-iluminacion-navidena-marca-el-comienzo-de-las-fiestas/",
@@ -2499,7 +2499,7 @@
         "verified": false,
         "photos": [],
         "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim.",
-        "hours": "Lunes 7, 18:00-20:00"
+        "hours": "Lunes 7, 18:00–20:00"
       },
       "name": "Iglesia de Punta Brava",
       "time": "19:00",
@@ -2511,10 +2511,10 @@
     },
     {
       "id": "b2-constitucion",
-      "q": "Plaza de la Constituci�n, La Orotava",
+      "q": "Plaza de la Constitución, La Orotava",
       "lat": 28.3906101,
       "lng": -16.5233784,
-      "label": "Plaza de la Constituci�n, Dehesa Alta, El Bebedero, La Orotava, Santa Cruz de Tenerife, Canarias, Espa�a",
+      "label": "Plaza de la Constitución, Dehesa Alta, El Bebedero, La Orotava, Santa Cruz de Tenerife, Canarias, España",
       "type": "luces",
       "lightsRoute": "B2",
       "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
@@ -2522,13 +2522,13 @@
         "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
       ],
       "details": {
-        "summary": "Plaza de la Constituci�n de La Orotava: decoraci�n y feria de Navidad hasta el 8 de diciembre.",
+        "summary": "Plaza de la Constitución de La Orotava: decoración y feria de Navidad hasta el 8 de diciembre.",
         "traits": [
           "A pie",
           "Opcional"
         ],
         "todo": [
-          "Plaza de la Constituci�n de La Orotava: decoraci�n y feria de Navidad hasta el 8 de diciembre."
+          "Plaza de la Constitución de La Orotava: decoración y feria de Navidad hasta el 8 de diciembre."
         ],
         "sources": [
           "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
@@ -2537,7 +2537,7 @@
         "photos": [],
         "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
       },
-      "name": "Plaza de la Constituci�n",
+      "name": "Plaza de la Constitución",
       "time": "18:00",
       "status": "sugerencia",
       "links": {
@@ -2550,7 +2550,7 @@
       "q": "Plaza del Ayuntamiento, La Orotava",
       "lat": 28.3891818,
       "lng": -16.5247912,
-      "label": "Plaza del Ayuntamiento, Dehesa Alta, El Bebedero, La Orotava, Santa Cruz de Tenerife, Canarias, 38311, Espa�a",
+      "label": "Plaza del Ayuntamiento, Dehesa Alta, El Bebedero, La Orotava, Santa Cruz de Tenerife, Canarias, 38311, España",
       "type": "luces",
       "lightsRoute": "B2",
       "web": "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los",
@@ -2558,13 +2558,13 @@
         "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
       ],
       "details": {
-        "summary": "Bel�n municipal de la Plaza del Ayuntamiento de La Orotava, visible las 24 horas hasta el 6 de enero.",
+        "summary": "Belén municipal de la Plaza del Ayuntamiento de La Orotava, visible las 24 horas hasta el 6 de enero.",
         "traits": [
           "A pie",
           "Opcional"
         ],
         "todo": [
-          "Bel�n municipal de la Plaza del Ayuntamiento de La Orotava, visible las 24 horas hasta el 6 de enero."
+          "Belén municipal de la Plaza del Ayuntamiento de La Orotava, visible las 24 horas hasta el 6 de enero."
         ],
         "sources": [
           "https://www.laorotava.es/es/noticias/la-orotava-inaugura-la-navidad-con-un-amplio-programa-de-actividades-para-todos-los"
@@ -2583,10 +2583,10 @@
     },
     {
       "id": "c-plaza",
-      "q": "Plaza de Espa�a, Adeje",
+      "q": "Plaza de España, Adeje",
       "lat": 28.1231253,
       "lng": -16.7239794,
-      "label": "Plaza de Espa�a, La Postura, Adeje, Santa Cruz de Tenerife, Canarias, Espa�a",
+      "label": "Plaza de España, La Postura, Adeje, Santa Cruz de Tenerife, Canarias, España",
       "type": "luces",
       "lightsRoute": "C",
       "web": "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves",
@@ -2594,13 +2594,13 @@
         "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
       ],
       "details": {
-        "summary": "Plaza de Espa�a de Adeje: alumbrado encendido desde el 27 de noviembre. Extra opcional; esta ubicaci�n no corresponde al Bosque de Las Nieves.",
+        "summary": "Plaza de España de Adeje: alumbrado encendido desde el 27 de noviembre. Extra opcional; esta ubicación no corresponde al Bosque de Las Nieves.",
         "traits": [
           "A pie",
           "Luces de Navidad"
         ],
         "todo": [
-          "Plaza de Espa�a de Adeje: alumbrado encendido desde el 27 de noviembre. Extra opcional; esta ubicaci�n no corresponde al Bosque de Las Nieves."
+          "Plaza de España de Adeje: alumbrado encendido desde el 27 de noviembre. Extra opcional; esta ubicación no corresponde al Bosque de Las Nieves."
         ],
         "sources": [
           "https://www.teneriffa-news.com/en/events/tenerife-events/christmas-lights-switched-bosque-nieves"
@@ -2609,7 +2609,7 @@
         "photos": [],
         "coordinateStatus": "Coordenadas obtenidas de OpenStreetMap / Nominatim."
       },
-      "name": "Plaza de Espa�a",
+      "name": "Plaza de España",
       "time": "18:00",
       "status": "sugerencia",
       "links": {
@@ -2619,4 +2619,3 @@
     }
   ]
 }
-
